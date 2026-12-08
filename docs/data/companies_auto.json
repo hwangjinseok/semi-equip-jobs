@@ -45,6 +45,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-e8a571e826",
+  "name": "SMI",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "서울 구로구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Skh5N1B0U3VsbXgrMHljdUltMVgyUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-cc15f36e88",
   "name": "금호테크",
   "group": "",
@@ -55,6 +70,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-3a3718e14b",
+  "name": "기온 인스트루먼트",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=emJnS0RvUUxzcG1Td2lHRUcvZ0hVdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -75,6 +105,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-cb13475442",
+  "name": "나린그룹",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEZtR0lYbklyWmdNT25IOVZDaVhUdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-efae89fa92",
   "name": "나이스플라즈마",
   "group": "",
@@ -90,6 +135,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-292fb23f63",
+  "name": "더라이징스타헤딩",
+  "group": "중소기업",
+  "type": "",
+  "business": "데이터베이스 및 온라인정보 제공업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dDNpSDJ3bXlSRHorcDVsdG1iTGtrQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-00e6c805ea",
   "name": "디에스세미콘",
   "group": "",
@@ -100,6 +160,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-cc1926048c",
+  "name": "디에스엠",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QjdvOXFWNFhqNk9CaXFuUllPZjFFUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -705,6 +780,36 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b69bb687b4",
+  "name": "엠피티솔루션",
+  "group": "기타",
+  "type": "",
+  "business": "기타제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ry9VVzJKdXNBZVl3N1dBSzBleEM1dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-11d8ccb874",
+  "name": "오스",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RFlIZVRuS2RZY1A1Nkl4LzVUT1RjZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-1f9563a92b",
   "name": "온세",
   "group": "중소기업",
@@ -990,6 +1095,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-69d032b87e",
+  "name": "케이테스트",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 기술 시험, 검사 및 분석업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a3RFWU5qc2Jidllock5hZE40c1hHZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-c06f372929",
   "name": "케이티아이",
   "group": "",
@@ -1182,7 +1302,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clF0a3kxSzR1UkZsSGJubEFqcmhBdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-46bbd87eea",

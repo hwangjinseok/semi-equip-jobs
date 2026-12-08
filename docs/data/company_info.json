@@ -1481,6 +1481,19 @@
   "homepage": "http://www.asatsc.com",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWwwdlhiSXJQK2Rvb044d0hLWkI2QT09"
  },
+ "s-232b4bff9a": {
+  "address": "경기 화성시 동탄구 동탄순환대로 830, 504,505호 (영천동,에스케이브이원)",
+  "business": "반도체장비및부품",
+  "ceo": "임준오/원대연",
+  "checked": "2026-12-08",
+  "csn": "NjdtMk9DMFRxTU96U3V1em10NXhrQT09",
+  "form": "중소기업, 주식회사",
+  "founded": "2015년 3월 12일",
+  "group": "중소기업",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "88억 4,930만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NjdtMk9DMFRxTU96U3V1em10NXhrQT09"
+ },
  "s-2b70cbc9db": {
   "address": "경기 안산시 단원구 산단로 341, 203호,212호 (신길동,정우벤처타운2)",
   "business": "반도체장비관련",
@@ -1669,6 +1682,18 @@
   "revenue": "19억 5,169만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dElNSGdRSFRNODZVMUM1MjBhS05EQT09"
  },
+ "s-93e59b075e": {
+  "address": "경기 화성시 정남산단로 100",
+  "ceo": "김성수",
+  "checked": "2026-12-08",
+  "csn": "VnBuZ0ZGbWJEYVRmU2lTc3QvRkNxQT09",
+  "desc": "㈜HS하이테크는 2004년부터 반도체 세정장비의 Spin Chuck·Nozzle·LED Heating System·Chamber Parts 등 정밀부품을 설계·가공·조립·검사까지 일괄 공급합니다. 액적 직경·속도를 표준편차 2% 이내로 제어하는 세계 유일의 Micro Droplet Technology를 보유하고 있습니다.",
+  "form": "중소기업, 주식회사",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.hshi-tech.co.kr",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnBuZ0ZGbWJEYVRmU2lTc3QvRkNxQT09"
+ },
  "s-940bfeec89": {
   "address": "경기 화성시 남여울1길 5-38 티에스 시스템",
   "checked": "2026-12-08",
@@ -1713,6 +1738,22 @@
   "homepage": "http://www.imetis.co.kr",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWtZRStBRlc3NGg3c2J6MG5qVnkzQT09"
  },
+ "s-a1244313a0": {
+  "address": "경기 화성시 동탄구 동탄순환대로 830, 브이1동 411호, 412호, 413호, 414호 (영천동,동탄에스케이브이1)",
+  "business": "시험및측정장비,소프트웨어,기타주선",
+  "ceo": "정영훈",
+  "checked": "2026-12-08",
+  "csn": "VnRrWFIwb3djK3JUU1prdUpzMTVhZz09",
+  "employees": "19명",
+  "form": "중소기업, 외국인 투자기업",
+  "founded": "2009년 11월 6일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.semilab.com",
+  "industry": "의료기기 도매업",
+  "revenue": "55억 3,429만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnRrWFIwb3djK3JUU1prdUpzMTVhZz09"
+ },
  "s-a82561c0e9": {
   "address": "경기 안성시 보개면 양협길 29-30",
   "business": "반도체장비,부품 도매,제조/컴퓨터입력장치,관련장비,자재 도소매/무역",
@@ -1744,6 +1785,15 @@
   "homepage": "https://uninet.kr/",
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=am9YV1I1dkgxUGRtcUFRTHc1U0tqZz09"
+ },
+ "s-b69bb687b4": {
+  "address": "경기 평택시 고덕중앙로 320 원희캐슬고덕 지식산업센터",
+  "ceo": "이근하",
+  "checked": "2026-12-08",
+  "csn": "Ry9VVzJKdXNBZVl3N1dBSzBleEM1dz09",
+  "founded": "2024년 7월 8일",
+  "industry": "기타제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ry9VVzJKdXNBZVl3N1dBSzBleEM1dz09"
  },
  "s-b6b470d4da": {
   "address": "경기 용인시 처인구 백암면 청강가창로 50",
@@ -1809,6 +1859,23 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "294억 705만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=enNPVHJwNWQ0czhuc0NiSGg2eXBRUT09"
+ },
+ "s-cc1926048c": {
+  "address": "경기 오산시 가장산업서북1로 16-4",
+  "business": "반도체제조용기계 제조",
+  "ceo": "이종수",
+  "checked": "2026-12-08",
+  "csn": "QjdvOXFWNFhqNk9CaXFuUllPZjFFUT09",
+  "desc": "반도체 장비 개발, 제작 전문 회사입니다.",
+  "employees": "13명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2016년 11월 18일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.dsm-1.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "28억 2,609만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QjdvOXFWNFhqNk9CaXFuUllPZjFFUT09"
  },
  "s-cd5e6f4426": {
   "address": "경기 화성시 동탄구 동탄영천로 150, B동 1530호 (영천동,현대실리콘앨리동탄)",
@@ -1906,6 +1973,17 @@
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "revenue": "151억 6,829만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q29tcUtsRUwxV3dLeHN2V1JQN3VUdz09"
+ },
+ "s-e8a571e826": {
+  "address": "서울 구로구 디지털로33길 28",
+  "business": "사업경영,관리자문/전자상거래/데이터베이스,온라인정보제공/광고대행",
+  "ceo": "송용탁",
+  "checked": "2026-12-08",
+  "csn": "Skh5N1B0U3VsbXgrMHljdUltMVgyUT09",
+  "home_checked": "2026-12-08",
+  "home_error": "robots",
+  "homepage": "http://www.visionsmi.com",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Skh5N1B0U3VsbXgrMHljdUltMVgyUT09"
  },
  "s-eeb9bfe6f7": {
   "address": "인천 연수구 갯벌로145번길 16 (송도동,송도테크노파크)",
