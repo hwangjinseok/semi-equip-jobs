@@ -597,6 +597,7 @@ def main():
     auto = load("companies_auto.json", [])
     auto_ids = {c["id"] for c in auto}
     pending = {}          # 새로 본 회사: id -> (csn, 이름)
+    wrong_owner = {}      # 이름만 같은 다른 회사의 공고: 공고 id -> 잘못 붙어 있던 회사 id
     by_alias = {}
     for c in load("companies.json", []):
         for a in c["aliases"]:
@@ -637,6 +638,7 @@ def main():
                         # 이름만 같은 다른 회사의 공고는 받지 않는다
                         want = info.get(c["id"], {}).get("csn")
                         if want and csn_of(item) and csn_of(item) != want:
+                            wrong_owner[to_record(item, c, today)["id"]] = c["id"]
                             continue
                         if not QUALITY_TITLE.search(item["title"]):
                             continue
@@ -844,6 +846,8 @@ def main():
 
     # 화장품과 무관한 회사의 공고는 넣지 않는다
     result = {pid: rec for pid, rec in result.items() if pid.startswith("manual-") or rec.get("company_id") not in off_topic}
+    # 회사 정보를 알기 전에 이름만 같은 다른 회사 앞으로 들어온 공고는 뺀다
+    result = {pid: rec for pid, rec in result.items() if wrong_owner.get(pid) != rec.get("company_id")}
 
     # 4. 마감일이 지난 공고는 마감
     for rec in result.values():
