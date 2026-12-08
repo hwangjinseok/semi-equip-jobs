@@ -1215,6 +1215,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-c82d79ef3c",
+  "name": "엠에이티플러스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aGxVRXpUdGRMZmlRVWRPYWxxM2ZOZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-b69bb687b4",
   "name": "엠피티솔루션",
   "group": "기타",

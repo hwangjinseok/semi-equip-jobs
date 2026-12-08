@@ -1719,6 +1719,22 @@
   "revenue": "11억 9,983만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=emJnS0RvUUxzcG1Td2lHRUcvZ0hVdz09"
  },
+ "s-3bca88851f": {
+  "address": "경기 화성시 동탄구 메타폴리스로 54, 310호 (반송동,동탄파라곤2차)",
+  "business": "무역,반도체측정장비,하이텍장비,관련제품 도매/오퍼상,아프터세일즈",
+  "ceo": "성기언",
+  "checked": "2026-12-09",
+  "csn": "UW1UQ1ZGOWlVSmtMWXV0bjFwcytHUT09",
+  "employees": "5명",
+  "form": "중소기업, 외국인 투자기업, 주식회사, 수출입 기업",
+  "founded": "2006년 8월 17일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.frontiersemi.com",
+  "industry": "상품 종합 도매업",
+  "revenue": "3억 3,220만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UW1UQ1ZGOWlVSmtMWXV0bjFwcytHUT09"
+ },
  "s-3c3bcc7ff7": {
   "address": "경기 화성시 만세구 양감면 정문송산로 69-12",
   "business": "반도체,디스플레이장비,의료기기(복강경수술로봇),3DTOF카메라 제조",
@@ -2406,6 +2422,23 @@
   "homepage": "http://www.te-maat.com",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clF0a3kxSzR1UkZsSGJubEFqcmhBdz09"
+ },
+ "s-c82d79ef3c": {
+  "address": "경기 안성시 공도읍 만수동길 31-22",
+  "business": "반도체장비 개발,제조,판매",
+  "ceo": "김동수/김철환",
+  "checked": "2026-12-09",
+  "csn": "aGxVRXpUdGRMZmlRVWRPYWxxM2ZOZz09",
+  "employees": "307명",
+  "form": "중소기업, 주식회사",
+  "founded": "2011년 7월 8일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "home_error": "URLError",
+  "homepage": "http://www.mat.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "625억 2,925만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aGxVRXpUdGRMZmlRVWRPYWxxM2ZOZz09"
  },
  "s-c9585084fb": {
   "address": "경기 용인시 처인구 양지읍 중부대로 2374-39, 1층",
