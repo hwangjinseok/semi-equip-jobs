@@ -195,6 +195,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-5d53efadb8",
+  "name": "백그라운드",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "경기 안양시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VjFQNTZTNVY0bndJc1E5TmVvcTcyQT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-8e93abeb55",
   "name": "블루스미스",
   "group": "중소기업",
@@ -357,7 +372,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NzZhY1prN28rekUrdjJ5N3VBTUdIdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-b0786bcae9",
@@ -373,6 +388,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-db6e0981e3",
+  "name": "아이커닉스",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "site": "인천 서해구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bXNpMFZYMGZZRlFrWDJzV2k3dHgvQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-4edd50c06f",
@@ -510,6 +540,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-84cf269305",
+  "name": "에이엘티",
+  "group": "기타",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TVdFaFlQeGUxczVsNUNNNWFYU3dQQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-36dbcf66f7",
   "name": "에이엠테크놀로지",
   "group": "",
@@ -553,6 +598,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-93e59b075e",
+  "name": "에이치에스하이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnBuZ0ZGbWJEYVRmU2lTc3QvRkNxQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-cb83c620cf",
@@ -600,6 +660,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-1f9563a92b",
+  "name": "온세",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "site": "경기 김포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S3RZZHUyN2dqcFdjMmtrQWlVeW5KUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-dd910784f8",
   "name": "우림테크",
   "group": "",
@@ -628,6 +703,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-550734c680",
+  "name": "우진에프에이",
+  "group": "중소기업",
+  "type": "",
+  "business": "전자부품 실장기판 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OWlhSGxvVVFQekgvVXFNWHNNVmpHUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-e79df2b929",
@@ -930,6 +1020,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-845d420b1f",
+  "name": "탑건이노비즈",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "경남 창원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bjdLdmxvTlVsRTl2aWpXOWNyQTIvQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-0512666ab9",
   "name": "테키스트",
   "group": "",
@@ -970,6 +1075,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-46bbd87eea",
+  "name": "티씨에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d0pDVmVjbitoUTFGRWJnTXFvVEpTdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
