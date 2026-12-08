@@ -477,7 +477,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L0VFdEJmQmdLNjB2SkFzaUgrK21DQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-cdb0c9b95e",
@@ -597,7 +597,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UWYweHRtMjZvQVNIY1pLUlJGMkt4UT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-e515a4a02a",
@@ -882,7 +882,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U282eG1GdVllejFEZTFaYXNxRUl5UT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-4337720e7c",
@@ -1122,7 +1122,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TGwvdWVNUjRVZ2V2bGxneDdLa1dVdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-cb83c620cf",
