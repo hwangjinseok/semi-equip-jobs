@@ -1,12 +1,907 @@
 {
- "last_run": "2026-12-08T17:23:18+09:00",
- "ci_run": "2026-12-08T17:23:18+09:00",
+ "last_run": "2026-12-08T17:21:08+09:00",
+ "ci_run": "2026-12-08T17:28:30+09:00",
  "cursor": 0,
- "checked_now": [],
+ "checked_now": [
+  "세메스",
+  "원익IPS",
+  "주성엔지니어링",
+  "유진테크",
+  "테스",
+  "피에스케이",
+  "케이씨텍",
+  "제우스",
+  "브이엠",
+  "HPSP",
+  "예스티",
+  "AP시스템",
+  "무진전자",
+  "디바이스이엔지",
+  "아이엠티",
+  "디아이티",
+  "한미반도체",
+  "한화세미텍",
+  "이오테크닉스",
+  "프로텍",
+  "제너셈",
+  "피에스케이홀딩스",
+  "코세스",
+  "레이저쎌",
+  "필옵틱스",
+  "넥스틴",
+  "오로스테크놀로지",
+  "파크시스템스",
+  "인텍플러스",
+  "고영테크놀러지",
+  "펨트론",
+  "기가비스",
+  "쎄크",
+  "자비스",
+  "유니테스트",
+  "디아이",
+  "엑시콘",
+  "와이씨",
+  "테크윙",
+  "네오셈",
+  "미래산업",
+  "제이티",
+  "에스에프에이",
+  "에스티아이",
+  "지에스티",
+  "유니셈",
+  "에프에스티",
+  "엘오티베큠",
+  "신성이엔지",
+  "한양이엔지",
+  "케이씨",
+  "씨앤지하이테크",
+  "싸이맥스",
+  "라온테크",
+  "로체시스템즈",
+  "저스템",
+  "워트",
+  "뉴파워프라즈마",
+  "원익QnC",
+  "코미코",
+  "미코",
+  "티씨케이",
+  "하나머티리얼즈",
+  "리노공업",
+  "아이에스시",
+  "티에스이",
+  "한솔아이원스",
+  "ASML코리아",
+  "어플라이드머티어리얼즈코리아",
+  "램리서치코리아",
+  "램리서치매뉴팩춰링코리아",
+  "도쿄일렉트론코리아",
+  "에이에스엠케이",
+  "국제엘렉트릭코리아",
+  "스크린에스피이코리아",
+  "한국알박",
+  "한국에바라정밀기계",
+  "케이엘에이코리아",
+  "히타치하이테크코리아",
+  "온투이노베이션코리아",
+  "어드반테스트코리아",
+  "테라다인코리아",
+  "한국도쿄정밀",
+  "디스코하이테크코리아",
+  "에드워드코리아",
+  "브룩스오토메이션코리아",
+  "엠케이에스코리아"
+ ],
  "ok": true,
- "open": 0,
+ "open": 418,
  "closed": 0,
- "new": 0,
- "sources": [],
+ "new": 420,
+ "sources": [
+  {
+   "company_id": "semes",
+   "name": "세메스",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "wonikips",
+   "name": "원익IPS",
+   "ok": true,
+   "found": 10,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "jusung",
+   "name": "주성엔지니어링",
+   "ok": true,
+   "found": 2,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "eugenetech",
+   "name": "유진테크",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "tes",
+   "name": "테스",
+   "ok": true,
+   "found": 3,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "psk",
+   "name": "피에스케이",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "kctech",
+   "name": "케이씨텍",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "zeus",
+   "name": "제우스",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "vm",
+   "name": "브이엠",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "hpsp",
+   "name": "HPSP",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "yest",
+   "name": "예스티",
+   "ok": true,
+   "found": 4,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "apsystems",
+   "name": "AP시스템",
+   "ok": true,
+   "found": 2,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "mujin",
+   "name": "무진전자",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "deviceeng",
+   "name": "디바이스이엔지",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "imt",
+   "name": "아이엠티",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "dit",
+   "name": "디아이티",
+   "ok": true,
+   "found": 3,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "hanmi",
+   "name": "한미반도체",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "hanwhasemitech",
+   "name": "한화세미텍",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "eotechnics",
+   "name": "이오테크닉스",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "protec",
+   "name": "프로텍",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "genesem",
+   "name": "제너셈",
+   "ok": true,
+   "found": 2,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "pskholdings",
+   "name": "피에스케이홀딩스",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "koses",
+   "name": "코세스",
+   "ok": true,
+   "found": 3,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "lasercell",
+   "name": "레이저쎌",
+   "ok": true,
+   "found": 4,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "philoptics",
+   "name": "필옵틱스",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "nextin",
+   "name": "넥스틴",
+   "ok": true,
+   "found": 4,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "auros",
+   "name": "오로스테크놀로지",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "parksystems",
+   "name": "파크시스템스",
+   "ok": true,
+   "found": 4,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "intekplus",
+   "name": "인텍플러스",
+   "ok": true,
+   "found": 6,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "kohyoung",
+   "name": "고영테크놀러지",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "pemtron",
+   "name": "펨트론",
+   "ok": true,
+   "found": 6,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "gigavis",
+   "name": "기가비스",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "sec",
+   "name": "쎄크",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "xavis",
+   "name": "자비스",
+   "ok": true,
+   "found": 7,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "unitest",
+   "name": "유니테스트",
+   "ok": true,
+   "found": 3,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "di",
+   "name": "디아이",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "exicon",
+   "name": "엑시콘",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "yc",
+   "name": "와이씨",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "techwing",
+   "name": "테크윙",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "neosem",
+   "name": "네오셈",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "mirae",
+   "name": "미래산업",
+   "ok": true,
+   "found": 8,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "jt",
+   "name": "제이티",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "sfa",
+   "name": "에스에프에이",
+   "ok": true,
+   "found": 3,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "sti",
+   "name": "에스티아이",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "gst",
+   "name": "지에스티",
+   "ok": true,
+   "found": 2,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "unisem",
+   "name": "유니셈",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "fst",
+   "name": "에프에스티",
+   "ok": true,
+   "found": 6,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "lotvacuum",
+   "name": "엘오티베큠",
+   "ok": true,
+   "found": 12,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "shinsungeng",
+   "name": "신성이엔지",
+   "ok": true,
+   "found": 19,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "hanyangeng",
+   "name": "한양이엔지",
+   "ok": true,
+   "found": 6,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "kc",
+   "name": "케이씨",
+   "ok": true,
+   "found": 11,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "cnghitech",
+   "name": "씨앤지하이테크",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "cymechs",
+   "name": "싸이맥스",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "raontec",
+   "name": "라온테크",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "rorze",
+   "name": "로체시스템즈",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "justem",
+   "name": "저스템",
+   "ok": true,
+   "found": 11,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "wot",
+   "name": "워트",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "npp",
+   "name": "뉴파워프라즈마",
+   "ok": true,
+   "found": 8,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "wonikqnc",
+   "name": "원익QnC",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "komico",
+   "name": "코미코",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "mico",
+   "name": "미코",
+   "ok": true,
+   "found": 7,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "tck",
+   "name": "티씨케이",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "hanamaterials",
+   "name": "하나머티리얼즈",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "leeno",
+   "name": "리노공업",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "isc",
+   "name": "아이에스시",
+   "ok": true,
+   "found": 3,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "tse",
+   "name": "티에스이",
+   "ok": true,
+   "found": 25,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "hansoliones",
+   "name": "한솔아이원스",
+   "ok": true,
+   "found": 17,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "asml",
+   "name": "ASML코리아",
+   "ok": true,
+   "found": 6,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "amat",
+   "name": "어플라이드머티어리얼즈코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "lam",
+   "name": "램리서치코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "lammfg",
+   "name": "램리서치매뉴팩춰링코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "tel",
+   "name": "도쿄일렉트론코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "asmk",
+   "name": "에이에스엠케이",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "kokusai",
+   "name": "국제엘렉트릭코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "screen",
+   "name": "스크린에스피이코리아",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "ulvac",
+   "name": "한국알박",
+   "ok": true,
+   "found": 2,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "ebara",
+   "name": "한국에바라정밀기계",
+   "ok": true,
+   "found": 1,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "kla",
+   "name": "케이엘에이코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "hitachi",
+   "name": "히타치하이테크코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "onto",
+   "name": "온투이노베이션코리아",
+   "ok": true,
+   "found": 2,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "advantest",
+   "name": "어드반테스트코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "teradyne",
+   "name": "테라다인코리아",
+   "ok": true,
+   "found": 5,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "accretech",
+   "name": "한국도쿄정밀",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "disco",
+   "name": "디스코하이테크코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "edwards",
+   "name": "에드워드코리아",
+   "ok": true,
+   "found": 9,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "brooks",
+   "name": "브룩스오토메이션코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": "mks",
+   "name": "엠케이에스코리아",
+   "ok": true,
+   "found": 0,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00",
+   "fails": 0
+  },
+  {
+   "company_id": null,
+   "name": "사람인 검색(반도체 장비, 반도체장비 엔지니어)",
+   "ok": true,
+   "found": 55,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00"
+  },
+  {
+   "company_id": null,
+   "name": "잡코리아 검색(반도체 장비, 반도체장비 엔지니어)",
+   "ok": true,
+   "found": 61,
+   "error": "",
+   "at": "2026-12-08T17:21:08+09:00"
+  },
+  {
+   "company_id": null,
+   "name": "새 회사 정보 확인",
+   "ok": true,
+   "found": 10,
+   "error": ""
+  }
+ ],
  "failures": 0
 }

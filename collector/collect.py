@@ -38,7 +38,7 @@ CLOSING = re.compile(r"<dt[^>]*>\s*마감일\s*</dt>\s*<dd>\s*(\d{4})\.(\d{2})\.
 MAX_NEW_COMPANIES = 10   # 한 번에 새로 확인하는 회사 수 상한
 AGENCY = re.compile(r"헤드헌팅|인재|파견|아웃소싱|인력|서치펌|채용대행")
 # 회사 이름, 사람인 업종, 사업 내용으로 채용 대행사를 가린다
-AGENCY_NAME = re.compile(r"맨파워|에이치알|(?<![A-Za-z])HR(?![A-Za-z])|(?<!리)[서써]치|헤드헌|커리어")
+AGENCY_NAME = re.compile(r"맨파워|에이치알|(?<![A-Za-z])HR(?![A-Za-z])|(?<!리)[서써]치|헤드헌|커리어|휴먼|리소스|아데코|스태핑|스탭스|유니에스|제니엘")
 AGENCY_INDUSTRY = re.compile(r"고용 알선|인사관리|경영 컨설팅업")
 AGENCY_BUSINESS = re.compile(r"헤드헌팅|채용대행|인사컨설팅")
 # 회사 탭에 넣을 화장품 회사인지 볼 때 쓰는 낱말(화장비누는 화장품이다)
@@ -200,7 +200,7 @@ def fetch_company(page, csn, name):
 
 
 def norm(name):
-    return re.sub(r"\(주\)|㈜|주식회사|\(유\)|\s", "", name).lower()
+    return re.sub(r"\(주\)|㈜|주식회사|유한회사|\(유\)|\s", "", name).lower()
 
 
 def mark_companies(auto, info, postings, listed=()):
@@ -246,16 +246,18 @@ def classify(title):
 
 
 SEMI_JOBS = [
-    ("CS·필드", r"(?<![A-Z])CS(?![A-Z])|C/S|FSE|필드|FIELD|SET-?UP|셋업|유지보수|서비스엔지니어|고객지원|TECHNICIAN|테크니션|설비엔지니어|장비엔지니어|설치"),
+    ("CS·필드", r"(?<![A-Z])CSE?(?![A-Z])|C/S|FSE|필드|FIELD|SET-?UP|셋업|유지보수|유지관리|서비스|SERVICE|고객지원|기술지원|TECHNICALSUPPORT|TECHNICIAN|테크니션|"
+                r"설비엔지니어|장비엔지니어|기술엔지니어|설치|INSTALL|개조|리펍|REFURB|APPS|APPLICATIONENG"),
     ("공정", r"공정|PROCESS"),
-    ("기구설계", r"기구|기계설계|MECHANICAL|메카"),
+    ("기구설계", r"기구|기계설계|MECHANICAL|메카|캐드|CAD"),
     ("전장·제어", r"전장|전기|제어|PLC|회로|하드웨어|H/W|ELECTRICAL|전자"),
-    ("SW", r"S/W|(?<![A-Z])SW(?![A-Z])|소프트웨어|SOFTWARE|개발자|프로그래|펌웨어|F/W|알고리즘|비전|(?<![A-Z])AI(?![A-Z])"),
-    ("품질", r"품질|(?<![A-Z])Q[AC](?![A-Z])|검사"),
-    ("생산·제조", r"생산(?!관리)|제조|조립|ASSY|ASSEMBLY|가공|용접|기술직|현장직|오퍼레이터"),
-    ("영업", r"영업|SALES|마케팅"),
-    ("구매·자재", r"구매|자재|물류|SCM|생산관리"),
-    ("경영지원", r"인사|총무|회계|재무|경영|기획|법무|(?<![A-Z])IR(?![A-Z])|전산|(?<![A-Z])IT(?![A-Z])|안전|환경|EHS|보건|비서"),
+    ("SW", r"S/W|(?<![A-Z])SW(?!QA)(?![A-Z])|소프트웨어|SOFTWARE|개발자|프로그래|펌웨어|F/W|알고리즘|비전|(?<![A-Z])AI(?![A-Z])"),
+    ("품질", r"품질|QA(?![A-Z])|(?<![A-Z])QC(?![A-Z])|QUALITY|검사"),
+    ("생산·제조", r"생산(?!관리)|제조|조립|ASSY|ASSEMBLY|가공|용접|기술직|현장직|오퍼레이터|제작|배선|CNC|밀링|사상|REPAIR|수리"),
+    ("시공·PM", r"시공|공사|공무|BIM|PROJECTMANAGE|(?<![A-Z])PM(?![A-Z])|배관"),
+    ("영업", r"영업|SALES|마케팅|MARKETING|해외사업|견적"),
+    ("구매·자재", r"구매|자재|물류|SCM|생산관리|출하|운송|배송|수출입|PLANNER"),
+    ("경영지원", r"인사|총무|회계|재무|경영|기획|법무|(?<![A-Z])IR(?![A-Z])|전산|(?<![A-Z])IT(?![A-Z])|안전|환경|EHS|보건|비서|보안|특허|사무|행정|서무|내부통제|미화"),
 ]
 SEMI_JOBS = [(label, re.compile(rx)) for label, rx in SEMI_JOBS]
 
@@ -265,6 +267,8 @@ def classify_semi(title):
     t = re.sub(r"\s", "", title).upper()
     jobs = [label for label, rx in SEMI_JOBS if rx.search(t)]
     tech = {"CS·필드", "공정", "기구설계", "전장·제어", "SW"}
+    if "설계" in t and not {"기구설계", "전장·제어", "SW", "시공·PM"} & set(jobs):
+        jobs.insert(0, "기구설계")   # 분야를 안 적은 장비 설계는 기구설계로 본다
     if re.search(r"연구|R&D|선행", t) or ("개발" in t and not tech & set(jobs)):
         jobs.insert(0, "연구개발")
     return "/".join(jobs[:3]) or "기타"
