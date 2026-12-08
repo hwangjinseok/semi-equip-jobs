@@ -219,10 +219,12 @@
   "process": "",
   "career_url": "",
   "aliases": [
+   "디바이스",
    "디바이스이엔지",
    "디바이스ENG"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "아산시"
  },
  {
   "id": "imt",
@@ -238,7 +240,8 @@
    "아이엠티",
    "IMT"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "수원시"
  },
  {
   "id": "dit",
@@ -659,7 +662,8 @@
    "제이티",
    "JT"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "천안시 아산시"
  },
  {
   "id": "sfa",
@@ -704,11 +708,12 @@
   "process": "",
   "career_url": "",
   "aliases": [
+   "글로벌스탠다드테크놀로지",
    "지에스티",
-   "GST",
-   "글로벌스탠다드테크놀로지"
+   "GST"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "화성시"
  },
  {
   "id": "unisem",
@@ -785,7 +790,8 @@
   "aliases": [
    "한양이엔지"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "화성시"
  },
  {
   "id": "kc",
@@ -846,7 +852,8 @@
   "aliases": [
    "라온테크"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "수원시"
  },
  {
   "id": "rorze",
@@ -920,10 +927,11 @@
   "process": "",
   "career_url": "",
   "aliases": [
-   "원익QnC",
-   "원익큐엔씨"
+   "원익큐엔씨",
+   "원익QnC"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "구미시"
  },
  {
   "id": "komico",
@@ -970,7 +978,8 @@
    "티씨케이",
    "TCK"
   ],
-  "foreign": false
+  "foreign": false,
+  "hint": "안성시"
  },
  {
   "id": "hanamaterials",
@@ -1096,7 +1105,8 @@
    "램리서치코리아",
    "Lam Research Korea"
   ],
-  "foreign": true
+  "foreign": true,
+  "hint": "성남시 용인시 화성시"
  },
  {
   "id": "lammfg",
@@ -1224,11 +1234,13 @@
   "process": "",
   "career_url": "",
   "aliases": [
+   "케이엘에이텐코코리아",
    "케이엘에이코리아",
    "KLA코리아",
    "KLA Korea"
   ],
-  "foreign": true
+  "foreign": true,
+  "hint": "화성시 성남시 용인시"
  },
  {
   "id": "hitachi",
@@ -1241,10 +1253,12 @@
   "process": "",
   "career_url": "",
   "aliases": [
+   "한국히타치하이테크",
    "히타치하이테크코리아",
    "Hitachi High-Tech Korea"
   ],
-  "foreign": true
+  "foreign": true,
+  "hint": "성남시 화성시 평택시"
  },
  {
   "id": "onto",
@@ -1276,7 +1290,8 @@
    "어드반테스트코리아",
    "Advantest Korea"
   ],
-  "foreign": true
+  "foreign": true,
+  "hint": "천안시 성남시"
  },
  {
   "id": "teradyne",
@@ -1289,10 +1304,12 @@
   "process": "",
   "career_url": "",
   "aliases": [
+   "테라다인",
    "테라다인코리아",
    "Teradyne Korea"
   ],
-  "foreign": true
+  "foreign": true,
+  "hint": "강남구 성남시 서초구"
  },
  {
   "id": "accretech",
@@ -1357,7 +1374,8 @@
    "브룩스오토메이션코리아",
    "Brooks Automation Korea"
   ],
-  "foreign": true
+  "foreign": true,
+  "hint": "용인시 평택시 오산시 성남시"
  },
  {
   "id": "mks",

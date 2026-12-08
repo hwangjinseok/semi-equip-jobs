@@ -97,7 +97,7 @@ def targets():
         names = [c["name"]] + c.get("aliases", [])
         for n in names:
             seen[norm(n)] = c["id"]
-        out.append({"id": c["id"], "names": names, "hint": c.get("site", ""), "csn": "", "kind": "hand"})
+        out.append({"id": c["id"], "names": names, "hint": c.get("hint") or c.get("site", ""), "csn": "", "kind": "hand"})
     for c in load("companies_auto.json", []):
         if c.get("agency") or norm(c["name"]) in seen:
             continue
@@ -224,6 +224,9 @@ def find(sar, t):
             continue
         best = max(cands, key=lambda c: score(c, t["hint"]))
         if score(best, t["hint"]) < need:
+            continue
+        # 소재지를 아는 회사는 소재지가 맞아야 받아들인다(같은 이름, 같은 업종의 다른 회사를 막는다)
+        if t["hint"] and score(best, t["hint"]) == score(best, ""):
             continue
         return sar.info(best["csn"])
     return None
