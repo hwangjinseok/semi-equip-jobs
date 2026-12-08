@@ -75,6 +75,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-85e9faa6c5",
+  "name": "광전자",
+  "group": "대기업",
+  "type": "",
+  "business": "다이오드, 트랜지스터 및 유사 반도체소자 제조업",
+  "site": "전북 익산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmxocFgzWGZteGQ5RksvLzl0L3hUQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9cc22102a9",
   "name": "글로벌스카우트",
   "group": "중소기업",
@@ -193,6 +208,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-812b8fd959",
+  "name": "동탄이엔지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N3N3QjNpSjgrNTZSeU55a2IreFdTQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-00e6c805ea",
@@ -1050,6 +1080,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b9c22ba790",
+  "name": "오디아이",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Vkg1VWpEYmc3aHJHUXNhS0pUd3VaQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-11d8ccb874",
   "name": "오스",
   "group": "중소기업",
@@ -1425,6 +1470,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-6fa234bf5e",
+  "name": "칸켄테크노코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "상품 종합 도매업",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c2pQckN1MldyNk53VUwvMmlmamtzdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-8556df77fb",
   "name": "케이지시스템",
   "group": "",
@@ -1590,6 +1650,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-ee481c9607",
+  "name": "크레셈",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "인천 연수구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZVBiSU0wT2tMNldzVDFrS2lIOWdJUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-845d420b1f",
   "name": "탑건이노비즈",
   "group": "기타",
@@ -1708,6 +1783,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-3652143a6e",
+  "name": "트리즈",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-c5f306e298",
@@ -1945,6 +2035,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L1JBZHZWK0NEREIrOTlXMFNYMnlPQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-91c1c06c1b",
+  "name": "한스컨설팅",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "서울 송파구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zkc5dWtSYXhYSURDVTd0c0tEMStVQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true

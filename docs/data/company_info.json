@@ -1645,6 +1645,18 @@
   "revenue": "358억 6,305만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TW1Ud21OTEYxT2ZvWXZ5ZHMwaHNwUT09"
  },
+ "s-3652143a6e": {
+  "address": "경기 파주시 운정4길 203, 1동",
+  "business": "산업기계제작,도장기기",
+  "ceo": "장석영",
+  "checked": "2026-12-08",
+  "csn": "N1JacmlENmVhODJMSm1yZDZmN3MzUT09",
+  "employees": "4명",
+  "founded": "2025년 7월 7일",
+  "industry": "산업용 냉장 및 냉동 장비 제조업",
+  "revenue": "6억 6,134만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N1JacmlENmVhODJMSm1yZDZmN3MzUT09"
+ },
  "s-3a3718e14b": {
   "address": "경기 화성시 동탄구 동탄영천로 150, C동 501호 (영천동,현대실리콘앨리)",
   "business": "반도체부품,장비",
@@ -2152,6 +2164,17 @@
  "s-b927ac84cf": {
   "checked": "2026-12-08"
  },
+ "s-b9c22ba790": {
+  "address": "경기 화성시 만세구 향남읍 발안공단로3길 2, 1동 1206호 (구문천리,다인블루빌)",
+  "business": "반도체장비 OEM, 자동화장비",
+  "ceo": "이상민",
+  "checked": "2026-12-08",
+  "csn": "Vkg1VWpEYmc3aHJHUXNhS0pUd3VaQT09",
+  "employees": "19명",
+  "founded": "2024년 11월 14일",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Vkg1VWpEYmc3aHJHUXNhS0pUd3VaQT09"
+ },
  "s-bd71bbf6ac": {
   "address": "경기 화성시 동탄구 동탄산단7길 14, 2,3층호",
   "business": "반도체 장비 제조",
@@ -2200,6 +2223,21 @@
   "homepage": "http://www.te-maat.com",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clF0a3kxSzR1UkZsSGJubEFqcmhBdz09"
+ },
+ "s-caad8019fc": {
+  "address": "충남 천안시 서북구 2공단3로 15",
+  "business": "포토마스크(초고직접회로용),반도체제조용세정장비 제조,판매,수입,무역중개",
+  "ceo": "죠지콘스탄틴맥크리코스타스",
+  "checked": "2026-12-08",
+  "csn": "LzR4SWdOZmhQdmFsZkFLYllGcmMzZz09",
+  "employees": "310명",
+  "form": "1000대기업, 중견기업, 외국인 투자기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1995년 11월 23일",
+  "group": "대기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.photronics.com/ko/",
+  "industry": "인쇄회로기판용 적층판 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=LzR4SWdOZmhQdmFsZkFLYllGcmMzZz09"
  },
  "s-cb13475442": {
   "address": "경기 오산시 큰말길 14",
@@ -2389,6 +2427,23 @@
   "home_error": "robots",
   "homepage": "http://www.visionsmi.com",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Skh5N1B0U3VsbXgrMHljdUltMVgyUT09"
+ },
+ "s-eafb47e6d4": {
+  "address": "경기 군포시 군포첨단산업2로 81",
+  "business": "반도체장비 제조/무역",
+  "ceo": "이택선",
+  "checked": "2026-12-08",
+  "csn": "dlV5TTFtK1hBQ0FWTG0yWEljUWFKQT09",
+  "desc": "첨단 기술로 미래를 연결합니다.",
+  "employees": "99명",
+  "form": "중소기업, 외국인 투자기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2012년 9월 11일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.ateco.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "119억 5,329만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlV5TTFtK1hBQ0FWTG0yWEljUWFKQT09"
  },
  "s-eeb9bfe6f7": {
   "address": "인천 연수구 갯벌로145번길 16 (송도동,송도테크노파크)",
