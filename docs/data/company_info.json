@@ -13,7 +13,14 @@
   "homepage": "http://www.accretechkorea.com",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "revenue": "282억 7,738만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=enlFZVVmWE5hQnJJaXp2TTU3cWlJZz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=enlFZVVmWE5hQnJJaXp2TTU3cWlJZz09",
+  "pay": {
+   "year": 2025,
+   "avg": "7,350",
+   "min": "3,992",
+   "max": "9,007"
+  },
+  "pay_checked": "2026-12-08"
  },
  "advantest": {
   "checked": "2026-12-08"
@@ -30,7 +37,14 @@
   "group": "대기업",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "revenue": "1조 5,564억 2,042만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dFNYRnp4YzVIdWprYlc5QUdIZEFjQT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dFNYRnp4YzVIdWprYlc5QUdIZEFjQT09",
+  "pay": {
+   "year": 2025,
+   "avg": "10,139",
+   "min": "5,253",
+   "max": "12,538"
+  },
+  "pay_checked": "2026-12-08"
  },
  "apsystems": {
   "address": "경기 화성시 동탄구 동탄산단8길 15-5",
@@ -1422,6 +1436,39 @@
  "s-471ff1b36b": {
   "checked": "2026-12-08"
  },
+ "s-60bb273769": {
+  "checked": "2026-12-08"
+ },
+ "s-81b3ddc1b9": {
+  "address": "경기 수원시 권선구 산업로155번길 139",
+  "business": "AMOLED(디스플레이) 등 제조장비 제조,도매",
+  "ceo": "김형준",
+  "checked": "2026-12-08",
+  "csn": "RE1ocE5Yd0d3NDNIZW54U0pyclB3UT09",
+  "desc": "기술을 통한 가치창조, 디스플레이, 반도체분야의 Global No.1 비아트론",
+  "employees": "138명",
+  "form": "스타트업, 중소기업, 코스닥, 외국인 투자기업, 외부감사법인, 수출입 기업",
+  "founded": "2001년 12월 26일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.viatrontech.com",
+  "industry": "디스플레이 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RE1ocE5Yd0d3NDNIZW54U0pyclB3UT09"
+ },
+ "s-8e93abeb55": {
+  "address": "경기 화성시 동탄구 동탄대로 636-3, C동 5층 507호 (영천동,동탄역메가비즈타워)",
+  "business": "반도체 기계 제조업",
+  "ceo": "이일주",
+  "checked": "2026-12-08",
+  "csn": "dElNSGdRSFRNODZVMUM1MjBhS05EQT09",
+  "employees": "30명",
+  "form": "중소기업, 주식회사",
+  "founded": "2023년 12월 22일",
+  "group": "중소기업",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "19억 5,169만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dElNSGdRSFRNODZVMUM1MjBhS05EQT09"
+ },
  "s-9a5d6edc71": {
   "address": "경기 용인시 기흥구 중부대로 184, 에이동 비204호, 102호, 103호, 104호, 105호, 2405호, 2406호",
   "business": "반도체메모리검사장비 제조,판매/소프트웨어 개발,전자관련설비 연구개발,전자 엔지니어링",
@@ -1462,6 +1509,23 @@
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=am9YV1I1dkgxUGRtcUFRTHc1U0tqZz09"
  },
+ "s-bd71bbf6ac": {
+  "address": "경기 화성시 동탄구 동탄산단7길 14, 2,3층호",
+  "business": "반도체 장비 제조",
+  "ceo": "조휘원",
+  "checked": "2026-12-08",
+  "csn": "N0x5SVl3T1JPNHZpNm9QWEY2eThrZz09",
+  "desc": "SMT 및 LED 분야의 오랜 경험을 통해 축적된 노하우와 인적 & 물적 자산을 기반으로 고객의 NEEDS를 보다 빠르고 명확히 파악하여 최적화된 장비를 제공해드립니다.",
+  "employees": "36명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2019년 8월 13일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "https://www.nanojet-korea.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "101억 6,459만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N0x5SVl3T1JPNHZpNm9QWEY2eThrZz09"
+ },
  "s-d45da9459a": {
   "address": "충남 아산시 음봉면 스마트산단1로 40",
   "business": "반도체제조용기계,자동화장비 제조/부동산 임대/반도체장비 수리",
@@ -1491,6 +1555,22 @@
   "homepage": "http://www.withtech.co.kr",
   "industry": "물질 검사, 측정 및 분석기구 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Sm9MWTU3VFpUd0VNNUZTUk1xaXVXdz09"
+ },
+ "s-e6bc9d5a2c": {
+  "address": "경기 화성시 동탄구 메타폴리스로 54, 202호 (반송동,동탄파라곤2차)",
+  "business": "반도체제조장비,검사장비 도매",
+  "ceo": "김영호/버카트프릭/윤치성",
+  "checked": "2026-12-08",
+  "csn": "Q29tcUtsRUwxV3dLeHN2V1JQN3VUdz09",
+  "employees": "45명",
+  "form": "중소기업, 외국인 투자기업, 유한회사",
+  "founded": "2008년 12월 15일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.suss.com",
+  "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "revenue": "151억 6,829만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q29tcUtsRUwxV3dLeHN2V1JQN3VUdz09"
  },
  "s-eeb9bfe6f7": {
   "address": "인천 연수구 갯벌로145번길 16 (송도동,송도테크노파크)",
