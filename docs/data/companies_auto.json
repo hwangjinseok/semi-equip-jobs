@@ -117,7 +117,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=emJnS0RvUUxzcG1Td2lHRUcvZ0hVdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-bd71bbf6ac",
@@ -147,7 +147,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEZtR0lYbklyWmdNT25IOVZDaVhUdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-efae89fa92",
@@ -750,6 +750,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-0cc665a425",
+  "name": "에이씨엠리서치코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MmlBU082VFp2citxR3NwNTRZWE1qZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-23080f672f",
   "name": "에이에스에이씨",
   "group": "중소기업",
@@ -822,7 +837,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=REtmSkJvcWI2dEd6NDBURzk0OVFFdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-4ad77a23e5",
@@ -1185,6 +1200,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-8854ffc4e1",
+  "name": "이큐글로벌",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 일반 기계 및 장비 수리업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UkxYWS96SVJOUSs0V29YNEY3djZlZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-a82561c0e9",
   "name": "이텍솔루션",
   "group": "중소기업",
@@ -1470,6 +1500,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-7112eebec5",
+  "name": "테키스트",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=em5vZXlFanRUMHZvWDUrQ2NBZlZSQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-208b2356ae",
   "name": "텍슨",
   "group": "기타",
@@ -1650,6 +1695,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-c4c49cdc41",
+  "name": "포이스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WG1YcjNJUysxb3h6VURuYldNQzRQZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-8854debad2",
   "name": "퓨젠",
   "group": "중소기업",
@@ -1708,6 +1768,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-caad8019fc",
+  "name": "피케이엘",
+  "group": "대기업",
+  "type": "",
+  "business": "인쇄회로기판용 적층판 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=LzR4SWdOZmhQdmFsZkFLYllGcmMzZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-e1e0dbc06a",
