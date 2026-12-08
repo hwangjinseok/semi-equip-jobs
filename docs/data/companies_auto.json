@@ -240,6 +240,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-d5f6ff282b",
+  "name": "리빙케어",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "대구 달성군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K01tSjhwQ0xVRUp1QXg3Tm1LdXc1dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-232b4bff9a",
   "name": "리우",
   "group": "중소기업",
@@ -415,6 +430,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-9bd2e61e59",
+  "name": "송암시스콤",
+  "group": "기타",
+  "type": "",
+  "business": "유선 통신장비 제조업",
+  "site": "강원 원주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUlRVHlWT2xqWTZCK28xUTZNS3NNUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -1285,6 +1315,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-afed178e47",
+  "name": "큐엠씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안양시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K3pRQlM4ci96NE1sTnBXcXZleHRJUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
