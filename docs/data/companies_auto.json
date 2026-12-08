@@ -465,6 +465,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-e81db9ebef",
+  "name": "새너",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업처리공정 제어장비 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L0VFdEJmQmdLNjB2SkFzaUgrK21DQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cdb0c9b95e",
   "name": "선후솔루션",
   "group": "중소기업",
@@ -568,6 +583,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-db8fadb73a",
+  "name": "실트렉스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UWYweHRtMjZvQVNIY1pLUlJGMkt4UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-e515a4a02a",
@@ -840,6 +870,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-c9585084fb",
+  "name": "에스엔씨솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U282eG1GdVllejFEZTFaYXNxRUl5UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4337720e7c",
   "name": "에스엠아이",
   "group": "중소기업",
@@ -1063,6 +1108,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-14af92053e",
+  "name": "엑스티",
+  "group": "중소기업",
+  "type": "",
+  "business": "경성 인쇄회로기판 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TGwvdWVNUjRVZ2V2bGxneDdLa1dVdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-cb83c620cf",
