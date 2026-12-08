@@ -690,6 +690,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ed80e4df89",
+  "name": "아이텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 기술 시험, 검사 및 분석업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RW90UFpQYnlTMC91c1haQzRZQlhHdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-4edd50c06f",
   "name": "아이투아이",
   "group": "",
@@ -805,6 +820,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-275abbad0a",
+  "name": "에스에스피",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "인천 연수구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VkpXbjlaYWM5TGcrNEdLMlhET1FoUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -943,6 +973,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-026347d885",
+  "name": "에이원엔지니어링코리아(유)",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "인천 연수구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SWZEZVkrNHNseDFBaWk4K3JPNVdHUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-aad42a3b76",
@@ -1737,7 +1782,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-0512666ab9",
@@ -1918,6 +1963,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-7d702f6f5b",
+  "name": "티에스엘",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ell4TjlUZnZnYWtrRnVtNnl1Y29rZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-2b70cbc9db",
