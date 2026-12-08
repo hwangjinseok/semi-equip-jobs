@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>용어·면접 | 반도체 장비 채용</title>
+<meta name="description" content="반도체 장비 직무 용어와 면접 질문">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="semi.css">
+</head>
+<body data-page="guide">
+<nav class="gnav"><div class="gnav-in">
+  <a class="brand" href="index.html" aria-label="반도체 장비 채용"><span>반도체 장비 채용</span></a>
+  <a href="index.html">공고</a>
+  <a href="companies.html">회사</a>
+  <a href="guide.html" class="on">준비</a>
+  <a href="saved.html">즐겨찾기<b class="n" id="fav-n"></b></a>
+  <a class="checked" href="status.html" id="checked"></a>
+</div></nav>
+<header class="tile parchment slim"><div class="wrap act">
+  <nav class="ptabs" aria-label="준비"><h1>용어·면접</h1><a href="keywords.html">우대사항</a><a href="exams.html">시험 일정</a></nav>
+  <input class="search" type="search" id="f-q" placeholder="용어, 질문 검색" aria-label="검색">
+  <button type="button" class="chip drill-on" data-part="drill" aria-pressed="false">연습</button>
+</div></header>
+<div class="subnav"><div class="wrap">
+  <button type="button" class="chip on" data-part="" aria-pressed="true">전체</button>
+  <button type="button" class="chip" data-part="term" aria-pressed="false">용어</button>
+  <button type="button" class="chip" data-part="ask" aria-pressed="false">면접 질문</button>
+</div></div>
+<main class="section list"><div class="wrap">
+
+<section class="drill" id="drill" hidden>
+  <div class="drill-top">
+    <button type="button" class="chip on" data-drill="ask" aria-pressed="true">면접 질문</button>
+    <button type="button" class="chip" data-drill="term" aria-pressed="false">용어</button>
+    <select class="chip" id="d-scope" aria-label="범위"></select>
+    <button type="button" class="chip" data-dopt="weak" aria-pressed="false">미흡만</button>
+    <button type="button" class="chip" data-dopt="flip" aria-pressed="false" hidden>뜻 보고 맞히기</button>
+  </div>
+  <div class="drill-prog" id="d-prog"></div>
+  <div class="drill-card" id="d-card"></div>
+</section>
+
+<section class="guide" data-group="term">
+  <h2>8대 공정</h2>
+  <dl class="terms">
+    <div data-find><dt>웨이퍼</dt><dd>실리콘 잉곳을 얇게 잘라 연마한 원판. 300mm(12인치)가 주력, 200mm(8인치)도 사용.</dd></div>
+    <div data-find><dt>산화</dt><dd>웨이퍼 표면에 실리콘 산화막(SiO2)을 기르는 공정. 건식(산소)은 느리지만 막질이 치밀, 습식(수증기)은 빠르고 두껍게 성장.</dd></div>
+    <div data-find><dt>포토(노광)</dt><dd>감광액(PR)을 바르고 마스크의 패턴을 빛으로 옮기는 공정. 도포, 노광, 현상 순서.</dd></div>
+    <div data-find><dt>식각</dt><dd>필요 없는 막을 깎아 패턴을 만드는 공정. 플라즈마를 쓰는 건식과 약액을 쓰는 습식.</dd></div>
+    <div data-find><dt>증착</dt><dd>웨이퍼 위에 박막을 입히는 공정. CVD, ALD, PVD.</dd></div>
+    <div data-find><dt>이온 주입</dt><dd>불순물(도펀트) 이온을 가속해 실리콘에 넣어 전기적 특성을 만드는 공정. 뒤에 열처리로 활성화.</dd></div>
+    <div data-find><dt>금속 배선</dt><dd>소자를 잇는 금속 길을 만드는 공정. 구리는 홈을 파고 도금한 뒤 CMP로 갈아 내는 다마신 방식.</dd></div>
+    <div data-find><dt>EDS</dt><dd>웨이퍼 상태에서 칩의 전기적 특성을 검사해 양품을 가리는 공정. 프로브 카드로 접촉.</dd></div>
+    <div data-find><dt>패키징</dt><dd>칩을 잘라 기판에 붙이고 전기적으로 잇고 보호하는 공정.</dd></div>
+    <div data-find><dt>전공정 · 후공정</dt><dd>웨이퍼에 회로를 만드는 단계까지가 전공정, 테스트와 패키징이 후공정.</dd></div>
+    <div data-find><dt>FEOL · BEOL</dt><dd>트랜지스터를 만드는 앞 단계와 금속 배선을 올리는 뒤 단계.</dd></div>
+    <div data-find><dt>CMP</dt><dd>화학 반응과 기계적 연마로 웨이퍼 표면을 평탄하게 만드는 공정. 슬러리와 패드 사용.</dd></div>
+    <div data-find><dt>세정</dt><dd>파티클, 금속, 유기 오염을 없애는 공정. 공정 사이마다 들어가 전체 공정 수에서 비중이 큼. SC-1(암모니아, 과산화수소), SC-2(염산, 과산화수소), 불산.</dd></div>
+    <div data-find><dt>열처리(어닐링)</dt><dd>열을 가해 결함을 회복하고 도펀트를 활성화하는 공정. 여러 장을 넣는 퍼니스와 한 장씩 급속 가열하는 RTP.</dd></div>
+    <div data-find><dt>확산(Diffusion)</dt><dd>고온에서 불순물이 퍼지는 현상. 현장에서는 퍼니스 공정군을 묶어 부르는 말로도 씀.</dd></div>
+  </dl>
+</section>
+
+<section class="guide" data-group="term">
+  <h2>박막 · 식각 · 포토</h2>
+  <dl class="terms">
+    <div data-find><dt>CVD</dt><dd>기체 원료의 화학 반응으로 막을 입히는 방식. 저압에서 열로 반응시키는 LPCVD, 플라즈마로 온도를 낮춘 PECVD.</dd></div>
+    <div data-find><dt>ALD</dt><dd>원료(프리커서)와 반응 가스를 번갈아 넣어 원자층 단위로 쌓는 방식. 자기 제한 반응이라 두께 제어와 단차 피복성이 좋고 속도는 느림.</dd></div>
+    <div data-find><dt>PVD(스퍼터링)</dt><dd>플라즈마의 아르곤 이온으로 타깃을 때려 떨어져 나온 원자를 웨이퍼에 입히는 방식. 주로 금속막.</dd></div>
+    <div data-find><dt>프리커서</dt><dd>증착할 원소를 담은 원료 물질. 캐니스터에 담아 기화시켜 공급.</dd></div>
+    <div data-find><dt>단차 피복성(스텝 커버리지)</dt><dd>굴곡진 구조의 바닥과 옆면에 막이 고르게 입혀지는 정도. ALD, CVD, PVD 순으로 좋음.</dd></div>
+    <div data-find><dt>종횡비(A/R)</dt><dd>홀이나 트렌치의 깊이 대 폭 비율. 높을수록 식각과 증착이 어려움.</dd></div>
+    <div data-find><dt>균일도(Uniformity)</dt><dd>두께나 식각량이 고른 정도. 웨이퍼 안(WIW), 웨이퍼 간(WTW), 챔버 간으로 나눠 봄.</dd></div>
+    <div data-find><dt>증착 속도 · 식각 속도</dt><dd>단위 시간당 쌓이거나 깎이는 두께. Å/min, nm/min.</dd></div>
+    <div data-find><dt>선택비</dt><dd>깎으려는 막과 깎이면 안 되는 막(마스크, 하부막)의 식각 속도 비.</dd></div>
+    <div data-find><dt>등방성 · 이방성</dt><dd>모든 방향으로 같이 깎이는 식각과 수직 방향으로만 깎이는 식각. 건식 식각이 이방성 확보에 유리.</dd></div>
+    <div data-find><dt>RIE</dt><dd>반응성 이온 식각. 라디칼의 화학 반응과 이온 충돌을 함께 씀.</dd></div>
+    <div data-find><dt>종말점 검출(EPD)</dt><dd>식각이 끝나는 시점을 플라즈마 발광 변화(OES) 등으로 잡는 기능.</dd></div>
+    <div data-find><dt>PR</dt><dd>감광액. 빛을 받은 부분이 녹는 포지티브와 남는 네거티브.</dd></div>
+    <div data-find><dt>트랙</dt><dd>PR 도포(코터), 현상(디벨로퍼), 베이크를 하는 장비. 노광기와 붙여 씀.</dd></div>
+    <div data-find><dt>노광 광원</dt><dd>KrF(248nm), ArF(193nm), ArF 액침, EUV(13.5nm). 파장이 짧을수록 미세한 패턴.</dd></div>
+    <div data-find><dt>오버레이</dt><dd>아래층 패턴과 위층 패턴의 정렬 오차.</dd></div>
+    <div data-find><dt>CD</dt><dd>패턴의 선폭. CD-SEM으로 측정.</dd></div>
+    <div data-find><dt>스트립(애싱)</dt><dd>식각 뒤 남은 PR을 산소 플라즈마 등으로 없애는 공정.</dd></div>
+    <div data-find><dt>하드마스크</dt><dd>PR만으로 버티기 어려운 깊은 식각에서 마스크로 쓰는 막.</dd></div>
+    <div data-find><dt>도펀트</dt><dd>실리콘에 넣는 불순물. 붕소(p형), 인과 비소(n형).</dd></div>
+    <div data-find><dt>High-k · Low-k</dt><dd>유전율이 높은 막(게이트 절연막, 커패시터)과 낮은 막(배선 사이 절연).</dd></div>
+    <div data-find><dt>TSV</dt><dd>칩을 수직으로 뚫어 잇는 실리콘 관통 전극. 적층 메모리에 사용.</dd></div>
+    <div data-find><dt>HBM</dt><dd>D램을 여러 층 쌓아 TSV로 이은 고대역폭 메모리. TC 본더, 하이브리드 본딩 장비와 연결.</dd></div>
+    <div data-find><dt>하이브리드 본딩</dt><dd>범프 없이 구리와 절연막 면을 직접 붙이는 접합.</dd></div>
+  </dl>
+</section>
+
+<section class="guide" data-group="term">
+  <h2>진공 · 플라즈마 · 가스</h2>
+  <dl class="terms">
+    <div data-find><dt>진공</dt><dd>대기압보다 낮은 압력 상태. 오염을 줄이고, 평균자유행로를 늘리고, 플라즈마를 만들기 위해 사용.</dd></div>
+    <div data-find><dt>압력 단위</dt><dd>1 atm = 760 Torr = 약 1013 mbar = 약 101.3 kPa. 1 Torr = 약 133.3 Pa. 공정 압력은 mTorr에서 수 Torr.</dd></div>
+    <div data-find><dt>평균자유행로</dt><dd>기체 분자가 다른 분자와 부딪히기 전까지 가는 평균 거리. 압력이 낮을수록 길어짐.</dd></div>
+    <div data-find><dt>진공 영역</dt><dd>저진공(대기압 ~ 1 Torr), 중진공(1 ~ 10⁻³ Torr), 고진공(10⁻³ ~ 10⁻⁹ Torr), 초고진공(10⁻⁹ Torr 아래). 경계는 자료마다 조금씩 다름.</dd></div>
+    <div data-find><dt>드라이 펌프</dt><dd>오일을 쓰지 않는 저진공 펌프. 대기압에서부터 배기.</dd></div>
+    <div data-find><dt>터보 분자 펌프(TMP)</dt><dd>고속으로 도는 날개로 분자를 밀어내는 고진공 펌프. 뒤에 받쳐 주는 드라이 펌프가 필요.</dd></div>
+    <div data-find><dt>크라이오 펌프</dt><dd>극저온 면에 기체를 얼려 붙잡는 고진공 펌프. 주기적으로 재생.</dd></div>
+    <div data-find><dt>진공 게이지</dt><dd>압력 측정기. 피라니(저진공), 이온 게이지(고진공), 바라트론(CDG, 공정 압력 정밀 측정).</dd></div>
+    <div data-find><dt>리크</dt><dd>진공이 새는 것. 압력 상승률(ROR)로 확인하고 헬륨 리크 디텍터로 위치를 찾음.</dd></div>
+    <div data-find><dt>아웃개싱</dt><dd>챔버 벽이나 부품에 붙어 있던 기체가 나오는 현상. 베이킹으로 줄임.</dd></div>
+    <div data-find><dt>플라즈마</dt><dd>기체가 이온, 전자, 라디칼로 나뉜 상태. 전기장으로 만들며 식각, 증착, 스트립에 사용.</dd></div>
+    <div data-find><dt>CCP · ICP</dt><dd>평행한 두 전극 사이 전기장으로 만드는 용량 결합 플라즈마와 코일의 유도 전기장으로 만드는 유도 결합 플라즈마. ICP는 밀도가 높고 이온 에너지를 따로 제어.</dd></div>
+    <div data-find><dt>RF 제너레이터</dt><dd>플라즈마를 만드는 고주파 전원. 13.56MHz가 대표적.</dd></div>
+    <div data-find><dt>매처(매칭 네트워크)</dt><dd>전원과 플라즈마 부하의 임피던스를 맞춰 반사파를 줄이는 장치. 50Ω 정합.</dd></div>
+    <div data-find><dt>반사 전력</dt><dd>정합이 맞지 않아 전원으로 돌아오는 전력. 높으면 공정이 불안정.</dd></div>
+    <div data-find><dt>리모트 플라즈마(RPS)</dt><dd>챔버 밖에서 플라즈마를 만들어 라디칼만 보내는 방식. NF3를 쓰는 챔버 세정에 사용.</dd></div>
+    <div data-find><dt>쉬스</dt><dd>플라즈마와 벽·웨이퍼 사이의 얇은 층. 이온이 여기서 가속돼 웨이퍼에 수직으로 들어감.</dd></div>
+    <div data-find><dt>아킹</dt><dd>챔버 안의 이상 방전. 파티클과 부품 손상의 원인.</dd></div>
+    <div data-find><dt>MFC</dt><dd>가스 유량을 정밀하게 제어하는 장치. 단위는 sccm.</dd></div>
+    <div data-find><dt>스로틀 밸브(APC)</dt><dd>배기 쪽 열림 정도를 조절해 챔버 압력을 맞추는 밸브.</dd></div>
+    <div data-find><dt>스크러버</dt><dd>공정 뒤 유해 가스를 태우거나 물에 녹여 처리하는 설비.</dd></div>
+    <div data-find><dt>칠러</dt><dd>냉각수 온도를 맞춰 척과 챔버 벽 온도를 제어하는 설비.</dd></div>
+    <div data-find><dt>퍼지</dt><dd>질소 같은 불활성 가스를 흘려 남은 가스를 밀어내는 일.</dd></div>
+    <div data-find><dt>유틸리티</dt><dd>장비에 들어가는 전기, 공정 냉각수(PCW), 압축 건조 공기(CDA), 질소, 배기, 진공.</dd></div>
+  </dl>
+</section>
+
+<section class="guide" data-group="term">
+  <h2>장비 구조 · 부품</h2>
+  <dl class="terms">
+    <div data-find><dt>챔버</dt><dd>공정이 일어나는 밀폐 공간.</dd></div>
+    <div data-find><dt>매엽식 · 배치식</dt><dd>웨이퍼를 한 장씩 처리하는 방식과 여러 장을 한 번에 처리하는 방식.</dd></div>
+    <div data-find><dt>클러스터 툴</dt><dd>가운데 이송 챔버(TM) 둘레에 공정 챔버(PM) 여러 개를 붙인 구조.</dd></div>
+    <div data-find><dt>EFEM</dt><dd>대기 상태에서 FOUP의 웨이퍼를 꺼내 로드락으로 옮기는 장비 앞단 모듈. 대기 로봇과 얼라이너 포함.</dd></div>
+    <div data-find><dt>FOUP</dt><dd>300mm 웨이퍼 25장을 담는 밀폐 운반 용기.</dd></div>
+    <div data-find><dt>로드 포트(LPM)</dt><dd>FOUP을 올려 문을 여는 장치.</dd></div>
+    <div data-find><dt>로드락</dt><dd>대기와 진공 사이에서 압력을 바꾸는 중간 챔버.</dd></div>
+    <div data-find><dt>이송 챔버(TM)</dt><dd>진공 로봇이 웨이퍼를 공정 챔버로 옮기는 챔버.</dd></div>
+    <div data-find><dt>슬릿 밸브(게이트 밸브)</dt><dd>챔버 사이 웨이퍼 통로를 여닫는 밸브.</dd></div>
+    <div data-find><dt>정전척(ESC)</dt><dd>정전기 힘으로 웨이퍼를 잡는 척. 웨이퍼 뒷면에 헬륨을 채워 열을 전달.</dd></div>
+    <div data-find><dt>히터</dt><dd>웨이퍼를 공정 온도로 올리는 부품. 증착 장비는 세라믹 히터.</dd></div>
+    <div data-find><dt>샤워헤드</dt><dd>가스를 웨이퍼 위에 고르게 뿌리는 판.</dd></div>
+    <div data-find><dt>포커스 링 · 엣지 링</dt><dd>웨이퍼 가장자리의 플라즈마를 고르게 하는 소모성 링. 실리콘, SiC, 쿼츠.</dd></div>
+    <div data-find><dt>라이너</dt><dd>챔버 벽을 보호하는 교체형 부품.</dd></div>
+    <div data-find><dt>뷰포트</dt><dd>챔버 안을 보거나 광학 센서를 다는 창.</dd></div>
+    <div data-find><dt>오링</dt><dd>진공 밀봉용 고무 링. 재질에 따라 내열성, 내플라즈마성이 다름.</dd></div>
+    <div data-find><dt>리프트 핀</dt><dd>웨이퍼를 척에서 들어 올리는 핀.</dd></div>
+    <div data-find><dt>얼라이너</dt><dd>웨이퍼의 노치와 중심을 맞추는 장치.</dd></div>
+    <div data-find><dt>인터락</dt><dd>위험 조건에서 동작을 막는 안전 회로. 하드웨어 인터락과 소프트웨어 인터락.</dd></div>
+    <div data-find><dt>EMO</dt><dd>비상 정지 버튼.</dd></div>
+    <div data-find><dt>PLC</dt><dd>밸브, 센서, 모터의 동작 순서를 제어하는 제어기.</dd></div>
+    <div data-find><dt>레시피</dt><dd>스텝별 가스, 압력, 온도, RF 전력, 시간을 정한 공정 조건표.</dd></div>
+    <div data-find><dt>SECS/GEM</dt><dd>장비와 공장 호스트가 통신하는 SEMI 표준 규약.</dd></div>
+    <div data-find><dt>FDC</dt><dd>장비 센서 값을 실시간으로 감시해 이상을 잡는 시스템.</dd></div>
+    <div data-find><dt>OHT</dt><dd>천장 레일로 FOUP을 나르는 물류 장치.</dd></div>
+  </dl>
+</section>
+
+<section class="guide" data-group="term">
+  <h2>성능 · 운영 지표</h2>
+  <dl class="terms">
+    <div data-find><dt>스루풋(WPH)</dt><dd>시간당 처리 웨이퍼 수.</dd></div>
+    <div data-find><dt>가동률(업타임)</dt><dd>장비가 생산 가능한 상태였던 시간 비율.</dd></div>
+    <div data-find><dt>MTBF</dt><dd>평균 고장 간격. 길수록 좋음.</dd></div>
+    <div data-find><dt>MTTR</dt><dd>평균 수리 시간. 짧을수록 좋음.</dd></div>
+    <div data-find><dt>MTBC</dt><dd>세정(PM)과 세정 사이의 평균 시간 또는 웨이퍼 매수.</dd></div>
+    <div data-find><dt>수율</dt><dd>투입 대비 양품 비율.</dd></div>
+    <div data-find><dt>파티클</dt><dd>웨이퍼에 떨어지는 미세 입자. 장비 합격 기준의 핵심 항목으로 크기별 개수를 봄.</dd></div>
+    <div data-find><dt>Cpk</dt><dd>규격 대비 공정 산포를 나타내는 공정 능력 지수. 1.33 이상을 흔히 요구.</dd></div>
+    <div data-find><dt>SPC</dt><dd>관리도로 공정 값의 변동을 감시하는 통계적 공정 관리.</dd></div>
+    <div data-find><dt>DOE</dt><dd>실험계획법. 적은 실험으로 인자의 영향을 가리는 방법.</dd></div>
+    <div data-find><dt>클린룸 등급</dt><dd>공기 중 입자 수로 정한 청정도. Class 10, 100, 1000 또는 ISO 등급.</dd></div>
+    <div data-find><dt>CoO</dt><dd>장비 소유 비용. 장비 가격, 소모품, 가동률, 스루풋을 합쳐 웨이퍼당 비용으로 봄.</dd></div>
+  </dl>
+</section>
+
+<section class="guide" data-group="field">
+  <h2>현업 용어</h2>
+  <dl class="terms">
+    <div data-find><dt>셋업(Set-up)</dt><dd>장비를 고객사 팹에 들여 설치하고 공정이 나올 때까지 맞추는 일. 반입, 도킹, 훅업, 전원 투입, 리크 체크, 공정 평가 순서.</dd></div>
+    <div data-find><dt>훅업</dt><dd>장비에 가스, 배기, 냉각수, 전기 배관·배선을 잇는 일.</dd></div>
+    <div data-find><dt>도킹</dt><dd>모듈과 모듈, 본체와 EFEM을 맞붙여 조립하는 일.</dd></div>
+    <div data-find><dt>레벨링</dt><dd>장비 수평을 맞추는 일.</dd></div>
+    <div data-find><dt>티칭</dt><dd>로봇이 웨이퍼를 놓고 집는 위치를 가르치는 일.</dd></div>
+    <div data-find><dt>PM</dt><dd>예방 정비. 주기에 맞춰 챔버를 열고 부품을 세정·교체. 공정 챔버도 PM이라고 부르므로 문맥으로 구분.</dd></div>
+    <div data-find><dt>BM</dt><dd>고장 정비. 장비가 멈춘 뒤 하는 수리.</dd></div>
+    <div data-find><dt>웨트 클리닝</dt><dd>챔버를 대기에 열고 부품을 닦는 세정.</dd></div>
+    <div data-find><dt>인시튜 클리닝</dt><dd>챔버를 열지 않고 플라즈마로 하는 세정.</dd></div>
+    <div data-find><dt>시즈닝</dt><dd>PM 뒤 더미 웨이퍼를 돌려 챔버 상태를 안정시키는 일.</dd></div>
+    <div data-find><dt>백업</dt><dd>PM 뒤 장비를 다시 생산 가능 상태로 올리는 일. 펌핑, 리크 체크, 시즈닝, 파티클과 공정 확인.</dd></div>
+    <div data-find><dt>퀄(Qual)</dt><dd>장비나 공정이 기준을 만족하는지 확인하는 평가. 통과해야 양산에 투입.</dd></div>
+    <div data-find><dt>턴온</dt><dd>셋업한 장비를 처음 켜서 동작을 확인하는 단계.</dd></div>
+    <div data-find><dt>마라톤 테스트</dt><dd>웨이퍼를 연속으로 돌려 이송과 장비 안정성을 확인하는 시험.</dd></div>
+    <div data-find><dt>더미 웨이퍼</dt><dd>조건 맞추기나 시즈닝에 쓰는 비생산 웨이퍼.</dd></div>
+    <div data-find><dt>런 · 랏</dt><dd>공정을 한 번 진행하는 것과, 함께 움직이는 웨이퍼 묶음(보통 25장).</dd></div>
+    <div data-find><dt>다운</dt><dd>장비가 멈춘 상태.</dd></div>
+    <div data-find><dt>알람</dt><dd>장비가 이상을 감지해 경고하거나 멈춘 상태. 로그로 원인을 추적.</dd></div>
+    <div data-find><dt>트러블슈팅</dt><dd>증상에서 원인을 좁혀 조치하는 일.</dd></div>
+    <div data-find><dt>개조 · 업그레이드</dt><dd>설치된 장비의 부품이나 구조를 바꾸는 작업.</dd></div>
+    <div data-find><dt>팹(FAB) · 라인</dt><dd>반도체 생산 공장과 그 안의 생산 구역.</dd></div>
+    <div data-find><dt>방진복 · 스막룸</dt><dd>클린룸 작업복과 갈아입는 곳.</dd></div>
+    <div data-find><dt>서브팹</dt><dd>팹 아래층. 펌프, 스크러버, 칠러 같은 부대 설비가 있는 곳.</dd></div>
+    <div data-find><dt>상주</dt><dd>고객사 팹에 머물며 장비를 관리하는 근무 형태.</dd></div>
+    <div data-find><dt>콜 대응</dt><dd>고객사 호출에 맞춰 출동해 조치하는 일.</dd></div>
+    <div data-find><dt>워런티</dt><dd>무상 보증 기간. 끝나면 유상 서비스 계약.</dd></div>
+    <div data-find><dt>데모</dt><dd>고객사 평가용으로 장비를 넣거나 웨이퍼를 받아 공정을 보여 주는 일. 양산 수주 전 단계.</dd></div>
+    <div data-find><dt>PO</dt><dd>구매 주문서.</dd></div>
+    <div data-find><dt>FAT · SAT</dt><dd>출하 전 제조사 공장에서 하는 검수와 고객사 설치 뒤 하는 검수.</dd></div>
+    <div data-find><dt>BOM</dt><dd>자재 명세서.</dd></div>
+    <div data-find><dt>ECN</dt><dd>설계 변경 통지.</dd></div>
+    <div data-find><dt>SOP · 체크시트</dt><dd>작업 표준서와 점검표.</dd></div>
+    <div data-find><dt>LOTO</dt><dd>정비 중 전원과 가스를 잠그고 표지를 다는 안전 절차.</dd></div>
+    <div data-find><dt>MSDS</dt><dd>물질안전보건자료.</dd></div>
+    <div data-find><dt>특수가스</dt><dd>실란, 암모니아, NF3, 염소, 불화수소 같은 독성·가연성 공정 가스.</dd></div>
+    <div data-find><dt>SEMI S2</dt><dd>반도체 장비의 환경·보건·안전 지침.</dd></div>
+    <div data-find><dt>엔드유저(소자 업체)</dt><dd>삼성전자, SK하이닉스처럼 장비를 사서 칩을 만드는 회사.</dd></div>
+  </dl>
+</section>
+
+<section class="guide" data-group="field">
+  <h2>직무</h2>
+  <dl class="terms">
+    <div data-find><dt>CS 엔지니어(FSE)</dt><dd>고객사에서 장비 셋업, 정비, 고장 대응을 맡는 직무. 필드 서비스 엔지니어.</dd></div>
+    <div data-find><dt>공정 엔지니어</dt><dd>고객 요구에 맞는 공정 조건을 개발하고 데모와 양산 평가를 맡는 직무.</dd></div>
+    <div data-find><dt>기구 설계</dt><dd>챔버, 프레임, 이송부 같은 기계 구조를 3D CAD로 설계하는 직무.</dd></div>
+    <div data-find><dt>전장 설계</dt><dd>전원, 배선, 제어반, 인터락 회로를 설계하는 직무.</dd></div>
+    <div data-find><dt>제어 SW</dt><dd>장비의 동작 순서, 화면, 통신을 만드는 직무. PLC 또는 PC 기반.</dd></div>
+    <div data-find><dt>제조(조립) · 제조 기술</dt><dd>장비를 조립하고 출하 전 기능을 확인하는 직무와, 조립 방법과 표준을 만드는 직무.</dd></div>
+    <div data-find><dt>품질</dt><dd>부품 수입 검사, 출하 검사, 고객 불량 대응, 협력사 관리를 맡는 직무.</dd></div>
+    <div data-find><dt>기술 영업</dt><dd>고객사 요구를 받아 사양을 협의하고 수주까지 이끄는 직무.</dd></div>
+  </dl>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>지원 동기 · 공통</h2>
+  <div class="asks">
+    <details data-find><summary>왜 소자 업체가 아니라 장비 회사입니까?</summary><ul><li>장비 하나를 깊게 다루는 일의 성격</li><li>여러 고객사의 공정을 경험</li><li>지원 회사 장비가 쓰이는 공정과 본인 전공의 접점</li></ul></details>
+    <details data-find><summary>우리 회사 장비와 경쟁사를 아는 대로 말해 보세요.</summary><ul><li>주력 장비와 쓰이는 공정</li><li>국내외 경쟁사 한두 곳과 차이</li><li>주요 고객사와 최근 수주·투자 소식</li></ul></details>
+    <details data-find><summary>지원한 직무가 하는 일을 설명해 보세요.</summary><ul><li>하루 업무를 구체적으로</li><li>다른 직무와 맞닿는 지점</li><li>신입이 처음 맡는 일</li></ul></details>
+    <details data-find><summary>전공이 직무와 어떻게 이어집니까?</summary><ul><li>수강 과목과 실험을 직무 용어로</li><li>장비를 직접 다뤄 본 경험</li><li>모자란 부분과 채우는 계획</li></ul></details>
+    <details data-find><summary>고객사 상주나 교대 근무가 가능합니까?</summary><ul><li>가능 여부를 분명히</li><li>체력과 생활 관리 근거</li><li>근무지 이동에 대한 생각</li></ul></details>
+    <details data-find><summary>해외 출장이나 파견이 가능합니까?</summary><ul><li>가능한 기간</li><li>외국어 수준과 준비</li><li>해외 고객사 대응에서 기대하는 점</li></ul></details>
+    <details data-find><summary>클린룸에서 일해 본 적이 있습니까?</summary><ul><li>교내 팹, 공정 실습 경험</li><li>방진복, 반입 절차 같은 규칙</li><li>없으면 비슷한 통제 환경 경험</li></ul></details>
+    <details data-find><summary>5년 뒤 어떤 엔지니어가 되고 싶습니까?</summary><ul><li>한 장비를 혼자 책임지는 수준</li><li>후배에게 가르칠 수 있는 분야</li><li>회사 로드맵과 연결</li></ul></details>
+    <details data-find><summary>팀에서 의견이 부딪혔던 경험을 말해 보세요.</summary><ul><li>상황, 역할, 행동, 결과 순서</li><li>데이터로 합의한 과정</li><li>결과는 숫자로</li></ul></details>
+    <details data-find><summary>실패에서 배운 경험이 있습니까?</summary><ul><li>원인을 본인 쪽에서</li><li>다시 일어나지 않게 바꾼 방법</li><li>그 뒤 같은 상황의 결과</li></ul></details>
+    <details data-find><summary>일정이 급한데 안전 절차를 건너뛰자는 말이 나오면 어떻게 하겠습니까?</summary><ul><li>절차를 지킨다는 결론을 먼저</li><li>독성 가스, 고전압, 고온을 다루는 현장</li><li>일정은 인원과 순서 조정으로 해결</li></ul></details>
+    <details data-find><summary>영어로 기술 문서를 읽고 쓸 수 있습니까?</summary><ul><li>매뉴얼, 도면, 메일 경험</li><li>어학 성적</li><li>외국계는 본사와의 소통 빈도</li></ul></details>
+  </div>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>공정 지식</h2>
+  <div class="asks">
+    <details data-find><summary>반도체 8대 공정을 설명해 보세요.</summary><ul><li>웨이퍼 제조, 산화, 포토, 식각, 증착·이온 주입, 금속 배선, EDS, 패키징</li><li>지원 회사 장비가 들어가는 공정을 더 자세히</li></ul></details>
+    <details data-find><summary>건식 식각과 습식 식각의 차이는 무엇입니까?</summary><ul><li>건식: 플라즈마, 이방성, 미세 패턴</li><li>습식: 약액, 등방성, 선택비와 처리량</li><li>쓰이는 곳의 예</li></ul></details>
+    <details data-find><summary>CVD와 ALD의 차이는 무엇입니까?</summary><ul><li>CVD: 원료를 함께 넣어 연속 반응, 속도 빠름</li><li>ALD: 번갈아 넣는 자기 제한 반응, 원자층 단위</li><li>단차 피복성과 두께 제어는 ALD, 생산성은 CVD</li></ul></details>
+    <details data-find><summary>PVD와 CVD의 차이는 무엇입니까?</summary><ul><li>PVD: 물리적으로 떼어 내 입힘, 금속막, 단차 피복성 낮음</li><li>CVD: 화학 반응, 절연막과 금속막, 피복성 좋음</li></ul></details>
+    <details data-find><summary>PECVD는 왜 씁니까?</summary><ul><li>플라즈마로 반응 에너지를 줘 낮은 온도에서 증착</li><li>금속 배선 뒤 공정처럼 고온을 못 쓰는 단계</li></ul></details>
+    <details data-find><summary>단차 피복성이 왜 중요합니까?</summary><ul><li>종횡비가 큰 구조의 옆면과 바닥</li><li>피복이 나쁘면 보이드, 단선</li><li>3D 낸드, D램 커패시터 예</li></ul></details>
+    <details data-find><summary>선택비와 이방성을 설명해 보세요.</summary><ul><li>선택비: 대상 막과 마스크·하부막의 식각 속도 비</li><li>이방성: 수직 방향 식각</li><li>이온 에너지와 화학 반응의 균형</li></ul></details>
+    <details data-find><summary>포토 공정 순서를 말해 보세요.</summary><ul><li>표면 처리, PR 도포, 소프트 베이크, 노광, 노광 후 베이크, 현상, 하드 베이크</li><li>트랙과 노광기의 역할</li></ul></details>
+    <details data-find><summary>EUV는 왜 필요합니까?</summary><ul><li>13.5nm 파장으로 더 미세한 패턴</li><li>멀티 패터닝 횟수 감소</li><li>진공, 반사 광학계, 펠리클 같은 장비 쪽 과제</li></ul></details>
+    <details data-find><summary>CMP는 왜 필요합니까?</summary><ul><li>층을 쌓을수록 생기는 단차를 평탄화</li><li>노광 초점 여유 확보</li><li>구리 배선 다마신 공정</li></ul></details>
+    <details data-find><summary>세정 공정이 왜 중요합니까?</summary><ul><li>파티클과 금속 오염이 수율에 직결</li><li>공정 사이마다 반복</li><li>미세 패턴 쓰러짐 같은 과제</li></ul></details>
+    <details data-find><summary>이온 주입 뒤에 열처리를 하는 이유는 무엇입니까?</summary><ul><li>주입으로 깨진 결정 회복</li><li>도펀트를 격자 자리에 넣어 활성화</li><li>확산을 줄이려는 급속 열처리</li></ul></details>
+    <details data-find><summary>웨이퍼 안 균일도가 나빠지는 원인을 말해 보세요.</summary><ul><li>가스 흐름과 샤워헤드</li><li>온도 분포(히터, 척)</li><li>플라즈마 밀도 분포, 가장자리 효과</li><li>배기 방향</li></ul></details>
+    <details data-find><summary>파티클은 어디서 생기고 어떻게 줄입니까?</summary><ul><li>챔버 벽 부산물 박리, 아킹, 이송부 마찰, 가스 라인</li><li>인시튜 세정과 PM 주기</li><li>시즈닝, 부품 재질과 코팅</li></ul></details>
+    <details data-find><summary>HBM이 무엇이고 어떤 장비가 필요합니까?</summary><ul><li>D램을 쌓아 TSV로 이은 메모리</li><li>TSV 식각·증착, 본딩(TC 본더, 하이브리드 본딩), 검사</li><li>지원 회사 장비와의 관계</li></ul></details>
+    <details data-find><summary>미세화가 어려워지면서 구조가 어떻게 바뀌고 있습니까?</summary><ul><li>GAA, 3D 낸드 고단화, D램 커패시터 고종횡비</li><li>ALD, 고종횡비 식각, 선택적 공정 수요</li><li>장비 회사에 생기는 기회</li></ul></details>
+  </div>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>진공 · 플라즈마 · 장비</h2>
+  <div class="asks">
+    <details data-find><summary>반도체 공정에 진공이 왜 필요합니까?</summary><ul><li>오염원 제거</li><li>평균자유행로 확보</li><li>플라즈마 생성과 반응 제어</li></ul></details>
+    <details data-find><summary>진공 펌프의 종류와 배기 순서를 말해 보세요.</summary><ul><li>드라이 펌프로 저진공까지</li><li>터보 분자 펌프나 크라이오 펌프로 고진공</li><li>터보 펌프 뒤에 받쳐 주는 펌프가 필요한 이유</li></ul></details>
+    <details data-find><summary>챔버 압력이 안 내려갈 때 확인 순서를 말해 보세요.</summary><ul><li>압력 상승률로 리크와 아웃개싱 구분</li><li>최근에 연 곳, 오링, 피팅부터</li><li>헬륨 리크 디텍터</li><li>펌프와 밸브 상태</li></ul></details>
+    <details data-find><summary>플라즈마가 무엇이고 어떻게 만듭니까?</summary><ul><li>이온, 전자, 라디칼이 섞인 이온화된 기체</li><li>저압 가스에 RF 전기장</li><li>전자 충돌로 이온화가 유지</li></ul></details>
+    <details data-find><summary>CCP와 ICP의 차이는 무엇입니까?</summary><ul><li>CCP: 평행 전극, 구조 단순, 이온 에너지 높음</li><li>ICP: 코일, 고밀도, 밀도와 이온 에너지를 따로 제어</li><li>쓰이는 공정의 예</li></ul></details>
+    <details data-find><summary>매처는 무슨 일을 합니까?</summary><ul><li>전원 50Ω과 플라즈마 부하의 임피던스 정합</li><li>반사 전력 최소화</li><li>플라즈마 상태에 따라 가변 커패시터로 추종</li></ul></details>
+    <details data-find><summary>반사 전력이 갑자기 올라가면 무엇을 봅니까?</summary><ul><li>매처 동작과 위치 값</li><li>RF 케이블, 커넥터 접촉</li><li>챔버 부품 조립 상태, 아킹 흔적</li><li>레시피 조건 변화</li></ul></details>
+    <details data-find><summary>MFC의 원리를 설명해 보세요.</summary><ul><li>가스가 흐르며 옮기는 열로 질량 유량 측정</li><li>밸브를 조절해 설정값 유지</li><li>가스 종류별 보정</li></ul></details>
+    <details data-find><summary>정전척은 어떻게 웨이퍼를 잡고, 헬륨은 왜 넣습니까?</summary><ul><li>전극에 전압을 걸어 정전기 힘으로 흡착</li><li>진공에서는 열 전달이 나빠 뒷면에 헬륨</li><li>웨이퍼 온도 균일도</li></ul></details>
+    <details data-find><summary>클러스터 툴에서 웨이퍼가 움직이는 순서를 말해 보세요.</summary><ul><li>FOUP, 로드 포트, EFEM 대기 로봇, 얼라이너</li><li>로드락에서 진공으로</li><li>이송 챔버 진공 로봇, 공정 챔버</li><li>돌아올 때는 반대 순서</li></ul></details>
+    <details data-find><summary>챔버 압력은 어떻게 제어합니까?</summary><ul><li>MFC로 들어가는 유량</li><li>스로틀 밸브로 배기 속도</li><li>압력 게이지 값으로 되먹임</li></ul></details>
+    <details data-find><summary>인터락이 왜 필요합니까?</summary><ul><li>독성·가연성 가스, 고전압, 고온, 구동부</li><li>사람의 실수와 소프트웨어 오류에 대비한 하드웨어 차단</li><li>임의로 해제하지 않는 원칙</li></ul></details>
+    <details data-find><summary>MTBF와 MTTR을 설명해 보세요.</summary><ul><li>평균 고장 간격과 평균 수리 시간</li><li>가동률과의 관계</li><li>늘리고 줄이는 방법: 부품 수명 관리, 정비 표준화</li></ul></details>
+  </div>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>CS · 필드 엔지니어</h2>
+  <div class="asks">
+    <details data-find><summary>장비 셋업 순서를 말해 보세요.</summary><ul><li>반입, 위치 잡기, 레벨링, 도킹</li><li>유틸리티 훅업, 전원 투입</li><li>리크 체크, 로봇 티칭, 인터락 확인</li><li>공정 평가와 퀄</li></ul></details>
+    <details data-find><summary>PM과 BM의 차이는 무엇입니까?</summary><ul><li>PM: 계획된 예방 정비</li><li>BM: 고장 뒤 수리</li><li>PM을 잘해 BM을 줄이는 것이 목표</li></ul></details>
+    <details data-find><summary>PM을 마친 뒤 장비를 다시 올리는 순서를 말해 보세요.</summary><ul><li>조립 확인, 펌핑, 리크 체크</li><li>온도 안정화, 시즈닝</li><li>파티클과 공정 결과 확인 뒤 인계</li></ul></details>
+    <details data-find><summary>장비가 멈춰 고객이 강하게 항의하면 어떻게 하겠습니까?</summary><ul><li>현재 상태와 예상 복구 시간을 먼저 공유</li><li>임시 조치와 근본 조치를 구분</li><li>약속한 시각마다 진행 보고</li><li>사내 지원 요청</li></ul></details>
+    <details data-find><summary>원인을 모르는 알람이 반복되면 어떻게 접근하겠습니까?</summary><ul><li>발생 조건 기록: 레시피, 스텝, 시각, 직전 작업</li><li>로그와 센서 추세 비교</li><li>가설을 하나씩 바꿔 확인</li><li>이력 공유와 본사 문의</li></ul></details>
+    <details data-find><summary>혼자 해결하기 어려운 문제를 만나면 어떻게 하겠습니까?</summary><ul><li>시도한 내용과 데이터를 정리해 보고</li><li>선임, 본사에 빠르게 요청</li><li>해결 뒤 문서로 남김</li></ul></details>
+    <details data-find><summary>야간이나 주말 호출이 잦을 수 있는데 괜찮습니까?</summary><ul><li>가능 여부와 근거</li><li>교대와 대기 방식에 대한 이해</li><li>체력 관리</li></ul></details>
+    <details data-find><summary>정비 작업 전에 확인할 안전 사항을 말해 보세요.</summary><ul><li>전원과 가스 차단, 잠금과 표지(LOTO)</li><li>잔류 가스 퍼지, 잔류 전압과 온도</li><li>보호구, 2인 작업, 작업 허가</li></ul></details>
+    <details data-find><summary>고객사에서 본 정보를 다른 고객사에서 물으면 어떻게 하겠습니까?</summary><ul><li>말하지 않는다는 결론</li><li>기밀 유지 계약</li><li>장비 회사가 신뢰로 일하는 구조</li></ul></details>
+    <details data-find><summary>체력이나 손기술을 보여 줄 수 있는 경험이 있습니까?</summary><ul><li>장비 분해 조립, 실험 장치 제작</li><li>공구 사용 경험</li><li>오래 서서 일한 경험</li></ul></details>
+  </div>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>설계 · SW</h2>
+  <div class="asks">
+    <details data-find><summary>진공 챔버를 설계할 때 무엇을 고려합니까?</summary><ul><li>대기압 하중에 대한 강성과 변형</li><li>밀봉 구조와 오링 홈</li><li>재질과 표면 처리, 아웃개싱</li><li>가스 흐름과 배기 대칭, 정비 편의</li></ul></details>
+    <details data-find><summary>챔버와 부품 재질은 어떻게 고릅니까?</summary><ul><li>알루미늄 아노다이징, 스테인리스, 세라믹, 쿼츠</li><li>내플라즈마성, 내식성, 열전도</li><li>금속 오염과 파티클</li></ul></details>
+    <details data-find><summary>공차와 끼워맞춤을 설명해 보세요.</summary><ul><li>치수 공차와 기하 공차</li><li>헐거운, 중간, 억지 끼워맞춤</li><li>공차를 좁히면 오르는 가공비</li></ul></details>
+    <details data-find><summary>3D CAD로 설계한 경험을 말해 보세요.</summary><ul><li>사용한 도구와 부품 수</li><li>조립 간섭 확인, 도면 출도</li><li>제작 뒤 고친 점</li></ul></details>
+    <details data-find><summary>온도가 오르내리는 부품을 설계할 때 주의할 점은 무엇입니까?</summary><ul><li>재질별 열팽창 차이</li><li>체결부 풀림과 응력</li><li>웨이퍼 위치 정밀도에 주는 영향</li></ul></details>
+    <details data-find><summary>인터락 회로는 어떻게 구성합니까?</summary><ul><li>센서, 안전 릴레이, 차단 대상</li><li>소프트웨어를 거치지 않는 하드웨어 경로</li><li>고장 시 안전한 쪽으로 동작</li></ul></details>
+    <details data-find><summary>RF를 쓰는 장비에서 노이즈 대책은 무엇입니까?</summary><ul><li>접지와 차폐</li><li>전원선과 신호선 분리</li><li>필터, 절연</li></ul></details>
+    <details data-find><summary>PLC 제어와 PC 제어의 차이는 무엇입니까?</summary><ul><li>PLC: 안정성, 순차 제어, 현장 유지보수</li><li>PC: 복잡한 연산, 화면, 데이터 처리</li><li>둘을 나눠 쓰는 구조</li></ul></details>
+    <details data-find><summary>장비 제어 SW는 어떤 구조로 만듭니까?</summary><ul><li>화면, 스케줄러, 모듈 제어, 장치 드라이버 계층</li><li>상태 머신</li><li>알람과 로그, 레시피 관리</li></ul></details>
+    <details data-find><summary>여러 장치를 동시에 제어할 때 주의할 점은 무엇입니까?</summary><ul><li>멀티스레드 동기화와 교착</li><li>타임아웃과 재시도</li><li>인터락 조건 확인 시점</li></ul></details>
+    <details data-find><summary>SECS/GEM을 설명해 보세요.</summary><ul><li>장비와 호스트 사이 SEMI 표준 통신</li><li>상태 보고, 원격 명령, 레시피, 알람, 데이터 수집</li><li>팹 자동화의 전제</li></ul></details>
+    <details data-find><summary>현장에서만 나오는 버그는 어떻게 잡습니까?</summary><ul><li>로그 설계와 재현 조건 수집</li><li>시뮬레이터</li><li>수정 뒤 회귀 시험과 버전 관리</li></ul></details>
+  </div>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>공정 엔지니어</h2>
+  <div class="asks">
+    <details data-find><summary>실험계획법을 써 본 경험이 있습니까?</summary><ul><li>인자와 수준 선정</li><li>주효과와 교호작용</li><li>결과로 정한 조건</li></ul></details>
+    <details data-find><summary>박막을 분석하는 장비를 아는 대로 말해 보세요.</summary><ul><li>두께: 엘립소미터</li><li>구조와 단면: SEM, TEM, XRD</li><li>조성: XPS, SIMS</li><li>표면: AFM</li><li>면저항: 4-포인트 프로브</li></ul></details>
+    <details data-find><summary>데모 평가에서 고객 스펙을 못 맞추면 어떻게 하겠습니까?</summary><ul><li>어느 항목이 얼마나 벗어났는지 정리</li><li>레시피로 풀 문제와 하드웨어로 풀 문제 구분</li><li>일정과 대안을 고객에게 공유</li></ul></details>
+    <details data-find><summary>레시피를 최적화하는 순서를 말해 보세요.</summary><ul><li>목표 항목과 우선순위</li><li>인자별 경향 파악</li><li>균일도, 파티클, 스루풋의 절충</li><li>재현성 확인</li></ul></details>
+    <details data-find><summary>증착 속도와 막질이 부딪히면 무엇을 우선합니까?</summary><ul><li>고객 스펙이 기준</li><li>막질을 만족하는 범위에서 속도</li><li>스루풋은 하드웨어 구성으로 보완</li></ul></details>
+    <details data-find><summary>연구실 공정과 양산 공정의 차이는 무엇이라고 생각합니까?</summary><ul><li>재현성과 균일도</li><li>파티클과 가동률</li><li>수천 장을 돌려도 유지되는 조건</li></ul></details>
+  </div>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>품질</h2>
+  <div class="asks">
+    <details data-find><summary>장비 회사의 품질 부서는 무슨 일을 합니까?</summary><ul><li>부품 수입 검사, 조립 공정 검사, 출하 검사</li><li>고객 불량 접수와 재발 방지</li><li>협력사 품질 관리, ISO 9001</li></ul></details>
+    <details data-find><summary>고객사에서 불량이 접수되면 어떻게 처리합니까?</summary><ul><li>현상 확인과 봉쇄 조치</li><li>원인 분석</li><li>시정 조치와 재발 방지, 수평 전개</li><li>8D 보고서</li></ul></details>
+    <details data-find><summary>Cpk를 설명해 보세요.</summary><ul><li>규격 폭 대비 산포와 치우침</li><li>1.33 이상 요구가 일반적</li><li>낮을 때 산포를 줄일지 중심을 옮길지</li></ul></details>
+    <details data-find><summary>협력사 부품 불량이 반복되면 어떻게 하겠습니까?</summary><ul><li>검사 강화로 유출 차단</li><li>협력사 공정 점검과 개선 요구</li><li>도면과 검사 기준이 명확한지 확인</li></ul></details>
+  </div>
+</section>
+
+<section class="guide" data-group="ask">
+  <h2>면접 끝에 물어볼 질문</h2>
+  <div class="asks">
+    <details data-find><summary>입사하면 어떤 장비와 고객사를 맡게 됩니까?</summary><ul><li>담당 장비군</li><li>근무지와 상주 여부</li></ul></details>
+    <details data-find><summary>신입 교육은 어떻게 진행됩니까?</summary><ul><li>사내 교육 기간</li><li>현장 투입 시점과 선임 동행 기간</li></ul></details>
+    <details data-find><summary>교대와 호출 대기는 어떻게 운영합니까?</summary><ul><li>교대 주기</li><li>대기 수당과 대체 휴무</li></ul></details>
+    <details data-find><summary>해외 출장은 얼마나 자주, 얼마나 길게 갑니까?</summary><ul><li>지역과 기간</li><li>신입이 처음 나가는 시점</li></ul></details>
+    <details data-find><summary>팀에서 지금 가장 힘을 쏟는 과제는 무엇입니까?</summary><ul><li>신규 장비, 고객사 확대 등</li><li>신입이 맡을 수 있는 일</li></ul></details>
+    <details data-find><summary>입사 전에 공부해 오면 좋은 것이 있습니까?</summary><ul><li>장비 매뉴얼에 나오는 기본 지식</li><li>CAD, PLC, 통계 같은 도구</li></ul></details>
+  </div>
+</section>
+
+</div></main>
+<footer><div class="wrap">
+  <p><a href="status.html">수집 현황</a></p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

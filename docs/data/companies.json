@@ -1,0 +1,1379 @@
+[
+ {
+  "id": "semes",
+  "name": "세메스",
+  "group": "",
+  "type": "전공정",
+  "business": "세정, 포토 트랙, 식각, 물류 자동화",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "세메스",
+   "SEMES"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "wonikips",
+  "name": "원익IPS",
+  "group": "",
+  "type": "전공정",
+  "business": "CVD·ALD 증착, 열처리",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "원익IPS",
+   "원익아이피에스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "jusung",
+  "name": "주성엔지니어링",
+  "group": "",
+  "type": "전공정",
+  "business": "ALD·CVD 증착",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "주성엔지니어링"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "eugenetech",
+  "name": "유진테크",
+  "group": "",
+  "type": "전공정",
+  "business": "LPCVD, ALD 증착",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "유진테크",
+   "유진테크놀로지"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "tes",
+  "name": "테스",
+  "group": "",
+  "type": "전공정",
+  "business": "PECVD 증착, 건식 식각·세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "테스",
+   "TES"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "psk",
+  "name": "피에스케이",
+  "group": "",
+  "type": "전공정",
+  "business": "PR 스트립, 건식 세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "피에스케이",
+   "PSK"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "kctech",
+  "name": "케이씨텍",
+  "group": "",
+  "type": "전공정",
+  "business": "CMP, 세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "케이씨텍",
+   "KCTECH",
+   "KC Tech"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "zeus",
+  "name": "제우스",
+  "group": "",
+  "type": "전공정",
+  "business": "습식 세정, 열처리",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "제우스",
+   "ZEUS"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "vm",
+  "name": "브이엠",
+  "group": "",
+  "type": "전공정",
+  "business": "건식 식각",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "브이엠",
+   "VM",
+   "에이피티씨",
+   "APTC"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "hpsp",
+  "name": "HPSP",
+  "group": "",
+  "type": "전공정",
+  "business": "고압 수소 어닐링",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "HPSP",
+   "에이치피에스피"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "yest",
+  "name": "예스티",
+  "group": "",
+  "type": "전공정",
+  "business": "열처리, 고압 어닐링",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "예스티",
+   "YEST"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "apsystems",
+  "name": "AP시스템",
+  "group": "",
+  "type": "전공정",
+  "business": "레이저 어닐링, 급속 열처리",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "AP시스템",
+   "에이피시스템"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "mujin",
+  "name": "무진전자",
+  "group": "",
+  "type": "전공정",
+  "business": "습식 세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "무진전자"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "deviceeng",
+  "name": "디바이스이엔지",
+  "group": "",
+  "type": "전공정",
+  "business": "오염 제거 세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "디바이스이엔지",
+   "디바이스ENG"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "imt",
+  "name": "아이엠티",
+  "group": "",
+  "type": "전공정",
+  "business": "레이저·CO2 건식 세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "아이엠티",
+   "IMT"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "dit",
+  "name": "디아이티",
+  "group": "",
+  "type": "전공정",
+  "business": "레이저 어닐링, 검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "디아이티",
+   "DIT"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "hanmi",
+  "name": "한미반도체",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "TC 본더, 비전 플레이스먼트",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "한미반도체"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "hanwhasemitech",
+  "name": "한화세미텍",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "TC 본더, 칩마운터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "한화세미텍",
+   "한화정밀기계"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "eotechnics",
+  "name": "이오테크닉스",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "레이저 마커, 레이저 어닐링, 그루빙",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "이오테크닉스",
+   "EO Technics"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "protec",
+  "name": "프로텍",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "디스펜서, 레이저 본더",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "프로텍",
+   "PROTEC"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "genesem",
+  "name": "제너셈",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "싱귤레이션, EMI 실드",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "제너셈"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "pskholdings",
+  "name": "피에스케이홀딩스",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "디스컴, 리플로우",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "피에스케이홀딩스",
+   "PSK홀딩스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "koses",
+  "name": "코세스",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "솔더볼 어태치, 레이저 커팅",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "코세스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "lasercell",
+  "name": "레이저쎌",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "레이저 리플로우",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "레이저쎌"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "philoptics",
+  "name": "필옵틱스",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "레이저 가공, 유리기판 TGV",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "필옵틱스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "nextin",
+  "name": "넥스틴",
+  "group": "",
+  "type": "검사·계측",
+  "business": "웨이퍼 패턴 결함 검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "넥스틴",
+   "NEXTIN"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "auros",
+  "name": "오로스테크놀로지",
+  "group": "",
+  "type": "검사·계측",
+  "business": "오버레이 계측",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "오로스테크놀로지",
+   "오로스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "parksystems",
+  "name": "파크시스템스",
+  "group": "",
+  "type": "검사·계측",
+  "business": "원자현미경(AFM)",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "파크시스템스",
+   "Park Systems"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "intekplus",
+  "name": "인텍플러스",
+  "group": "",
+  "type": "검사·계측",
+  "business": "패키지·범프 외관 검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "인텍플러스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "kohyoung",
+  "name": "고영테크놀러지",
+  "group": "",
+  "type": "검사·계측",
+  "business": "3D 납 도포·부품 실장 검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "고영테크놀러지",
+   "고영"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "pemtron",
+  "name": "펨트론",
+  "group": "",
+  "type": "검사·계측",
+  "business": "3D 검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "펨트론"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "gigavis",
+  "name": "기가비스",
+  "group": "",
+  "type": "검사·계측",
+  "business": "기판 광학 검사·수리",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "기가비스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "sec",
+  "name": "쎄크",
+  "group": "",
+  "type": "검사·계측",
+  "business": "X-ray 검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "쎄크",
+   "SEC"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "xavis",
+  "name": "자비스",
+  "group": "",
+  "type": "검사·계측",
+  "business": "X-ray 검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "자비스",
+   "XAVIS"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "unitest",
+  "name": "유니테스트",
+  "group": "",
+  "type": "테스트",
+  "business": "메모리 테스터, 번인",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "유니테스트"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "di",
+  "name": "디아이",
+  "group": "",
+  "type": "테스트",
+  "business": "번인 테스터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "디아이",
+   "DI"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "exicon",
+  "name": "엑시콘",
+  "group": "",
+  "type": "테스트",
+  "business": "메모리·SSD 테스터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "엑시콘"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "yc",
+  "name": "와이씨",
+  "group": "",
+  "type": "테스트",
+  "business": "메모리 웨이퍼 테스터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "와이씨",
+   "YC",
+   "와이아이케이",
+   "YIK"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "techwing",
+  "name": "테크윙",
+  "group": "",
+  "type": "테스트",
+  "business": "테스트 핸들러, 프로버",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "테크윙"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "neosem",
+  "name": "네오셈",
+  "group": "",
+  "type": "테스트",
+  "business": "SSD 테스터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "네오셈"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "mirae",
+  "name": "미래산업",
+  "group": "",
+  "type": "테스트",
+  "business": "테스트 핸들러, 칩마운터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "미래산업"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "jt",
+  "name": "제이티",
+  "group": "",
+  "type": "테스트",
+  "business": "번인 소터, 핸들러",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "제이티",
+   "JT"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "sfa",
+  "name": "에스에프에이",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "물류 자동화",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "에스에프에이",
+   "SFA"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "sti",
+  "name": "에스티아이",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "약액 공급 장치, 리플로우",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "에스티아이",
+   "STI"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "gst",
+  "name": "지에스티",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "스크러버, 칠러",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "지에스티",
+   "GST",
+   "글로벌스탠다드테크놀로지"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "unisem",
+  "name": "유니셈",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "스크러버, 칠러",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "유니셈"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "fst",
+  "name": "에프에스티",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "칠러, 펠리클",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "에프에스티",
+   "FST"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "lotvacuum",
+  "name": "엘오티베큠",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "건식 진공펌프",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "엘오티베큠",
+   "LOT베큠"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "shinsungeng",
+  "name": "신성이엔지",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "클린룸 설비",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "신성이엔지"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "hanyangeng",
+  "name": "한양이엔지",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "초고순도 배관, 약액 공급 장치",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "한양이엔지"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "kc",
+  "name": "케이씨",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "가스 공급 장치, 스크러버",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "케이씨",
+   "KC"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "cnghitech",
+  "name": "씨앤지하이테크",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "약액 혼합 공급 장치",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "씨앤지하이테크"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "cymechs",
+  "name": "싸이맥스",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "웨이퍼 이송 모듈",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "싸이맥스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "raontec",
+  "name": "라온테크",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "진공 로봇, 이송 모듈",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "라온테크"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "rorze",
+  "name": "로체시스템즈",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "웨이퍼 이송 장비",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "로체시스템즈"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "justem",
+  "name": "저스템",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "습도 제어 장치",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "저스템"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "wot",
+  "name": "워트",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "온습도 제어 장치",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "워트",
+   "WOT"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "npp",
+  "name": "뉴파워프라즈마",
+  "group": "",
+  "type": "부품",
+  "business": "RF 제너레이터, 리모트 플라즈마",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "뉴파워프라즈마"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "wonikqnc",
+  "name": "원익QnC",
+  "group": "",
+  "type": "부품",
+  "business": "쿼츠 부품, 세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "원익QnC",
+   "원익큐엔씨"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "komico",
+  "name": "코미코",
+  "group": "",
+  "type": "부품",
+  "business": "부품 세정·코팅",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "코미코"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "mico",
+  "name": "미코",
+  "group": "",
+  "type": "부품",
+  "business": "세라믹 히터, 정전척",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "미코",
+   "MiCo"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "tck",
+  "name": "티씨케이",
+  "group": "",
+  "type": "부품",
+  "business": "SiC 링",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "티씨케이",
+   "TCK"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "hanamaterials",
+  "name": "하나머티리얼즈",
+  "group": "",
+  "type": "부품",
+  "business": "실리콘 부품",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "하나머티리얼즈"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "leeno",
+  "name": "리노공업",
+  "group": "",
+  "type": "부품",
+  "business": "테스트 핀, 소켓",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "리노공업"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "isc",
+  "name": "아이에스시",
+  "group": "",
+  "type": "부품",
+  "business": "테스트 소켓",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "아이에스시",
+   "ISC"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "tse",
+  "name": "티에스이",
+  "group": "",
+  "type": "부품",
+  "business": "프로브 카드, 인터페이스 보드",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "티에스이",
+   "TSE"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "hansoliones",
+  "name": "한솔아이원스",
+  "group": "",
+  "type": "부품",
+  "business": "정밀 가공 부품, 세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "한솔아이원스",
+   "아이원스"
+  ],
+  "foreign": false
+ },
+ {
+  "id": "asml",
+  "name": "ASML코리아",
+  "group": "",
+  "type": "전공정",
+  "business": "EUV·DUV 노광",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "ASML코리아",
+   "에이에스엠엘코리아"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "amat",
+  "name": "어플라이드머티어리얼즈코리아",
+  "group": "",
+  "type": "전공정",
+  "business": "증착, 식각, CMP, 이온 주입",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "어플라이드머티어리얼즈코리아",
+   "Applied Materials Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "lam",
+  "name": "램리서치코리아",
+  "group": "",
+  "type": "전공정",
+  "business": "식각, 증착",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "램리서치코리아",
+   "Lam Research Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "lammfg",
+  "name": "램리서치매뉴팩춰링코리아",
+  "group": "",
+  "type": "전공정",
+  "business": "식각·증착 장비 생산",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "램리서치매뉴팩춰링코리아",
+   "램리서치매뉴팩춰링"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "tel",
+  "name": "도쿄일렉트론코리아",
+  "group": "",
+  "type": "전공정",
+  "business": "코터·디벨로퍼, 식각, 증착",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "도쿄일렉트론코리아",
+   "Tokyo Electron Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "asmk",
+  "name": "에이에스엠케이",
+  "group": "",
+  "type": "전공정",
+  "business": "ALD 증착",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "에이에스엠케이",
+   "ASM Korea",
+   "ASMK",
+   "에이에스엠코리아"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "kokusai",
+  "name": "국제엘렉트릭코리아",
+  "group": "",
+  "type": "전공정",
+  "business": "열처리(퍼니스)",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "국제엘렉트릭코리아",
+   "고쿠사이일렉트릭코리아",
+   "Kokusai Electric Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "screen",
+  "name": "스크린에스피이코리아",
+  "group": "",
+  "type": "전공정",
+  "business": "세정",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "스크린에스피이코리아",
+   "SCREEN SPE Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "ulvac",
+  "name": "한국알박",
+  "group": "",
+  "type": "전공정",
+  "business": "스퍼터, 진공 장비",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "한국알박",
+   "ULVAC KOREA"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "ebara",
+  "name": "한국에바라정밀기계",
+  "group": "",
+  "type": "전공정",
+  "business": "CMP, 건식 진공펌프",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "한국에바라정밀기계",
+   "에바라"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "kla",
+  "name": "케이엘에이코리아",
+  "group": "",
+  "type": "검사·계측",
+  "business": "검사·계측",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "케이엘에이코리아",
+   "KLA코리아",
+   "KLA Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "hitachi",
+  "name": "히타치하이테크코리아",
+  "group": "",
+  "type": "검사·계측",
+  "business": "CD-SEM, 식각",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "히타치하이테크코리아",
+   "Hitachi High-Tech Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "onto",
+  "name": "온투이노베이션코리아",
+  "group": "",
+  "type": "검사·계측",
+  "business": "계측·검사",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "온투이노베이션코리아",
+   "Onto Innovation Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "advantest",
+  "name": "어드반테스트코리아",
+  "group": "",
+  "type": "테스트",
+  "business": "테스터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "어드반테스트코리아",
+   "Advantest Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "teradyne",
+  "name": "테라다인코리아",
+  "group": "",
+  "type": "테스트",
+  "business": "테스터",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "테라다인코리아",
+   "Teradyne Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "accretech",
+  "name": "한국도쿄정밀",
+  "group": "",
+  "type": "테스트",
+  "business": "프로버, 다이싱",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "한국도쿄정밀",
+   "아크레텍코리아",
+   "Accretech Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "disco",
+  "name": "디스코하이테크코리아",
+  "group": "",
+  "type": "후공정·패키징",
+  "business": "다이싱, 그라인딩",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "디스코하이테크코리아",
+   "DISCO HI-TEC KOREA"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "edwards",
+  "name": "에드워드코리아",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "진공펌프, 스크러버",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "에드워드코리아",
+   "Edwards Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "brooks",
+  "name": "브룩스오토메이션코리아",
+  "group": "",
+  "type": "설비·인프라",
+  "business": "진공 로봇, 이송 모듈",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "브룩스오토메이션코리아",
+   "Brooks Automation Korea"
+  ],
+  "foreign": true
+ },
+ {
+  "id": "mks",
+  "name": "엠케이에스코리아",
+  "group": "",
+  "type": "부품",
+  "business": "RF 전원, 압력·유량 제어",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "aliases": [
+   "엠케이에스코리아",
+   "MKS코리아",
+   "MKS Korea"
+  ],
+  "foreign": true
+ }
+]

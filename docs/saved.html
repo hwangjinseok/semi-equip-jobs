@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>즐겨찾기 | 반도체 장비 채용</title>
+<meta name="description" content="즐겨찾기한 공고와 회사">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="semi.css">
+</head>
+<body data-page="saved">
+<nav class="gnav"><div class="gnav-in">
+  <a class="brand" href="index.html" aria-label="반도체 장비 채용"><span>반도체 장비 채용</span></a>
+  <a href="index.html">공고</a>
+  <a href="companies.html">회사</a>
+  <a href="guide.html">준비</a>
+  <a href="saved.html" class="on">즐겨찾기<b class="n" id="fav-n"></b></a>
+  <a class="checked" href="status.html" id="checked"></a>
+</div></nav>
+<header class="tile parchment slim"><div class="wrap">
+  <h1>즐겨찾기</h1>
+  <p class="count" id="count"></p>
+  <dl class="stats" id="stats"></dl>
+</div></header>
+<div class="subnav"><div class="wrap">
+  <button type="button" class="chip on" data-view="" aria-pressed="true">전체</button>
+  <button type="button" class="chip" data-view="todo" aria-pressed="false">지원 전</button>
+  <button type="button" class="chip" data-view="done" aria-pressed="false">지원함</button>
+  <button type="button" class="chip" data-view="closed" aria-pressed="false">마감</button>
+  <span class="gap"></span>
+  <button type="button" class="chip" data-view="co" aria-pressed="false">회사</button>
+  <button type="button" class="chip" data-view="cmp" aria-pressed="false">회사 비교</button>
+</div></div>
+<main class="section list"><div class="wrap">
+  <div id="saved"></div>
+</div></main>
+<footer><div class="wrap">
+  <p>공고 출처: 사람인, 잡코리아</p>
+  <p>회사 정보 출처: 사람인 기업정보</p>
+  <p><a href="status.html">수집 현황</a></p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

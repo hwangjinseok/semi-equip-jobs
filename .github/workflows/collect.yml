@@ -1,0 +1,122 @@
+name: 공고 수집과 사이트 배포
+
+# 수집은 30분에 한 번, 회사 15곳씩 돌아가며 한다.
+# 수집을 마친 실행이 30분 간격을 맞춰 다음 실행을 직접 부른다.
+# 예약(schedule)과 올리기(push)는 이 이어달리기가 끊겼을 때(지난 수집 뒤 45분 넘게 조용할 때) 다시 시작시키는 용도다.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "지난 수집 뒤 시간이 얼마 안 지났어도 바로 수집"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["docs/**", "collector/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  collect-and-deploy:
+    runs-on: ubuntu-latest
+    # 수집과 배포는 한 번에 하나만 돈다
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.redeploy.outputs.page_url }}
+    outputs:
+      collected: ${{ steps.gate.outputs.go }}
+      started: ${{ steps.gate.outputs.started }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # 기다리는 사이 다른 실행이 저장한 결과까지 받는다
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: gate
+        name: GitHub 에서 한 지난 수집 뒤 시간이 충분히 지났는지 확인
+        env:
+          FORCE: ${{ inputs.force }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, time
+          from datetime import datetime
+          last = json.load(open("docs/data/status.json", encoding="utf-8")).get("ci_run")
+          age = time.time() - datetime.fromisoformat(last).timestamp() if last else 1e9
+          # 이어달리기로 불린 실행은 앞 실행이 시작하고 30분 뒤에 온다. 앞 실행의 준비가 10분 넘게 걸린 날에도 건너뛰지 않게 10분만 본다.
+          # 예약과 올리기는 이어달리기가 살아 있는 동안(수집 간격 30분)에는 끼어들지 않게 45분을 본다.
+          limit = (10 if os.environ.get("EVENT") == "workflow_dispatch" else 45) * 60
+          go = os.environ.get("FORCE") == "true" or age >= limit
+          print("go=" + ("true" if go else "false"))
+          print("started=%d" % time.time())
+          EOF
+      - name: Playwright 설치
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          pip install -r collector/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: 공고 수집
+        if: steps.gate.outputs.go == 'true'
+        run: python -u collector/collect.py --batch 15
+        continue-on-error: true
+        timeout-minutes: 25
+      - name: 새로 들어온 회사의 정보 채우기
+        if: steps.gate.outputs.go == 'true'
+        run: python -u collector/enrich.py --limit 10
+        continue-on-error: true
+        timeout-minutes: 15
+      - name: 회사 평균연봉 채우기
+        if: steps.gate.outputs.go == 'true'
+        run: python -u collector/pay.py --limit 10
+        continue-on-error: true
+        timeout-minutes: 5
+      - name: 수집 결과 저장
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "공고 데이터 갱신"
+          git pull --rebase
+          git push
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # 올린 파일이 아직 안 보인다며 배포가 실패하는 때가 있어, 잠시 뒤 한 번만 다시 한다
+      - name: 배포 실패 시 30초 대기
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: redeploy
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+  # 수집을 한 실행만 다음 실행을 부른다. 수집을 건너뛴 실행은 여기서 끝나므로 이어달리기가 여러 갈래로 늘지 않는다
+  next:
+    needs: collect-and-deploy
+    if: always() && needs.collect-and-deploy.outputs.collected == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      actions: write
+    steps:
+      - name: 30분 간격을 맞춰 다음 수집 부르기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ needs.collect-and-deploy.outputs.started }}
+        run: |
+          wait=$(( STARTED + 1800 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then echo "다음 수집까지 ${wait}초 대기"; sleep "$wait"; fi
+          gh workflow run collect.yml --repo "$GITHUB_REPOSITORY" --ref main

@@ -1,0 +1,3 @@
+/* 반도체 장비 채용: 화장품 사이트와 같은 style.css 위에 얹는 차이만 */
+.gnav a.brand::before { content: "S"; background: var(--g900); }
+.post-meta .tag { background: var(--blue-soft); color: var(--blue-text); }

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우대사항 | 반도체 장비 채용</title>
+<meta name="description" content="반도체 장비 공고에 나오는 자격요건과 우대사항">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="semi.css">
+</head>
+<body data-page="keywords">
+<nav class="gnav"><div class="gnav-in">
+  <a class="brand" href="index.html" aria-label="반도체 장비 채용"><span>반도체 장비 채용</span></a>
+  <a href="index.html">공고</a>
+  <a href="companies.html">회사</a>
+  <a href="guide.html" class="on">준비</a>
+  <a href="saved.html">즐겨찾기<b class="n" id="fav-n"></b></a>
+  <a class="checked" href="status.html" id="checked"></a>
+</div></nav>
+<header class="tile parchment slim"><div class="wrap">
+  <nav class="ptabs" aria-label="준비"><a href="guide.html">용어·면접</a><h1>우대사항</h1><a href="exams.html">시험 일정</a></nav>
+  <p class="count" id="count"></p>
+</div></header>
+<div class="subnav"><div class="wrap">
+  <select class="chip" id="f-job" aria-label="직무"><option value="">직무 전체</option><option>CS·필드</option><option>공정</option><option>연구개발</option><option>기구설계</option><option>전장·제어</option><option>SW</option><option>품질</option><option>생산·제조</option><option>영업</option><option>구매·자재</option><option>경영지원</option><option>기타</option></select>
+  <span class="gap"></span>
+  <button type="button" class="chip on" data-sec="" aria-pressed="true">본문 전체</button>
+  <button type="button" class="chip" data-sec="must" aria-pressed="false">자격요건</button>
+  <button type="button" class="chip" data-sec="plus" aria-pressed="false">우대사항</button>
+  <button type="button" class="chip" data-sec="work" aria-pressed="false">담당업무</button>
+  <span class="gap"></span>
+  <button type="button" class="chip" data-toggle="entry" aria-pressed="false">신입 가능</button>
+  <button type="button" class="chip" data-toggle="closed" aria-pressed="false">마감 포함</button>
+  <button type="button" class="chip reset" data-reset hidden>초기화</button>
+</div></div>
+<main class="section list"><div class="wrap">
+  <h2>공고에 나온 비율</h2>
+  <div id="keywords"></div>
+  <div id="list"></div>
+</div></main>
+<footer><div class="wrap">
+  <p>공고 출처: 사람인, 잡코리아</p>
+  <p><a href="status.html">수집 현황</a></p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

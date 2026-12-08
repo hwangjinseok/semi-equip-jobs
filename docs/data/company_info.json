@@ -1,0 +1,841 @@
+{
+ "accretech": {
+  "checked": "2026-12-08"
+ },
+ "advantest": {
+  "checked": "2026-12-08"
+ },
+ "amat": {
+  "checked": "2026-12-08"
+ },
+ "apsystems": {
+  "address": "경기 화성시 동탄구 동탄산단8길 15-5",
+  "business": "디스플레이제조장비,반도체장비 제조",
+  "ceo": "유호선",
+  "checked": "2026-12-08",
+  "csn": "TmJWSUF0R3JEbVZPczZmTXl1MklFQT09",
+  "desc": "AP시스템은 지속적인 연구개발과 기술력을 바탕으로 반도체 및 디스플레이 장비 분야를 선도하고 있습니다.",
+  "form": "중견기업, 코스닥, 주식회사",
+  "founded": "2017년 3월 2일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://apsystems.co.kr",
+  "industry": "디스플레이 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmJWSUF0R3JEbVZPczZmTXl1MklFQT09"
+ },
+ "asmk": {
+  "address": "경기 화성시 동탄구 동탄첨단산업1로 63-11",
+  "business": "반도체제조장비(플라즈마원자층 증착장비) 제조,도소매,무역,연구용역",
+  "ceo": "이영석",
+  "checked": "2026-12-08",
+  "csn": "QTFubWVwbDMrYXFwQUZLSmJ0M0NSdz09",
+  "employees": "604명",
+  "founded": "1996년 3월 6일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.asm.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "4,724억 3,480만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QTFubWVwbDMrYXFwQUZLSmJ0M0NSdz09"
+ },
+ "asml": {
+  "checked": "2026-12-08"
+ },
+ "auros": {
+  "checked": "2026-12-08"
+ },
+ "brooks": {
+  "checked": "2026-12-08"
+ },
+ "cnghitech": {
+  "address": "경기 안성시 원곡면 승량길 162",
+  "business": "반도체,디스플레이 약액혼합공급장치,화학약품재생장치 제조,도매/소프트웨어 개발용역/부동산 임대",
+  "ceo": "홍사문/홍중선",
+  "checked": "2026-12-08",
+  "csn": "VUdDZ1pLTzFmVzRwWVNHb1luL1B3Zz09",
+  "desc": "업계 선도기업 씨앤지 하이테크 / 독보적인 기술보유기업 씨앤지 하이테크",
+  "employees": "214명",
+  "form": "중견기업, 코스닥, 외부감사법인, 수출입 기업",
+  "founded": "2002년 7월 16일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.cnghitech.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUdDZ1pLTzFmVzRwWVNHb1luL1B3Zz09"
+ },
+ "cymechs": {
+  "address": "경기 화성시 동탄구 동탄산단2길 47",
+  "business": "반도체장비,FPD관련장비 제조,도소매/소프트웨어 자문,개발,공급",
+  "ceo": "정혜은",
+  "checked": "2026-12-08",
+  "csn": "VkhEem0wVTAwakltSW43aVFwZ1Rzdz09",
+  "desc": "싸이맥스는 반도체 제조 설비에 필수품인 EFEM, LPM(FOUP Opener), EFEM용 ATM Robot 및 Vacuum Robot이 포함된 Transfer Chamber 를 공급 하는 Tool Automation 전문 기업입니다.",
+  "employees": "241명",
+  "form": "중견기업, 코스닥, 주식회사",
+  "founded": "2005년 12월 2일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.cymechs.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VkhEem0wVTAwakltSW43aVFwZ1Rzdz09"
+ },
+ "deviceeng": {
+  "checked": "2026-12-08"
+ },
+ "di": {
+  "checked": "2026-12-08"
+ },
+ "disco": {
+  "checked": "2026-12-08"
+ },
+ "dit": {
+  "business": "반도체 제조 장비,반도체 자동광학검사장비 제조",
+  "ceo": "박종철",
+  "checked": "2026-12-08",
+  "csn": "U3pLNjZ0WnBxME9oa1FxYmsramY0Zz09",
+  "employees": "231명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2005년 9월 30일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.okdit.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U3pLNjZ0WnBxME9oa1FxYmsramY0Zz09"
+ },
+ "ebara": {
+  "address": "경기 평택시 산단로16번길 11",
+  "business": "반도체장비(진공펌프,CMP장비) 제조,판매,보수,수리",
+  "ceo": "박신영",
+  "checked": "2026-12-08",
+  "csn": "bGNhbnZWSW5nU3hBdWxNSUZRbXBudz09",
+  "employees": "389명",
+  "founded": "1993년 4월 21일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.ebara.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "2,270억 3,648만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bGNhbnZWSW5nU3hBdWxNSUZRbXBudz09"
+ },
+ "edwards": {
+  "checked": "2026-12-08"
+ },
+ "eotechnics": {
+  "address": "경기 안양시 동안구 동편로 91",
+  "business": "레이저마킹기,레이저 응용장비 개발,제작,공급/레이저 관련부품,정밀광학부품 수입판매,수리,기술지원,오파",
+  "ceo": "성규동/박종구",
+  "checked": "2026-12-08",
+  "csn": "djkvTkNQdkZ6Nk5VMkhYU3pZM3dHZz09",
+  "employees": "634명",
+  "form": "중견기업, 코스닥, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1993년 12월 30일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.eotechnics.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=djkvTkNQdkZ6Nk5VMkhYU3pZM3dHZz09"
+ },
+ "eugenetech": {
+  "address": "경기 용인시 처인구 양지읍 추계로 42",
+  "business": "반도체제조장비(화학기상증착장비),액정화면장비,부품 제조,무역/부동산임대",
+  "ceo": "엄평용/신승우",
+  "checked": "2026-12-08",
+  "csn": "M2Irc0hycGw0U0dQSU9mejNzbE1WUT09",
+  "employees": "360명",
+  "form": "중견기업, 코스닥, 외부감사법인, 수출입 기업",
+  "founded": "2000년 1월 5일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "https://www.eugenetech.co.kr/recruit/",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M2Irc0hycGw0U0dQSU9mejNzbE1WUT09"
+ },
+ "exicon": {
+  "address": "경기 성남시 분당구 판교로255번길 28, 7층 (삼평동,디에이치케이솔루션빌딩)",
+  "business": "광부품반도체 테스트장비 제조,판매/시스템 개발",
+  "ceo": "최명배/박영우",
+  "checked": "2026-12-08",
+  "csn": "bHFEQVE3R3hBaWRXYXZWZzdNcHJqZz09",
+  "employees": "69명",
+  "form": "스타트업, 중소기업, 코스닥, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2001년 3월 8일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.exicon.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bHFEQVE3R3hBaWRXYXZWZzdNcHJqZz09"
+ },
+ "fst": {
+  "checked": "2026-12-08"
+ },
+ "genesem": {
+  "address": "인천 연수구 송도과학로84번길 24",
+  "business": "반도체 후공정 장비,금형 제조",
+  "ceo": "한복우/한기현",
+  "checked": "2026-12-08",
+  "csn": "MUFNSjZNRzBSNkpTV3hwVGUrWE83UT09",
+  "desc": "반도체 장비 제조 기술의 리더, 제너셈",
+  "employees": "188명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2000년 11월 21일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.genesem.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MUFNSjZNRzBSNkpTV3hwVGUrWE83UT09"
+ },
+ "gigavis": {
+  "checked": "2026-12-08"
+ },
+ "gst": {
+  "address": "충남 천안시 서북구 백석공단1로 10, M동 304호 (백석동,천안미래에이스하이테크시티)",
+  "business": "반도체장비,정밀전자기기",
+  "ceo": "안정욱",
+  "checked": "2026-12-08",
+  "csn": "MGxCc2txcFQ1cEttKzJWOU44WllZUT09",
+  "employees": "3명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2013년 11월 19일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.gst22.com",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "1억 7,244만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MGxCc2txcFQ1cEttKzJWOU44WllZUT09"
+ },
+ "hanamaterials": {
+  "address": "충남 천안시 서북구 3공단3로 42",
+  "business": "반도체부품(실리콘부품, 세라믹부품, 특수가스) 제조",
+  "ceo": "김현주",
+  "checked": "2026-12-08",
+  "csn": "ZEZoTTV2Z0JaQTU2RTlGZ0hoN0l0dz09",
+  "employees": "741명",
+  "form": "중견기업, 코스닥, 외국인 투자기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2007년 1월 23일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.hanamts.com",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZEZoTTV2Z0JaQTU2RTlGZ0hoN0l0dz09"
+ },
+ "hanmi": {
+  "address": "인천 서해구 가좌로30번길 14",
+  "business": "반도체 후공정장비,반도체금형 제조/부동산 매매,임대",
+  "ceo": "곽동신",
+  "checked": "2026-12-08",
+  "csn": "ZHJra3hoeHJUd3l4TS9adVk5MnhsQT09",
+  "desc": "글로벌 반도체 어드밴스드 패키징 장비 전문 기업",
+  "employees": "722명",
+  "form": "중견기업, 코스피, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1980년 12월 24일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.hanmisemi.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZHJra3hoeHJUd3l4TS9adVk5MnhsQT09"
+ },
+ "hansoliones": {
+  "address": "경기 안성시 고삼면 안성대로 2061",
+  "business": "반도체장비부품,LCD장비부품 제조,세정",
+  "ceo": "박인래",
+  "checked": "2026-12-08",
+  "csn": "QjZ5T2VQbmZsWjh0bDNLcXVYN1NxQT09",
+  "employees": "526명",
+  "form": "스타트업, 중견기업, 코스닥, 주식회사, 수출입 기업",
+  "founded": "2005년 7월 25일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.hansoliones.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QjZ5T2VQbmZsWjh0bDNLcXVYN1NxQT09"
+ },
+ "hanwhasemitech": {
+  "address": "경남 창원시 성산구 정동로 84",
+  "business": "반도체장비 제조",
+  "ceo": "김진우",
+  "checked": "2026-12-08",
+  "csn": "bVdwSU5NY1JFdGc2ZGl0NU10cEVHZz09",
+  "desc": "SMT 칩마운터, 반도체 전공정(증착) 및 후공정(패키징) 장비, 공작기계, 덴탈 밀링 장비 분야의 S/W 기반 장비 솔루션 제공 회사",
+  "founded": "2017년 7월 3일",
+  "home_checked": "2026-12-08",
+  "homepage": "https://www.hanwhasemitech.com/ko/",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "4,312억 1,599만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bVdwSU5NY1JFdGc2ZGl0NU10cEVHZz09"
+ },
+ "hanyangeng": {
+  "checked": "2026-12-08"
+ },
+ "hitachi": {
+  "checked": "2026-12-08"
+ },
+ "hpsp": {
+  "address": "경기 화성시 동탄구 삼성1로1길 26",
+  "business": "고압 수소 어닐링 장비 제조",
+  "ceo": "이케빈기두/김재현",
+  "checked": "2026-12-08",
+  "csn": "aHpLZ29MajJaTU1adjhvSDJvbGdQdz09",
+  "employees": "106명",
+  "form": "중소기업, 코스닥",
+  "founded": "2017년 3월 14일",
+  "group": "중소기업",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "1,729억 6,457만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aHpLZ29MajJaTU1adjhvSDJvbGdQdz09"
+ },
+ "imt": {
+  "address": "충남 아산시 음봉면 월산로 190-18",
+  "business": "반도체",
+  "ceo": "강희석/김영길",
+  "checked": "2026-12-08",
+  "csn": "T1g3ZVdQcTA1OXI2M0RqYkRsRkZHdz09",
+  "employees": "8명",
+  "founded": "2022년 5월 6일",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "21억 6,097만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T1g3ZVdQcTA1OXI2M0RqYkRsRkZHdz09"
+ },
+ "intekplus": {
+  "checked": "2026-12-08"
+ },
+ "isc": {
+  "checked": "2026-12-08"
+ },
+ "jt": {
+  "address": "충북 청주시 청원구 토성로 162-15",
+  "business": "기계부품,반도체,자동화장비",
+  "ceo": "전정욱",
+  "checked": "2026-12-08",
+  "csn": "WTFTLzZ2MDd2RUlPUmhYLzBlK1VqQT09",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "2억 5,316만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WTFTLzZ2MDd2RUlPUmhYLzBlK1VqQT09"
+ },
+ "justem": {
+  "address": "경기 용인시 기흥구 탑실로35번길 57",
+  "business": "반도체습도제어시스템,디스플레이,태양전지,LED제조장비 제조,도소매/경영 컨설팅",
+  "ceo": "임영진",
+  "checked": "2026-12-08",
+  "csn": "QVFCQzBSWGUrK3QvUVNSVTJqbTJKdz09",
+  "employees": "169명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인, 연구소, 병역특례 인증업체, 수출입 기업",
+  "founded": "2016년 4월 25일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.justem.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "471억 5,418만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QVFCQzBSWGUrK3QvUVNSVTJqbTJKdz09"
+ },
+ "jusung": {
+  "address": "경기 광주시 오포로 240",
+  "business": "반도체 제조장비,태양전지 제조장비,디스플레이 제조장비 사업",
+  "ceo": "황철주/황은석",
+  "checked": "2026-12-08",
+  "csn": "dkwxd3k5SGxUbW5UWGtreGZQK2Rpdz09",
+  "employees": "448명",
+  "form": "1000대기업, 중견기업, 코스닥, 외국인 투자기업, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "1995년 4월 13일",
+  "group": "대기업",
+  "home_checked": "2026-12-08",
+  "home_error": "URLError",
+  "homepage": "http://www.jusung.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dkwxd3k5SGxUbW5UWGtreGZQK2Rpdz09"
+ },
+ "kc": {
+  "checked": "2026-12-08"
+ },
+ "kctech": {
+  "address": "경기 안성시 미양면 제2공단3길 12, 4공장",
+  "business": "반도체,디스플레이 제조 장비 제조",
+  "ceo": "양호근/최동규",
+  "checked": "2026-12-08",
+  "csn": "VnJMYW00cW9pZDFGQi9ISHNWZjVWUT09",
+  "desc": "반도체 CMP·세정 장비, 디스플레이 Wet Station, CMP 슬러리를 개발·제조하는 케이씨텍. 경기도 안성 본사.",
+  "employees": "846명",
+  "form": "중견기업, 코스피, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2017년 11월 1일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.kctech.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnJMYW00cW9pZDFGQi9ISHNWZjVWUT09"
+ },
+ "kla": {
+  "checked": "2026-12-08"
+ },
+ "kohyoung": {
+  "checked": "2026-12-08"
+ },
+ "kokusai": {
+  "address": "충남 천안시 서북구 2공단8길 46",
+  "business": "반도체제조장비 제조,판매,보수",
+  "ceo": "박용성",
+  "checked": "2026-12-08",
+  "csn": "eEdRQUh2SDdQWVRxRW1pS1JNUmxoUT09",
+  "employees": "341명",
+  "founded": "1993년 5월 24일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.kekorea.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "5,059억 142만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eEdRQUh2SDdQWVRxRW1pS1JNUmxoUT09"
+ },
+ "komico": {
+  "address": "경기 안성시 모산로 8",
+  "business": "반도체 부품 제조,세정,코팅",
+  "ceo": "최용하",
+  "checked": "2026-12-08",
+  "csn": "QjlpYklucmxSM1AyY2tnQTFjREJEQT09",
+  "employees": "940명",
+  "form": "중견기업, 코스닥, 주식회사",
+  "founded": "2013년 8월 13일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.komico.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QjlpYklucmxSM1AyY2tnQTFjREJEQT09"
+ },
+ "koses": {
+  "address": "경기 부천시 오정구 산업로 62",
+  "business": "반도체장비(초정밀 BGA솔더볼 접착장비) 제조",
+  "ceo": "박명순",
+  "checked": "2026-12-08",
+  "csn": "OUZvNFQycVFQa2dzVTdwRmx4cmNHZz09",
+  "employees": "245명",
+  "form": "중소기업, 코스닥, 외부감사법인, 수출입 기업",
+  "founded": "1994년 1월 25일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.koses.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OUZvNFQycVFQa2dzVTdwRmx4cmNHZz09"
+ },
+ "lam": {
+  "checked": "2026-12-08"
+ },
+ "lammfg": {
+  "address": "경기 오산시 가장산업동로 14-9",
+  "business": "반도체장비 제조",
+  "ceo": "피터알렌오노우스키/김태원",
+  "checked": "2026-12-08",
+  "csn": "ek1wamlWZkRKWWt0RWFjVTZsTmhDQT09",
+  "employees": "743명",
+  "form": "중소기업, 외국 법인기업, 주식회사",
+  "founded": "2011년 8월 8일",
+  "group": "중소기업",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "2조 2,555억 9,306만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ek1wamlWZkRKWWt0RWFjVTZsTmhDQT09"
+ },
+ "lasercell": {
+  "address": "경기 화성시 동탄구 동탄산단4길 9-9",
+  "business": "에어리어 레이저솔루션, LSR, LCB, LSB, BSOM 등 제조",
+  "ceo": "안건준",
+  "checked": "2026-12-08",
+  "csn": "R1YxaVF0c0d0dTgxUFUwbGNxdlNrdz09",
+  "employees": "56명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인, 연구소",
+  "founded": "2015년 4월 6일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.laserssel.com/",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "39억 2,048만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R1YxaVF0c0d0dTgxUFUwbGNxdlNrdz09"
+ },
+ "leeno": {
+  "checked": "2026-12-08"
+ },
+ "lotvacuum": {
+  "address": "경기 오산시 지곶중앙로 1-20",
+  "business": "반도체제조용진공펌프 제조,도매,무역,수리",
+  "ceo": "오흥식",
+  "checked": "2026-12-08",
+  "csn": "QWNVeHB4OGVzZHN4S1NZOHlhZGdzdz09",
+  "employees": "586명",
+  "founded": "2002년 3월 23일",
+  "home_checked": "2026-12-08",
+  "home_error": "URLError",
+  "homepage": "http://www.lotvacuum.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWNVeHB4OGVzZHN4S1NZOHlhZGdzdz09"
+ },
+ "mico": {
+  "address": "경기 안성시 대덕면 모산로 53",
+  "business": "반도체정밀세정,공정부품,LCD 제조,재생,수리",
+  "ceo": "전선규/이석윤",
+  "checked": "2026-12-08",
+  "csn": "UVdYOHlQVUhrbnhNd1JnYUpJNklGQT09",
+  "desc": "㈜ 미코는 창립이래 지속적인 연구개발과 고객 가치 창조 경영을 통해 첨단 세라믹 소재 부품 산업의 발전에 이바지하고 있습니다.",
+  "employees": "288명",
+  "form": "중견기업, 코스닥, 병역특례 인증업체",
+  "founded": "1999년 7월 16일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.mico.kr",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UVdYOHlQVUhrbnhNd1JnYUpJNklGQT09"
+ },
+ "mirae": {
+  "checked": "2026-12-08"
+ },
+ "mks": {
+  "checked": "2026-12-08"
+ },
+ "mujin": {
+  "checked": "2026-12-08"
+ },
+ "neosem": {
+  "checked": "2026-12-08"
+ },
+ "nextin": {
+  "checked": "2026-12-08"
+ },
+ "npp": {
+  "address": "경기 수원시 권선구 산업로155번길 214",
+  "business": "플라즈마 세정기,반도체부품,통신장비 제조,개발,도매/부동산 임대",
+  "ceo": "양재영",
+  "checked": "2026-12-08",
+  "csn": "M3VCUisvVWdkR2Z1YWZhYkxFQVdCdz09",
+  "employees": "396명",
+  "founded": "1999년 10월 7일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.newpower.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M3VCUisvVWdkR2Z1YWZhYkxFQVdCdz09"
+ },
+ "onto": {
+  "checked": "2026-12-08"
+ },
+ "parksystems": {
+  "checked": "2026-12-08"
+ },
+ "pemtron": {
+  "checked": "2026-12-08"
+ },
+ "philoptics": {
+  "address": "경기 오산시 지곶중앙로 1-19",
+  "business": "디스플레이,반도체 제조공정용 제작",
+  "ceo": "한기수",
+  "checked": "2026-12-08",
+  "csn": "MS9COG82b0ZZU1BGVVp4dTdPUElHZz09",
+  "desc": "OLED 디스플레이, 반도체, 태양광 공정장비 전문업체",
+  "employees": "313명",
+  "form": "스타트업, 중견기업, 코스닥, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2008년 2월 5일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.philoptics.com",
+  "industry": "디스플레이 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MS9COG82b0ZZU1BGVVp4dTdPUElHZz09"
+ },
+ "protec": {
+  "address": "경기 안양시 동안구 시민대로327번길 11-14",
+  "business": "반도체장비,자동화 공압부품,자동화기기,전자부품 제조",
+  "ceo": "최승환",
+  "checked": "2026-12-08",
+  "csn": "YnFpSzljRTFrUDlFRmVaa0tyc0JXQT09",
+  "founded": "1997년 9월 1일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.protec21.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YnFpSzljRTFrUDlFRmVaa0tyc0JXQT09"
+ },
+ "psk": {
+  "checked": "2026-12-08"
+ },
+ "pskholdings": {
+  "address": "경기 화성시 동탄구 삼성1로4길 48",
+  "business": "반도체제조장비,플랫판넬디스플레이제조장비 제조,관련부품 판매",
+  "ceo": "박경수",
+  "checked": "2026-12-08",
+  "csn": "Q001NGFBYkFXNFA5ZFlPWE9zZHFRZz09",
+  "employees": "63명",
+  "form": "중견기업, 코스닥, 외국인 투자기업, 외부감사법인, 수출입 기업",
+  "founded": "1990년 6월 11일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "home_error": "HTTPError",
+  "homepage": "http://www.psk-inc.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q001NGFBYkFXNFA5ZFlPWE9zZHFRZz09"
+ },
+ "raontec": {
+  "address": "울산 남구 월평로69번길 25-2, 2층",
+  "ceo": "김홍준",
+  "checked": "2026-12-08",
+  "csn": "cVJMVE8yY3ltb04xUWhPQjRQU3JOZz09",
+  "employees": "4명",
+  "founded": "2021년 12월 17일",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cVJMVE8yY3ltb04xUWhPQjRQU3JOZz09"
+ },
+ "rorze": {
+  "address": "경기 용인시 처인구 남사읍 완장천로 448-34",
+  "ceo": "박기환",
+  "checked": "2026-12-08",
+  "csn": "Umw5aFBVWjJCUkRpcXRDWkwrN3NZdz09",
+  "employees": "237명",
+  "founded": "1997년 10월 28일",
+  "home_checked": "2026-12-08",
+  "home_error": "robots",
+  "homepage": "http://www.rorze.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Umw5aFBVWjJCUkRpcXRDWkwrN3NZdz09"
+ },
+ "screen": {
+  "checked": "2026-12-08"
+ },
+ "sec": {
+  "checked": "2026-12-08"
+ },
+ "semes": {
+  "address": "충남 천안시 서북구 직산읍 4산단5길 77",
+  "business": "반도체장비,FPD장비 제조,유지보수/부동산 임대",
+  "ceo": "심상필",
+  "checked": "2026-12-08",
+  "csn": "TmlRd0hLcDl5VkkzeVc4ZXpmL3ByZz09",
+  "employees": "2,753명",
+  "form": "1000대기업, 대기업, 외부감사법인, 수출입 기업",
+  "founded": "1993년 1월 4일",
+  "group": "대기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.semes.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmlRd0hLcDl5VkkzeVc4ZXpmL3ByZz09"
+ },
+ "sfa": {
+  "checked": "2026-12-08"
+ },
+ "shinsungeng": {
+  "address": "경기 과천시 과천대로7길 20, 14층,15층 (갈현동,에이타워)",
+  "business": "클린룸&HVAC,청정환경사업,유틸리티,플랜트배관,배기장치,전기,자동제어,모니터링,공기청정기,조명 제조/태양광 사업/태양전지,모튤,인버터 컨설팅,설계",
+  "ceo": "이지선",
+  "checked": "2026-12-08",
+  "csn": "T2poalVaZEZtc2JxdWdQYjRTa1BHUT09",
+  "employees": "525명",
+  "form": "1000대기업, 중견기업, 코스피, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1979년 1월 5일",
+  "group": "대기업",
+  "home_checked": "2026-12-08",
+  "home_error": "URLError",
+  "homepage": "http://www.shinsungeng.com",
+  "industry": "다이오드, 트랜지스터 및 유사 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T2poalVaZEZtc2JxdWdQYjRTa1BHUT09"
+ },
+ "sti": {
+  "address": "경기 안성시 공도읍 봉기길 21",
+  "business": "반도체제조용기기(자동유리에칭시스템,약액중앙공급시스템) 제조,도매,유지보수",
+  "ceo": "서인수/이우석",
+  "checked": "2026-12-08",
+  "csn": "aWNpZ0pPQTY3MWpjRzZBaHliUTJSQT09",
+  "employees": "423명",
+  "form": "중견기업, 코스닥, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1997년 7월 10일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "home_error": "HTTPError",
+  "homepage": "http://www.sti.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aWNpZ0pPQTY3MWpjRzZBaHliUTJSQT09"
+ },
+ "tck": {
+  "address": "경기 이천시 부발읍 황무로2065번길 241",
+  "business": "주형 및 금형 제조업,반도체 제조용 기계 제조업,평판디스플레이 제조용 기계 제조업,전기용 기계장비 및 관련 기자재 도매업",
+  "ceo": "김용수",
+  "checked": "2026-12-08",
+  "csn": "TDVzQzZWSWRnb0xNamJ5cGlrREhTUT09",
+  "employees": "4명",
+  "founded": "2018년 7월 20일",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "7억 264만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TDVzQzZWSWRnb0xNamJ5cGlrREhTUT09"
+ },
+ "techwing": {
+  "address": "경기 화성시 동탄구 동탄산단6길 37",
+  "business": "반도체 후공정 검사장비(Probe Station,HBM Handler,Memory),공정검사 자동화장비 제조,도소매",
+  "ceo": "나윤성/장남",
+  "checked": "2026-12-08",
+  "csn": "VFFvWWNMSGhjdTdPZDd4MWZtMGR4dz09",
+  "desc": "글로벌 반도체 검사장비 전문업체, Probe Station, HBM Prober, Memory / SOC Test Handler",
+  "employees": "568명",
+  "founded": "2002년 7월 18일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.techwing.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VFFvWWNMSGhjdTdPZDd4MWZtMGR4dz09"
+ },
+ "tel": {
+  "address": "경기 화성시 동탄구 삼성1로1길 56",
+  "business": "반도체,액정제조설비 제조/무역/연구,개발,반도체제조설비관련",
+  "ceo": "노태우",
+  "checked": "2026-12-08",
+  "csn": "K1NqNlphejJ1bWYwNVQxS3JBcGpidz09",
+  "employees": "2,272명",
+  "form": "1000대기업, 대기업, 외국인 투자기업",
+  "founded": "2006년 2월 14일",
+  "group": "대기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.tel.com/tek/",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "2조 2,284억 985만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K1NqNlphejJ1bWYwNVQxS3JBcGpidz09"
+ },
+ "teradyne": {
+  "checked": "2026-12-08"
+ },
+ "tes": {
+  "address": "경기 용인시 처인구 양지읍 중부대로 2374-36",
+  "business": "반도체제조용 장치 제조,개조 및 이설,도소매",
+  "ceo": "이재호/주재영",
+  "checked": "2026-12-08",
+  "csn": "Sm0zeEhxa0R3YTlZRmVVeEMwbE5MQT09",
+  "desc": "(주)테스 공식 채용홈페이지 Create Future! 미래를 창조하는 테스에 합류하세요.",
+  "employees": "474명",
+  "form": "중견기업, 코스닥, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2002년 9월 19일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "https://hites.career.greetinghr.com/",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Sm0zeEhxa0R3YTlZRmVVeEMwbE5MQT09"
+ },
+ "tse": {
+  "checked": "2026-12-08"
+ },
+ "ulvac": {
+  "address": "경기 평택시 청북읍 한산길 5",
+  "business": "반도체 제조설비,디스플레이 제조",
+  "checked": "2026-12-08",
+  "csn": "dGErMGVPRDdzTmFudG1FY1RWSXkrUT09",
+  "employees": "524명",
+  "form": "중견기업, 외국인 투자기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1995년 7월 3일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.ulvackorea.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "3,893억 2,921만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGErMGVPRDdzTmFudG1FY1RWSXkrUT09"
+ },
+ "unisem": {
+  "address": "경기 화성시 동탄구 장지남길 10-7",
+  "business": "반도체장비(세정,건조장비,드라이가스 스크러버,고농도 오존발생장치,온도,습도조절기) 제조,설비공사",
+  "ceo": "김형균/이양구",
+  "certs": [
+   "ISO 9001"
+  ],
+  "checked": "2026-12-08",
+  "csn": "U2d0VVJDeHdjdVo2MnZyWmhSOXpCdz09",
+  "employees": "774명",
+  "form": "중견기업, 코스닥",
+  "founded": "1996년 2월 15일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.unisem.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U2d0VVJDeHdjdVo2MnZyWmhSOXpCdz09"
+ },
+ "unitest": {
+  "address": "경기 용인시 기흥구 기곡로 27",
+  "business": "반도체 검사장비(반도체메모리모듈테스터,단품테스트,단품실장테스트 등) 제조",
+  "ceo": "김종현/안수홍",
+  "checked": "2026-12-08",
+  "csn": "ZnBwMlNMWFRvUjNURUNEQ1p2bE5jQT09",
+  "employees": "188명",
+  "founded": "2000년 3월 21일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.uni-test.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZnBwMlNMWFRvUjNURUNEQ1p2bE5jQT09"
+ },
+ "vm": {
+  "address": "경기 이천시 마장면 서이천로 58-47",
+  "business": "반도체제조용기계(300mm Poly Etch System) 제조,도소매",
+  "ceo": "최우형/이상우",
+  "checked": "2026-12-08",
+  "csn": "d3Uwb0k3bG0wQ0ViV2xoZzF0d2haZz09",
+  "desc": "브이엠(주)는 반도체 식각장비를 개발, 판매하는 기업입니다.",
+  "employees": "108명",
+  "founded": "2002년 2월 22일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.vmsemi.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d3Uwb0k3bG0wQ0ViV2xoZzF0d2haZz09"
+ },
+ "wonikips": {
+  "address": "경기 평택시 진위면 진위산단로 75",
+  "business": "반도체 제조용 기계 제조",
+  "ceo": "안태혁",
+  "checked": "2026-12-08",
+  "csn": "Nzl2ZlhRbTI5UmcvNFloV3pBNCsvUT09",
+  "employees": "1,469명",
+  "form": "중견기업, 코스닥, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2016년 4월 4일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.ips.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Nzl2ZlhRbTI5UmcvNFloV3pBNCsvUT09"
+ },
+ "wonikqnc": {
+  "checked": "2026-12-08"
+ },
+ "wot": {
+  "address": "경기 화성시 동탄구 동탄산단10길 53-15",
+  "business": "초정밀 온습도 제어장비,반도체장비 제조",
+  "ceo": "박승배",
+  "checked": "2026-12-08",
+  "csn": "MTJ3ejhSaVVhK1J4S3dzcUtVaFAwQT09",
+  "employees": "42명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인",
+  "founded": "2004년 4월 8일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.wot.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "152억 2,081만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MTJ3ejhSaVVhK1J4S3dzcUtVaFAwQT09"
+ },
+ "xavis": {
+  "checked": "2026-12-08"
+ },
+ "yc": {
+  "address": "경기 성남시 분당구 판교로255번길 28",
+  "business": "반도체 제조장치 제조,도소매",
+  "ceo": "최명배/장성진",
+  "checked": "2026-12-08",
+  "csn": "QkNsWHhDWWlPUHNHRVFSeG81TDBiQT09",
+  "employees": "116명",
+  "form": "중견기업, 코스닥, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2015년 10월 22일",
+  "group": "중견기업",
+  "home_checked": "2026-12-08",
+  "home_error": "robots",
+  "homepage": "http://www.yccorp.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QkNsWHhDWWlPUHNHRVFSeG81TDBiQT09"
+ },
+ "yest": {
+  "address": "경기 평택시 진위면 마산12로 27",
+  "business": "반도체장비,디스플레이 제조 장비,반도체부품 제조,무역",
+  "ceo": "장동복/강임수",
+  "certs": [
+   "ISO 9001"
+  ],
+  "checked": "2026-12-08",
+  "csn": "ZDlPNE5JK3BJeiswdjUyUHUyamNIUT09",
+  "desc": "주식회사 예스티 - 반도체 및 디스플레이 전열장비 전문 제조업체. Semiconductor, Display, Hydrogen 사업을 영위합니다.",
+  "employees": "212명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2000년 3월 6일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.yest.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZDlPNE5JK3BJeiswdjUyUHUyamNIUT09"
+ },
+ "zeus": {
+  "checked": "2026-12-08"
+ }
+}
