@@ -949,6 +949,9 @@
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=STFyR2o5c0J6M1RwbFlJcXZhRnJVUT09"
  },
+ "j-fd76f87506": {
+  "checked": "2026-12-09"
+ },
  "j-fea84f96dc": {
   "address": "충북 보은군 삼승면 남부로 3790-52",
   "business": "반도체 케미칼(HCDS, Ticl4 외),반도체 장비 제조,도소매,유지보수",
@@ -1858,6 +1861,19 @@
   "revenue": "102억 3,749만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MExIeDB3S3hBWElZS3VBZStydzZzZz09"
  },
+ "s-6fa234bf5e": {
+  "address": "경기 성남시 분당구 성남대로 32, 404호 (구미동,보명빌딩)",
+  "business": "무역,환경설비장치",
+  "ceo": "이마무라히로시",
+  "checked": "2026-12-09",
+  "csn": "c2pQckN1MldyNk53VUwvMmlmamtzdz09",
+  "employees": "73명",
+  "form": "중소기업, 외국인 투자기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2007년 10월 1일",
+  "group": "중소기업",
+  "industry": "상품 종합 도매업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c2pQckN1MldyNk53VUwvMmlmamtzdz09"
+ },
  "s-758f58eda6": {
   "address": "대구 달서구 달서대로 555, 2층 205호 (신당동,일신테크노밸리)",
   "business": "디스플레이제조용기계 제작/자동화기기,기계,마스크,필터 제조,판매",
@@ -1873,6 +1889,20 @@
   "industry": "그 외 기타 특수목적용 기계 제조업",
   "revenue": "121억 1,080만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NHVXMkczaFBlTUVqUklycEdCbHBZQT09"
+ },
+ "s-7691fb9aee": {
+  "address": "경기 화성시 동탄구 삼성1로 160, 401호",
+  "business": "반도체제조장비,전자응용기계장비 제조/반도체장비 오파,도소매",
+  "ceo": "박영근",
+  "checked": "2026-12-09",
+  "csn": "dGJsVXVpaCtCbS9wSFNpMWFEcURGdz09",
+  "employees": "175명",
+  "founded": "1996년 1월 23일",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.axcelis.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "3,492억 4,939만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGJsVXVpaCtCbS9wSFNpMWFEcURGdz09"
  },
  "s-7ec43dacc1": {
   "address": "경기 화성시 동탄구 동탄산단9길 23-22 (방교동,멜콘)",
@@ -1890,6 +1920,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "393억 1,851만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UnBmdTBsKzE5eVhaVlJGaC9vdUdqdz09"
+ },
+ "s-812b8fd959": {
+  "address": "경기 화성시 동탄구 동탄산단6길 53-15",
+  "business": "반도체장비부품,액정표시장치,절연제품,전자제품 제조,도소매/부동산 임대",
+  "ceo": "고광노",
+  "checked": "2026-12-09",
+  "csn": "N3N3QjNpSjgrNTZSeU55a2IreFdTQT09",
+  "employees": "100명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2016년 7월 6일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "https://www.dteng.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "357억 9,973만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N3N3QjNpSjgrNTZSeU55a2IreFdTQT09"
  },
  "s-81b3ddc1b9": {
   "address": "경기 수원시 권선구 산업로155번길 139",
@@ -1961,6 +2007,14 @@
   "revenue": "168억 7,196만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UkxYWS96SVJOUSs0V29YNEY3djZlZz09"
  },
+ "s-8a07514e94": {
+  "address": "인천 계양구 계산새로 71 하이베라스",
+  "ceo": "유길상",
+  "checked": "2026-12-09",
+  "csn": "a0ZGNDMyaFI1WFBTeDJZSHNJaWdOQT09",
+  "industry": "시설관리·경비·용역",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a0ZGNDMyaFI1WFBTeDJZSHNJaWdOQT09"
+ },
  "s-8aaa8b4ddf": {
   "address": "경기 화성시 만세구 향남읍 토성로 306",
   "business": "반도체제조용장비,반도체세정장비,수소충전시스템 제조/무역",
@@ -2002,6 +2056,20 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.hshi-tech.co.kr",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnBuZ0ZGbWJEYVRmU2lTc3QvRkNxQT09"
+ },
+ "s-93ec719bad": {
+  "address": "경기 화성시 동탄구 동탄대로9나길 4",
+  "business": "반도체제조용기계,특수목적용기계,디스플레이제조용기계 제조/부동산 임대",
+  "ceo": "김창수",
+  "checked": "2026-12-09",
+  "csn": "WTRJYXh0eXVCZENJN3FySzcyaE5wdz09",
+  "employees": "39명",
+  "founded": "2011년 4월 19일",
+  "home_checked": "2026-12-09",
+  "homepage": "http://core-int.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "102억 9,727만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WTRJYXh0eXVCZENJN3FySzcyaE5wdz09"
  },
  "s-940bfeec89": {
   "address": "경기 화성시 남여울1길 5-38 티에스 시스템",
@@ -2087,6 +2155,22 @@
   "industry": "의료기기 도매업",
   "revenue": "55억 3,429만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnRrWFIwb3djK3JUU1prdUpzMTVhZz09"
+ },
+ "s-a2fbb54d01": {
+  "address": "서울 강남구 자곡로 172, 605호 (자곡동,엑슬루프라임)",
+  "business": "전자부품,화학약품 도소매,무역/반도체제조용기계 제조/부동산 임대",
+  "ceo": "라진",
+  "checked": "2026-12-09",
+  "csn": "TG1lSHFXMGhmb0tySWlmN1VQTHlLQT09",
+  "employees": "8명",
+  "form": "중소기업, 주식회사",
+  "founded": "2010년 4월 1일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.geng.co.kr",
+  "industry": "기타 산업용 기계 및 장비 도매업",
+  "revenue": "278억 207만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TG1lSHFXMGhmb0tySWlmN1VQTHlLQT09"
  },
  "s-a82561c0e9": {
   "address": "경기 안성시 보개면 양협길 29-30",
@@ -2444,6 +2528,23 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "119억 5,329만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlV5TTFtK1hBQ0FWTG0yWEljUWFKQT09"
+ },
+ "s-ee481c9607": {
+  "address": "인천 연수구 벤처로36번길 37",
+  "business": "반도체공정관련장비,ACF본딩장비,바이오산업공정장비 제조/무역/부동산 임대",
+  "ceo": "오상민",
+  "checked": "2026-12-09",
+  "csn": "ZVBiSU0wT2tMNldzVDFrS2lIOWdJUT09",
+  "employees": "92명",
+  "form": "중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2014년 6월 2일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "home_error": "URLError",
+  "homepage": "http://www.cressem.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "115억 2,953만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZVBiSU0wT2tMNldzVDFrS2lIOWdJUT09"
  },
  "s-eeb9bfe6f7": {
   "address": "인천 연수구 갯벌로145번길 16 (송도동,송도테크노파크)",

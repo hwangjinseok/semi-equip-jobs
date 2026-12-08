@@ -1005,6 +1005,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-7691fb9aee",
+  "name": "엑셀리스코리아",
+  "group": "기타",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGJsVXVpaCtCbS9wSFNpMWFEcURGdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-cb83c620cf",
   "name": "엘에이티",
   "group": "중소기업",
@@ -1048,6 +1063,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-8a07514e94",
+  "name": "엠에스솔루션",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "인천 계양구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a0ZGNDMyaFI1WFBTeDJZSHNJaWdOQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-0bb15b1049",
@@ -1438,6 +1468,21 @@
   "agency": true,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-a2fbb54d01",
+  "name": "지엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 산업용 기계 및 장비 도매업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TG1lSHFXMGhmb0tySWlmN1VQTHlLQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-45f66ed71f",
@@ -1890,6 +1935,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-fd76f87506",
+  "name": "티큐텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-940c62a264",
   "name": "페이즈",
   "group": "",
@@ -2007,7 +2067,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=LzR4SWdOZmhQdmFsZkFLYllGcmMzZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-e1e0dbc06a",
