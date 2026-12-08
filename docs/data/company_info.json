@@ -1625,6 +1625,20 @@
   "industry": "시설관리·경비·용역",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bjdLdmxvTlVsRTl2aWpXOWNyQTIvQT09"
  },
+ "s-84cf269305": {
+  "address": "충북 청주시 흥덕구 옥산면 과학산업1로 82-19",
+  "business": "반도체 테스트,패키징(반도체 후공정)",
+  "ceo": "천병태",
+  "checked": "2026-12-08",
+  "csn": "TVdFaFlQeGUxczVsNUNNNWFYU3dQQT09",
+  "employees": "157명",
+  "founded": "2003년 7월 23일",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.alt-s.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "428억 1,353만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TVdFaFlQeGUxczVsNUNNNWFYU3dQQT09"
+ },
  "s-8aaa8b4ddf": {
   "address": "경기 화성시 만세구 향남읍 토성로 306",
   "business": "반도체제조용장비,반도체세정장비,수소충전시스템 제조/무역",
@@ -1764,6 +1778,22 @@
   "revenue": "101억 6,459만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N0x5SVl3T1JPNHZpNm9QWEY2eThrZz09"
  },
+ "s-c5f306e298": {
+  "address": "경기 수원시 영통구 덕영대로1556번길 16, E동 703호 (영통동,디지털엠파이어빌딩)",
+  "business": "반도체,디스플레이장비 도소매,제조,기술용역/전기공사,기계설비공사,배관설치공사",
+  "ceo": "남윤민/박병선",
+  "checked": "2026-12-08",
+  "csn": "clF0a3kxSzR1UkZsSGJubEFqcmhBdz09",
+  "desc": "Temaat는 반도체&디스플레이 장비 전문 기업으로써 더 큰 부가가치와 만족을 고객에게 제공하기 위해 노력하고 있으며, 지금까지 축적한 기술과 경험을 바탕으로 더욱 다양한 영역에서 기술과 서비스를 창출하고자 합니다.",
+  "employees": "244명",
+  "form": "중소기업, 주식회사, 외부감사법인, 연구소",
+  "founded": "2016년 7월 21일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.te-maat.com",
+  "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clF0a3kxSzR1UkZsSGJubEFqcmhBdz09"
+ },
  "s-cb83c620cf": {
   "address": "경기 수원시 권선구 서부로 1433-100 (고색동,수원산업2단지)",
   "business": "In-Line Sputter,OLED 패널 청정물류 이송장비,반도체,디스플레이장비,금속가공제품,진공장치,에너지장비 제조",
@@ -1835,6 +1865,31 @@
   "homepage": "http://www.withtech.co.kr",
   "industry": "물질 검사, 측정 및 분석기구 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Sm9MWTU3VFpUd0VNNUZTUk1xaXVXdz09"
+ },
+ "s-db67400378": {
+  "address": "경기 오산시 외삼미로5번길 16, 101호",
+  "business": "반도체,디스플레이 제조,기기,장비 설치,유지보수",
+  "ceo": "설성욱",
+  "checked": "2026-12-08",
+  "csn": "QWYxZ3hkc00rNWQxZ044bXQ5ZDk2QT09",
+  "employees": "15명",
+  "form": "중소기업, 외국인 투자기업, 주식회사",
+  "founded": "2018년 4월 9일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "home_error": "URLError",
+  "homepage": "http://www.psskorea.co.kr/",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWYxZ3hkc00rNWQxZ044bXQ5ZDk2QT09"
+ },
+ "s-e515a4a02a": {
+  "address": "경기도 평택시 고덕면 도시지원로 121 아이타워 410호",
+  "business": "전문,과학 및 기술 서비스업",
+  "ceo": "심재호",
+  "checked": "2026-12-08",
+  "csn": "dzhYeCtqRFFRMW9jOHBDV2NYbXFwZz09",
+  "industry": "전기·전자·제어",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dzhYeCtqRFFRMW9jOHBDV2NYbXFwZz09"
  },
  "s-e6bc9d5a2c": {
   "address": "경기 화성시 동탄구 메타폴리스로 54, 202호 (반송동,동탄파라곤2차)",
