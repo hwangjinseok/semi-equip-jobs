@@ -12,15 +12,15 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.accretechkorea.com",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
-  "revenue": "282억 7,738만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=enlFZVVmWE5hQnJJaXp2TTU3cWlJZz09",
   "pay": {
-   "year": 2025,
    "avg": "7,350",
+   "max": "9,007",
    "min": "3,992",
-   "max": "9,007"
+   "year": 2025
   },
-  "pay_checked": "2026-12-08"
+  "pay_checked": "2026-12-08",
+  "revenue": "282억 7,738만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=enlFZVVmWE5hQnJJaXp2TTU3cWlJZz09"
  },
  "advantest": {
   "checked": "2026-12-08"
@@ -36,15 +36,15 @@
   "founded": "1993년 5월 24일",
   "group": "대기업",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
-  "revenue": "1조 5,564억 2,042만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dFNYRnp4YzVIdWprYlc5QUdIZEFjQT09",
   "pay": {
-   "year": 2025,
    "avg": "10,139",
+   "max": "12,538",
    "min": "5,253",
-   "max": "12,538"
+   "year": 2025
   },
-  "pay_checked": "2026-12-08"
+  "pay_checked": "2026-12-08",
+  "revenue": "1조 5,564억 2,042만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dFNYRnp4YzVIdWprYlc5QUdIZEFjQT09"
  },
  "apsystems": {
   "address": "경기 화성시 동탄구 동탄산단8길 15-5",
@@ -1433,6 +1433,23 @@
   "homepage": "http://www.asatsc.com",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWwwdlhiSXJQK2Rvb044d0hLWkI2QT09"
  },
+ "s-2b70cbc9db": {
+  "address": "경기 안산시 단원구 산단로 341, 203호,212호 (신길동,정우벤처타운2)",
+  "business": "반도체장비관련",
+  "ceo": "최성순",
+  "checked": "2026-12-08",
+  "csn": "SXk5NVYzNG1NVTF6bC8vekZWSFBSQT09",
+  "desc": "로봇 움직임 연구, 로봇의 진단, 평가, 개선을 통하여 최적화와 신뢰성 높은 솔루션 제공",
+  "employees": "20명",
+  "form": "스타트업, 중소기업",
+  "founded": "2011년 7월 14일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.tfclab.co.kr",
+  "industry": "금속 주조 및 기타 야금용 기계 제조업",
+  "revenue": "18억 3,054만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SXk5NVYzNG1NVTF6bC8vekZWSFBSQT09"
+ },
  "s-471ff1b36b": {
   "checked": "2026-12-08"
  },
@@ -1469,6 +1486,14 @@
   "revenue": "19억 5,169만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dElNSGdRSFRNODZVMUM1MjBhS05EQT09"
  },
+ "s-940bfeec89": {
+  "address": "경기 화성시 남여울1길 5-38 티에스 시스템",
+  "checked": "2026-12-08",
+  "csn": "Nk5Scis0QW9ydUMrSkcrelpZQzYrZz09",
+  "founded": "2012년 8월 9일",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Nk5Scis0QW9ydUMrSkcrelpZQzYrZz09"
+ },
  "s-9a5d6edc71": {
   "address": "경기 용인시 기흥구 중부대로 184, 에이동 비204호, 102호, 103호, 104호, 105호, 2405호, 2406호",
   "business": "반도체메모리검사장비 제조,판매/소프트웨어 개발,전자관련설비 연구개발,전자 엔지니어링",
@@ -1492,6 +1517,34 @@
   "csn": "QWc1WktxaUkwZzQ2R2lzUjF1TjQyZz09",
   "industry": "반도체 및 디스플레이 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWc1WktxaUkwZzQ2R2lzUjF1TjQyZz09"
+ },
+ "s-9ee040242b": {
+  "address": "충남 천안시 동남구 풍세산단로 84",
+  "ceo": "박기현",
+  "checked": "2026-12-08",
+  "csn": "YWtZRStBRlc3NGg3c2J6MG5qVnkzQT09",
+  "employees": "153명",
+  "form": "1000대기업, 중소기업, 외부감사법인, 병역특례 인증업체",
+  "group": "대기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.imetis.co.kr",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWtZRStBRlc3NGg3c2J6MG5qVnkzQT09"
+ },
+ "s-a82561c0e9": {
+  "address": "경기 안성시 보개면 양협길 29-30",
+  "business": "반도체장비,부품 도매,제조/컴퓨터입력장치,관련장비,자재 도소매/무역",
+  "ceo": "이정현",
+  "checked": "2026-12-08",
+  "csn": "NHR4N2J5WDRJY3oyN0tEcXdUM0Z2QT09",
+  "employees": "21명",
+  "form": "중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2005년 4월 4일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.etechsolution.co.kr",
+  "industry": "그 외 기타 기계 및 장비 도매업",
+  "revenue": "333억 6,322만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NHR4N2J5WDRJY3oyN0tEcXdUM0Z2QT09"
  },
  "s-a9c06440b5": {
   "address": "경기 용인시 기흥구 지삼로107번길 66",
@@ -1525,6 +1578,48 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "101억 6,459만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N0x5SVl3T1JPNHZpNm9QWEY2eThrZz09"
+ },
+ "s-cb83c620cf": {
+  "address": "경기 수원시 권선구 서부로 1433-100 (고색동,수원산업2단지)",
+  "business": "In-Line Sputter,OLED 패널 청정물류 이송장비,반도체,디스플레이장비,금속가공제품,진공장치,에너지장비 제조",
+  "ceo": "박강일",
+  "checked": "2026-12-08",
+  "csn": "enNPVHJwNWQ0czhuc0NiSGg2eXBRUT09",
+  "employees": "73명",
+  "form": "중소기업, 코넥스",
+  "founded": "2014년 7월 1일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.latplasma.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "294억 705만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=enNPVHJwNWQ0czhuc0NiSGg2eXBRUT09"
+ },
+ "s-cd5e6f4426": {
+  "address": "경기 화성시 동탄구 동탄영천로 150, B동 1530호 (영천동,현대실리콘앨리동탄)",
+  "business": "사무지원 및 기타전문 사업지원 서비스업,반도체 장비 케이블 제조업,안전관리 도급업,산업안전관리 대행업,안전 컨실텅업",
+  "ceo": "유호선",
+  "checked": "2026-12-08",
+  "csn": "NngwNWZBbFkveHoyRmEzc0RCT29rdz09",
+  "founded": "2024년 5월 13일",
+  "industry": "그 외 기타 분류 안된 사업지원 서비스업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NngwNWZBbFkveHoyRmEzc0RCT29rdz09"
+ },
+ "s-cdb0c9b95e": {
+  "address": "경기 용인시 기흥구 서천로201번길 11, T동 9080호 (농서동,기흥현대테라타워)",
+  "business": "기타도급(반도체장비 및 부품제조판매,전기공사)",
+  "ceo": "윤주영",
+  "checked": "2026-12-08",
+  "csn": "eWhESE5JbUorSHRHYjRvNW5KUmVXUT09",
+  "employees": "9명",
+  "form": "중소기업, 주식회사",
+  "founded": "2018년 8월 10일",
+  "group": "중소기업",
+  "home_checked": "2026-12-08",
+  "homepage": "http://www.seonhu.co.kr",
+  "industry": "그 외 기타 분류 안된 사업지원 서비스업",
+  "revenue": "10억 2,106만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eWhESE5JbUorSHRHYjRvNW5KUmVXUT09"
  },
  "s-d45da9459a": {
   "address": "충남 아산시 음봉면 스마트산단1로 40",

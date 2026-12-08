@@ -150,6 +150,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-9ee040242b",
+  "name": "메티스",
+  "group": "대기업",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWtZRStBRlc3NGg3c2J6MG5qVnkzQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8e93abeb55",
   "name": "블루스미스",
   "group": "중소기업",
@@ -195,6 +210,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-cdb0c9b95e",
+  "name": "선후솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 사업지원 서비스업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eWhESE5JbUorSHRHYjRvNW5KUmVXUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-89d85e721e",
   "name": "세움이앤씨",
   "group": "",
@@ -237,7 +267,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q29tcUtsRUwxV3dLeHN2V1JQN3VUdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-bdd79e38a0",
@@ -445,6 +475,36 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NnVQMkQzeTNwL2NxVEZBcFhhQms1UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-cd5e6f4426",
+  "name": "에이치에스세이프티",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 사업지원 서비스업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NngwNWZBbFkveHoyRmEzc0RCT29rdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-cb83c620cf",
+  "name": "엘에이티",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=enNPVHJwNWQ0czhuc0NiSGg2eXBRUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -810,6 +870,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-2b70cbc9db",
+  "name": "티에프씨랩",
+  "group": "중소기업",
+  "type": "",
+  "business": "금속 주조 및 기타 야금용 기계 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SXk5NVYzNG1NVTF6bC8vekZWSFBSQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-fea84f96dc",
   "name": "티이엠씨씨엔에스",
   "group": "",
@@ -880,6 +955,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-8e22c2f6bf",
+  "name": "한국이브이그룹(유)",
+  "group": "중소기업",
+  "type": "",
+  "business": "상품 종합 도매업",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L1JBZHZWK0NEREIrOTlXMFNYMnlPQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
