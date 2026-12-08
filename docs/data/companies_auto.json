@@ -690,6 +690,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-eafb47e6d4",
+  "name": "아테코",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 군포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlV5TTFtK1hBQ0FWTG0yWEljUWFKQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-8678280b85",
   "name": "애플티",
   "group": "",
@@ -1437,7 +1452,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a3RFWU5qc2Jidllock5hZE40c1hHZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-c06f372929",
