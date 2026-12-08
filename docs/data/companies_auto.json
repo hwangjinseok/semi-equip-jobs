@@ -480,6 +480,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-c5230c78da",
+  "name": "선우ENG",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "site": "경기 광주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NEtmNzFnU0hLdXBnN3B3UFhqdGdGUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cdb0c9b95e",
   "name": "선후솔루션",
   "group": "중소기업",
