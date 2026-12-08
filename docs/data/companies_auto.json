@@ -1095,6 +1095,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3bca88851f",
+  "name": "에프에스엠케이",
+  "group": "중소기업",
+  "type": "",
+  "business": "상품 종합 도매업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UW1UQ1ZGOWlVSmtMWXV0bjFwcytHUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-7691fb9aee",
   "name": "엑셀리스코리아",
   "group": "기타",
