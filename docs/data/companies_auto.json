@@ -1725,6 +1725,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-3596db28d3",
+  "name": "테라텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-0512666ab9",
   "name": "테키스트",
   "group": "",
