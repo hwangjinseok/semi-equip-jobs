@@ -60,6 +60,36 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b927ac84cf",
+  "name": "无锡宜科半导体设备维护有限公司",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-9cc22102a9",
+  "name": "글로벌스카우트",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L2pZUjZxbzF5bTJoSS8yT29EejJqQT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-cc15f36e88",
   "name": "금호테크",
   "group": "",
@@ -675,6 +705,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-162102e485",
+  "name": "에스이티",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U01PVFhjYnlza0Z0OTZ4VG1iVGVWQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-0f116ba984",
   "name": "에스티아이테크코리아",
   "group": "",
@@ -765,6 +810,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-aad42a3b76",
+  "name": "에이치아이티에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "물질 검사, 측정 및 분석기구 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=REtmSkJvcWI2dEd6NDBURzk0OVFFdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4ad77a23e5",
   "name": "에이치앤에스테크",
   "group": "중소기업",
@@ -823,6 +883,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-32913c1e78",
+  "name": "엘오티씨이에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TW1Ud21OTEYxT2ZvWXZ5ZHMwaHNwUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-eeb9bfe6f7",
@@ -1168,6 +1243,36 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-2de23887d0",
+  "name": "주) 석세스코리아컨설팅",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 구로구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S3E4a0lTYXdabFV6L2RuaW9wNXZnUT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-45f66ed71f",
+  "name": "지오엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bnk3L2JhQmNMUHVKakxEWE5XYXBDZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-2280230e10",
@@ -1543,6 +1648,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-8854debad2",
+  "name": "퓨젠",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b0Y0T2pCSEhNMmVaTmtrZCtkb09sdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-1a78f922af",
