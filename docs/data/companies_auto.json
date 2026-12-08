@@ -180,6 +180,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d96526548d",
+  "name": "더셀머트리얼즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SmthODlPUVZBc3RDQ2ZMUVVGQlljQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-00e6c805ea",
   "name": "디에스세미콘",
   "group": "",
@@ -405,6 +420,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-53a402e1af",
+  "name": "사람인에이치에스",
+  "group": "중견기업",
+  "type": "",
+  "business": "상용 인력 공급 및 인사관리 서비스업",
+  "site": "서울 강서구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Qm45c1kvejJ2R2poN1NMTDgxK1RsUT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-cdb0c9b95e",
   "name": "선후솔루션",
   "group": "중소기업",
@@ -525,6 +555,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-93ec719bad",
+  "name": "씨앤아이테크놀로지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WTRJYXh0eXVCZENJN3FySzcyaE5wdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-7401152462",
   "name": "씨에스아이시스템",
   "group": "",
@@ -538,6 +583,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-758f58eda6",
+  "name": "씨티에스",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-462c48fa74",
@@ -651,6 +711,21 @@
   "type": "",
   "business": "",
   "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-fe1e04bc12",
+  "name": "어플라이드엠디",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
   "hiring": "",
   "process": "",
   "career_url": "",
@@ -1140,6 +1215,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-13099f9f05",
+  "name": "이노비즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VktZdEh1cXdnQUdCMThNbkNZTkk0UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-dd8c3c068b",
   "name": "이디에스코리아",
   "group": "",
@@ -1212,7 +1302,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UkxYWS96SVJOUSs0V29YNEY3djZlZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-a82561c0e9",
@@ -1302,7 +1392,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bnk3L2JhQmNMUHVKakxEWE5XYXBDZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-2280230e10",
@@ -1363,6 +1453,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-5909758301",
+  "name": "케이티아이시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "인천 계양구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bm9QV1ZubHlxL0pNdG1pb1A0K1ZXZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-b7a5e599e8",
@@ -1768,6 +1873,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-8cd99a4429",
+  "name": "피제이엘",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MUFYZk8wYmorR3h3ZHFKUzdOdkdkZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-caad8019fc",
