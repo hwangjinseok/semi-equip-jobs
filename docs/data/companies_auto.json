@@ -105,6 +105,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-1de4c3dced",
+  "name": "디에스이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ejJkL0pST0J3MkxLOFBGUHpJelNHUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-322cb59e36",
   "name": "디에이치",
   "group": "",
@@ -165,6 +180,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-7ec43dacc1",
+  "name": "멜콘",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UnBmdTBsKzE5eVhaVlJGaC9vdUdqdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-8e93abeb55",
   "name": "블루스미스",
   "group": "중소기업",
@@ -222,7 +252,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eWhESE5JbUorSHRHYjRvNW5KUmVXUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-89d85e721e",
@@ -298,6 +328,36 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-462c48fa74",
+  "name": "아바코",
+  "group": "중견기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "대구 달서구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zi9uMGdYZDhmVWZlL2JYcVNyS1Nydz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-8aaa8b4ddf",
+  "name": "아이에스티이",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NzZhY1prN28rekUrdjJ5N3VBTUdIdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-b0786bcae9",
@@ -492,7 +552,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NngwNWZBbFkveHoyRmEzc0RCT29rdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-cb83c620cf",
@@ -600,6 +660,36 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b6b470d4da",
+  "name": "윈팩",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WEt6OUVjeFQ3T0VteXpZK2tVbHBvZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-4f0fd10ec7",
+  "name": "윌비에스엔티",
+  "group": "대기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K3ZtSzVYS3dUZGxMaVhGR0F0Nm9Vdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-9b2138fa3a",
   "name": "유앤아이",
   "group": "기타",
@@ -687,7 +777,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NHR4N2J5WDRJY3oyN0tEcXdUM0Z2QT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-60bb273769",
@@ -718,6 +808,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-6f7c6b71b2",
+  "name": "제이에스티",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MExIeDB3S3hBWElZS3VBZStydzZzZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-8556df77fb",
@@ -840,6 +945,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-208b2356ae",
+  "name": "텍슨",
+  "group": "기타",
+  "type": "",
+  "business": "기타 무선 통신장비 제조업",
+  "site": "경기 의정부시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WGp4dEkyRkpjRFhWMDZHMDRibitrUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-ef280549d0",
   "name": "트리버스시스템",
   "group": "",
@@ -882,7 +1002,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SXk5NVYzNG1NVTF6bC8vekZWSFBSQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-fea84f96dc",
