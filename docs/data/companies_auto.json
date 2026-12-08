@@ -252,7 +252,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NjdtMk9DMFRxTU96U3V1em10NXhrQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-9ee040242b",
@@ -280,6 +280,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UnBmdTBsKzE5eVhaVlJGaC9vdUdqdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-3c3bcc7ff7",
+  "name": "미래컴퍼니",
+  "group": "기타",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=LzQ2MFlJR1NTZW1mcFlZeUJ5V0NNUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -615,6 +630,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-4337720e7c",
+  "name": "에스엠아이",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V0dDeEl2RW9EcnlyaEd6MzZKSXZwQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-0f116ba984",
   "name": "에스티아이테크코리아",
   "group": "",
@@ -703,6 +733,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-4ad77a23e5",
+  "name": "에이치앤에스테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WGxwMms2c280V2MyV3hMbUsrQ0doZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-cd5e6f4426",
@@ -808,6 +853,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-9b319e65d2",
+  "name": "오코스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eGVHM1VOZXJRNjkvSzBFK3RYTiswQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-1f9563a92b",
@@ -1080,6 +1140,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-2280230e10",
+  "name": "참테크놀로지",
+  "group": "중소기업",
+  "type": "",
+  "business": "전자기 측정, 시험 및 분석기구 제조업",
+  "site": "경기 광명시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q01uTjZMU3Z1WFFMdDZKT1o4RkZYUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-8556df77fb",
   "name": "케이지시스템",
   "group": "",
@@ -1150,6 +1225,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-68b5d23033",
+  "name": "코비스테크놀로지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RzlzNG50NDZKN2dJVGROeHE0MUsxQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -1245,6 +1335,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-04cb4c6516",
+  "name": "토모",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OHJWd1Y1aUN1REYxSy9PUUQ1V1l3Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-e0781650a8",
   "name": "토와한국",
   "group": "중견기업",
@@ -1333,6 +1438,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-1efbcef4c6",
+  "name": "티에스엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VDRQY1AvT0JZV1BmdFFnWktaWDl0dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-2b70cbc9db",
@@ -1465,6 +1585,36 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-893e4f470a",
+  "name": "한양티에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UTNTOGFTd2I4aVJwNmpQdkVJMjNMUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-6a0d829ca5",
+  "name": "히팅스퀘어",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "울산 울주군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M0pkTkxlc0N5djY2TUlwNjg2TVVGdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
