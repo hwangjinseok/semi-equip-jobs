@@ -405,6 +405,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-ef54d034d8",
+  "name": "버슘머트리얼즈한양기공",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8e93abeb55",
   "name": "블루스미스",
   "group": "중소기업",
