@@ -90,6 +90,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-96392ddbfd",
+  "name": "가온코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "광주 광산구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUJ6c1k1SmVpVFhYeHY4SFp2WWlmQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-3223aa6411",
   "name": "거성에스디",
   "group": "중소기업",
@@ -598,6 +613,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-a98c759f56",
+  "name": "디에이치",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 군포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bTJqTnlKUzBIUzJyV2owRGNjOEw2UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-2af337749b",
@@ -1635,6 +1665,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-cdcbcd458d",
+  "name": "시아토",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 엔지니어링 서비스업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YlUwL2k1SkpTbVlsT0RYUmpmcG5Ldz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-e3a049e140",
   "name": "신우컨설팅",
   "group": "",
@@ -2520,6 +2565,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-04667f2b26",
+  "name": "에스피반도체통신",
+  "group": "기타",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXBuRmlwQzBYRGRuOExHRmtvOFMyZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-d22130be34",
   "name": "에스피이엔지",
   "group": "",
@@ -2545,6 +2605,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-3ad4dce2fc",
+  "name": "에이블",
+  "group": "중소기업",
+  "type": "",
+  "business": "메모리용 전자집적회로 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RlhzMG1XS092Z012SFhDay8raHg4Zz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2860,6 +2935,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Y0lzdEhNU2NkdXdTWWQycGNOU2xrQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-f210bef9a4",
+  "name": "에이펫",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VGhrR2wwQitxMGNabU5yaHg1eWdaQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -4035,6 +4125,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-1e5d4dc521",
+  "name": "제이에스앤코",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 냉장 및 냉동 장비 제조업",
+  "site": "인천 서해구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UEZMY0dwOWdZWWNqQWoybkNOdmNidz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-da89432ca4",
   "name": "제이에스텍",
   "group": "",
@@ -4390,6 +4495,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NzFJUmoxeU5nYWxLVlZzclViN1Q5dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-6c4ca53a62",
+  "name": "케이이씨",
+  "group": "대기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "서울 서초구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dUd6aTltb0VHbDBrVzllNURmZU0rZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
