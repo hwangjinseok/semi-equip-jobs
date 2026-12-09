@@ -855,6 +855,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-2b8209f5a7",
+  "name": "에스브이에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SVRnajRNYWJFS1I3ZzZHWGtSWUJJdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-99f15d1010",
   "name": "에스씨지",
   "group": "",
@@ -1255,6 +1270,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aGxVRXpUdGRMZmlRVWRPYWxxM2ZOZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-9a70031ded",
+  "name": "엠투에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aDh1TlVJS3BiNnRnSTBXeVFsbnJuQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
