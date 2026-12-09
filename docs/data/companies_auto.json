@@ -687,7 +687,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEdFT2NDM3BLVkNWYlhEUzM1bVBuQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-79f21bc65d",
@@ -885,6 +885,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-810c3cd780",
+  "name": "뮤텍코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 기계 및 장비 도매업",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R2R4RHhkZ2ZjOHdocTVDSkNFQ2RNdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-3c3bcc7ff7",
   "name": "미래컴퍼니",
   "group": "기타",
@@ -910,6 +925,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eE92TlRuQnhXNUZVN0MwL21FaXhRQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-36038ff28f",
+  "name": "바코솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NXVMV2NiNTdqeThHRm1pQlp4RHh3dz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -1750,6 +1780,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-924c68bfbd",
+  "name": "씨앤테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 절연선 및 케이블 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OVo3d3dWbERpTGZXY3hLMm1rOVowQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2925,6 +2970,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3d2e6cc8d4",
+  "name": "엘리멘탈사이언티픽인스트루먼츠코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 상품 전문 소매업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L0kwSjRwdStHTmlaN01QRzlBc1RPZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-4d8f3dc4a8",
   "name": "엘브이아이테크놀러지",
   "group": "",
@@ -3135,6 +3195,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f260c6da9b",
+  "name": "예스히팅테크닉스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnAzYWNMZjJKR1M1ZDAzL010NkRhUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-b9c22ba790",
   "name": "오디아이",
   "group": "중소기업",
@@ -3222,7 +3297,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2hIWmVCTUhPTEw3UDlFVjB4MTVmdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-0468850104",
@@ -3675,6 +3750,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-df2d514acc",
+  "name": "이치",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L2k0UENUb3JOZThGOXFNZVZWOWN1Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-612490abb9",
   "name": "이콘테스트",
   "group": "중소기업",
@@ -3805,6 +3895,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-078c2224b7",
+  "name": "인포스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 일반 기계 및 장비 수리업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QzJEcFhkczZXUUxSTUNsTFU3a1NHUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4600,6 +4705,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZVBiSU0wT2tMNldzVDFrS2lIOWdJUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-0a6855ce7b",
+  "name": "크린팩토메이션",
+  "group": "중견기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eTF2bDlVaW1CK3JBQ0VRUVFUNDZRUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false

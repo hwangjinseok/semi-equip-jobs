@@ -1312,6 +1312,9 @@
   "revenue": "6억 7,104만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R0xabGdqUHB3QUVhRzMzd3pmUjExdz09"
  },
+ "j-cf17eb1c84": {
+  "checked": "2026-12-10"
+ },
  "j-d22130be34": {
   "address": "경기 이천시 부발읍 대산로 633",
   "business": "반도체 및 디스플레이 장비 제조업,프로파일 제작물",
@@ -2673,6 +2676,24 @@
  "s-60bb273769": {
   "checked": "2026-12-08"
  },
+ "s-60dd28e50e": {
+  "address": "경기 오산시 세남로14번길 11",
+  "business": "반도체장비용핵심부품 제조,반도체장비용제어시스템 개발,제작/소프트웨어 개발",
+  "ceo": "이승원",
+  "certs": [
+   "ISO 14001"
+  ],
+  "checked": "2026-12-10",
+  "csn": "ZWg3MUx1NUpkZytuTWt4L2FjTGRDdz09",
+  "form": "중소기업, 주식회사, 외부감사법인, 병역특례 인증업체",
+  "founded": "2012년 8월 2일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.emiinc.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "282억 2,988만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZWg3MUx1NUpkZytuTWt4L2FjTGRDdz09"
+ },
  "s-63ae07f220": {
   "address": "경기 안성시 공단로 100",
   "business": "반도체장비용세라믹부품 제조,도소매",
@@ -2793,6 +2814,15 @@
   "group": "중소기업",
   "industry": "상품 종합 도매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c2pQckN1MldyNk53VUwvMmlmamtzdz09"
+ },
+ "s-715aa19939": {
+  "address": "충남 천안시 서북구 감나무골길 40-15",
+  "checked": "2026-12-10",
+  "csn": "c0x6WSszM3RKZjFNV051R2dtdUcrdz09",
+  "employees": "89명",
+  "form": "중소기업, 주식회사",
+  "group": "중소기업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0x6WSszM3RKZjFNV051R2dtdUcrdz09"
  },
  "s-758f58eda6": {
   "address": "대구 달서구 달서대로 555, 2층 205호 (신당동,일신테크노밸리)",
@@ -3328,6 +3358,21 @@
   "home_error": "HTTPError",
   "homepage": "http://www.soonhan.com/index.php",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Tkc1V1hvemJZdGYrVnFaa09JUHZ5UT09"
+ },
+ "s-b012660b67": {
+  "address": "경기 화성시 동탄구 삼성1로2길 29",
+  "business": "평판디스플레이(OLED/LCD) 검사장비,첨단계측장비 제조,무역",
+  "ceo": "이재혁",
+  "checked": "2026-12-10",
+  "csn": "aXRFeHNxNzRldUQzTDYySHZqNUhPQT09",
+  "employees": "160명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "1999년 10월 16일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.elp.co.kr",
+  "industry": "전자기 측정, 시험 및 분석기구 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aXRFeHNxNzRldUQzTDYySHZqNUhPQT09"
  },
  "s-b69bb687b4": {
   "address": "경기 평택시 고덕중앙로 320 원희캐슬고덕 지식산업센터",
@@ -4017,6 +4062,22 @@
   "revenue": "150억 6,506만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZHFOS25yZkVvOXZ5QmR0UEpwdVNsZz09"
  },
+ "s-f260c6da9b": {
+  "address": "경기 평택시 진위면 마산12로 27, 5층",
+  "business": "반도체,디스플레이 장비,부품,자동화기계 제조",
+  "ceo": "장동복/김도하",
+  "checked": "2026-12-10",
+  "csn": "VnAzYWNMZjJKR1M1ZDAzL010NkRhUT09",
+  "employees": "146명",
+  "form": "스타트업, 중소기업, 주식회사, 연구소, 수출입 기업",
+  "founded": "2010년 1월 13일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://yh-technix.co.kr/",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "207억 6,424만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnAzYWNMZjJKR1M1ZDAzL010NkRhUT09"
+ },
  "s-f7306a270f": {
   "checked": "2026-12-10"
  },
@@ -4367,6 +4428,9 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "42억 8,190만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TC9kWlNBd2lmaTFwNkg2emlsc1hudz09"
+ },
+ "w-6e68717fdb": {
+  "checked": "2026-12-10"
  },
  "w-78fc41cfe6": {
   "address": "경북 칠곡군 가산면 석우3길 8-12",
