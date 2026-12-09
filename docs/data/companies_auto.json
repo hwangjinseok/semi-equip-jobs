@@ -492,7 +492,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-685ce63984",
@@ -597,7 +597,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-9ee040242b",
@@ -687,7 +687,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "w-cfadef3be7",
@@ -2115,6 +2115,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-fa0c20fe7a",
+  "name": "에이티에스",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-72313ecec9",
   "name": "에프앤씨",
   "group": "",
@@ -3030,6 +3045,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-02628c2293",
+  "name": "지엠테스트",
+  "group": "중견기업",
+  "type": "",
+  "business": "발광 다이오드 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OTJuSXJZQW5xVG1LNWFsWjBkSEluUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-45f66ed71f",
   "name": "지오엔지니어링",
   "group": "중소기업",
@@ -3750,6 +3780,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-8e79056255",
+  "name": "티엠씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cDM0N0RqWUVIZnNQVHhYVHB1UDZlUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-fea84f96dc",
   "name": "티이엠씨씨엔에스",
   "group": "",
@@ -3775,6 +3820,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-c0bcef4511",
+  "name": "파인솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlRwVnpocXlzUWkzTzB2L291dWJ4QT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -3880,6 +3940,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWYxZ3hkc00rNWQxZ044bXQ5ZDk2QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-ce06d2e305",
+  "name": "피엔티",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NDVKQ0hQeUtrL3EvWVJNYzZZU2FIZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true

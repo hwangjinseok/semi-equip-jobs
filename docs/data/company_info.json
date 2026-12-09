@@ -571,6 +571,15 @@
   "revenue": "51억 1,350만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QVoxL1Z6U1VtSGtTOXBGeUFaYWFqQT09"
  },
+ "j-2ff9b7628c": {
+  "address": "충남 천안시 서북구 2공단5로 52 룩소르 비즈타워 1동 319호",
+  "ceo": "조성진",
+  "checked": "2026-12-09",
+  "csn": "SDJpZUwvL2s1M0p3ZjBHM0t3anM2dz09",
+  "founded": "2026년 9월 1일",
+  "industry": "전기·전자·제어",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SDJpZUwvL2s1M0p3ZjBHM0t3anM2dz09"
+ },
  "j-322cb59e36": {
   "address": "경기 군포시 당정로 91",
   "business": "자동화기계,부품,반도체장비,영상음향,통신장비 제조,무역/부동산 임대,분양",
@@ -679,6 +688,22 @@
   "industry": "디스플레이 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UTNTOGFTd2I4aVJwNmpQdkVJMjNMUT09"
  },
+ "j-59b79ca12c": {
+  "address": "경기 안산시 단원구 별망로 327",
+  "business": "밸브류",
+  "ceo": "전형석",
+  "checked": "2026-12-09",
+  "csn": "NVZyZ2hlZXpLN1hJL0FMcnlqblZudz09",
+  "employees": "21명",
+  "form": "중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2020년 6월 30일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "https://vitzrovm.com/",
+  "industry": "그 외 기타 전자부품 제조업",
+  "revenue": "60억 2,875만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NVZyZ2hlZXpLN1hJL0FMcnlqblZudz09"
+ },
  "j-632237d213": {
   "address": "서울 금천구 가산디지털2로 169-23, 3층 (가산동,가산모비우스타워)",
   "business": "반도체장비,부품 제조",
@@ -752,6 +777,22 @@
  "j-8678280b85": {
   "checked": "2026-12-08"
  },
+ "j-8759051f70": {
+  "address": "경기 부천시 오정구 산업로7번길 10",
+  "business": "반도체장비(트리폼장비),레이저마킹,공장자동화기계장비 제조",
+  "ceo": "안재우",
+  "checked": "2026-12-09",
+  "csn": "WkxFYUVLTFRBeEN0NlVJYkovT095UT09",
+  "employees": "45명",
+  "form": "스타트업, 중소기업, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "1999년 8월 16일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.samiltech.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "95억 9,036만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WkxFYUVLTFRBeEN0NlVJYkovT095UT09"
+ },
  "j-89d85e721e": {
   "address": "경기 평택시 진위면 가곡4길 75",
   "business": "기계부품 제조/반도체장비 설치, 보수",
@@ -816,6 +857,21 @@
  },
  "j-9b0a64e3b2": {
   "checked": "2026-12-08"
+ },
+ "j-ad5fec56ec": {
+  "address": "경기 안산시 단원구 산단로163번길 97-11",
+  "business": "광반도체관련부품,반도체소자,영상,음향,통신 장비 제조/부환수탁 가공,전자제품,부품 도매/부동산 임대",
+  "ceo": "이정훈/김홍민",
+  "checked": "2026-12-09",
+  "csn": "UVFXRVlhMnJnbWU2aDZGOENjWHhTQT09",
+  "employees": "126명",
+  "form": "중견기업, 코스닥, 외국인 투자기업, 외부감사법인, 수출입 기업",
+  "founded": "1987년 3월 5일",
+  "group": "중견기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://seoulsemicon.com",
+  "industry": "다이오드, 트랜지스터 및 유사 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UVFXRVlhMnJnbWU2aDZGOENjWHhTQT09"
  },
  "j-ae754760fd": {
   "address": "경기 평택시 서탄면 방꼬지길 231",
@@ -908,6 +964,9 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "212억 2,536만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eXVOc3BVTDNWRE1TYUFZa01hOURkUT09"
+ },
+ "j-bcc89735a2": {
+  "checked": "2026-12-09"
  },
  "j-bd05a1cce0": {
   "address": "경기 이천시 백사면 보인산로 56",
@@ -3333,8 +3392,26 @@
   "revenue": "10억 6,100만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MHZNNUZYMjc0dDVmQjA3VG5iWmF1dz09"
  },
+ "w-b35376b29a": {
+  "checked": "2026-12-09"
+ },
+ "w-be26e74a70": {
+  "checked": "2026-12-09"
+ },
  "w-cfadef3be7": {
   "checked": "2026-12-09"
+ },
+ "w-f619f1c6b7": {
+  "address": "경기 김포시 태장로 755, 1동 605호 (장기동,김포한강신도시지타워지식산업센터)",
+  "business": "시설물유지관리업",
+  "ceo": "성지현",
+  "checked": "2026-12-09",
+  "csn": "dWV3TU9sSXdwZmRHcnJRMGhhQXR0dz09",
+  "employees": "9명",
+  "founded": "2005년 12월 14일",
+  "industry": "건축물 일반 청소업",
+  "revenue": "15억 9,162만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dWV3TU9sSXdwZmRHcnJRMGhhQXR0dz09"
  },
  "w-f9edc4164d": {
   "checked": "2026-12-09"
