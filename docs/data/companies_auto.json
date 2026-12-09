@@ -675,6 +675,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-c4672491b3",
+  "name": "링크온",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S3JjWDl2Ujc5aHRWMkR3V0JaWU1PZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-df08d88efa",
   "name": "매봉엔지니어링",
   "group": "중소기업",
@@ -1095,6 +1110,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-0a49445822",
+  "name": "석승",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-c5230c78da",
   "name": "선우ENG",
   "group": "중소기업",
@@ -1290,6 +1320,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d532a29b7b",
+  "name": "송현하이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "분말 야금제품 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eno1NHFKWTlvY29ycG90ZTJVUXZxUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-e6bc9d5a2c",
   "name": "수스마이크로텍코리아 유한회사",
   "group": "중소기업",
@@ -1408,6 +1453,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-b9b9fa0bfb",
+  "name": "쎄코닉스",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=akhPMm4vbU5EU29UZm0zR2U4WldJUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-e515a4a02a",
@@ -2070,6 +2130,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-a64322a11e",
+  "name": "에스엠씨엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "사업시설 유지ㆍ관리 서비스업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1NkWmtkaWRiamF2SzNvd2R3QzROUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4337720e7c",
   "name": "에스엠아이",
   "group": "중소기업",
@@ -2292,7 +2367,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TUpOSm55eWFwZGpKdFdoT3lBeTJ3UT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-aad42a3b76",
@@ -2382,7 +2457,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-af0d7b1a97",
@@ -2653,6 +2728,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-d6185cf6ec",
+  "name": "엠엠티",
+  "group": "중소기업",
+  "type": "",
+  "business": "배전반 및 전기 자동제어반 제조업",
+  "site": "인천 연수구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eE1VNFpWdmVHN0F0OUxXTjVNbHIxUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-9a70031ded",
@@ -3075,6 +3165,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-d5cce344b2",
+  "name": "이솔",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 광주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZE5OcHVvVEpwbG1BdEJHa0Q4cC8vQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-b39686d3e1",
   "name": "이에스씨에스",
   "group": "",
@@ -3103,6 +3208,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-b012660b67",
+  "name": "이엘피",
+  "group": "중소기업",
+  "type": "",
+  "business": "전자기 측정, 시험 및 분석기구 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aXRFeHNxNzRldUQzTDYySHZqNUhPQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-60dd28e50e",
