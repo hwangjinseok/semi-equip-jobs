@@ -618,6 +618,40 @@
   "industry": "기타 가공 공작기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eW5Kd1ltRHY3WUl5SjI0S1VMOTYrZz09"
  },
+ "j-3cb7853660": {
+  "address": "서울 금천구 가산디지털1로 233, 1113호 (가산동,에이스하이엔드타워9차)",
+  "business": "산업기기，멀티미디어",
+  "ceo": "임상규",
+  "checked": "2026-12-09",
+  "csn": "R2R4RHhkZ2ZjOHdocTVDSkNFQ2RNdz09",
+  "employees": "90명",
+  "form": "중소기업, 주식회사",
+  "founded": "2000년 3월 31일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "home_error": "URLError",
+  "homepage": "http://www.mutechkorea.co.kr",
+  "industry": "그 외 기타 기계 및 장비 도매업",
+  "revenue": "95억 7,444만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R2R4RHhkZ2ZjOHdocTVDSkNFQ2RNdz09"
+ },
+ "j-49ebb111a7": {
+  "address": "경기 화성시 동탄구 동탄대로 677-18 (영천동,화성테크니컬센터)",
+  "business": "로봇,자동화설비 제조,도소매,연구,개발",
+  "ceo": "한철",
+  "checked": "2026-12-09",
+  "csn": "amh5aGRSeDlFYTd1Ym9TcEx4TE5TUT09",
+  "desc": "진공 로봇, EFEM, 트랜스퍼 모듈 등 반도체 공정의 혁신을 이끄는 High-end 자동화 이송 플랫폼 전문 브랜드, 볼타오토메이션입니다.",
+  "employees": "23명",
+  "form": "중견기업, 주식회사",
+  "founded": "2018년 11월 21일",
+  "group": "중견기업",
+  "home_checked": "2026-12-09",
+  "homepage": "https://voltaautomation.co.kr/",
+  "industry": "산업용 로봇 제조업",
+  "revenue": "25억 5,855만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=amh5aGRSeDlFYTd1Ym9TcEx4TE5TUT09"
+ },
  "j-4edd50c06f": {
   "address": "경기 오산시 가장산업서북로 110-38",
   "business": "전기전자부품반도체장비및부품",
@@ -660,6 +694,9 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "137억 5,088만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RzlzNG50NDZKN2dJVGROeHE0MUsxQT09"
+ },
+ "j-651400df5a": {
+  "checked": "2026-12-09"
  },
  "j-66e8c8027c": {
   "checked": "2026-12-09"
@@ -826,6 +863,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "88억 3,382만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=KzFaSTgrT0dTSUprbkVBbytTcjdXZz09"
+ },
+ "j-b68bc0b63d": {
+  "address": "경기 화성시 만세구 남양읍 주석로80번길 26-46",
+  "business": "반도체장비 제조,도소매",
+  "ceo": "이형규",
+  "checked": "2026-12-09",
+  "csn": "dHAyak9xMjVvZ2k0K1h0MCs1SFNNQT09",
+  "employees": "37명",
+  "form": "중소기업, 주식회사",
+  "founded": "2012년 2월 20일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.leetech-kr.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "88억 4,648만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dHAyak9xMjVvZ2k0K1h0MCs1SFNNQT09"
  },
  "j-b7a5e599e8": {
   "address": "경기 광주시 오포로 673-4",
@@ -1053,6 +1106,15 @@
  },
  "j-f88dd19236": {
   "checked": "2026-12-09"
+ },
+ "j-fb48b1311b": {
+  "address": "충남 아산시 산동로 433-31",
+  "checked": "2026-12-09",
+  "csn": "Qk52OXRoK1hZODRKd3I2Ynh2azZsZz09",
+  "employees": "86명",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.bhste.com",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Qk52OXRoK1hZODRKd3I2Ynh2azZsZz09"
  },
  "j-fd76f87506": {
   "checked": "2026-12-09"
@@ -2046,6 +2108,23 @@
  },
  "s-60bb273769": {
   "checked": "2026-12-08"
+ },
+ "s-68ac628b90": {
+  "address": "충남 천안시 서북구 직산읍 부송로 144",
+  "business": "반도체 자동화장비",
+  "ceo": "손규창",
+  "checked": "2026-12-09",
+  "csn": "RDI0TFl0QldNZkplcDhPRExNb1Zxdz09",
+  "desc": "혁신적인 기술로 미래를 설계하고, 최고의 가치를 창출하는 기업",
+  "employees": "49명",
+  "form": "중소기업, 수출입 기업",
+  "founded": "2020년 1월 13일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.dadasys.net",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "94억 2,262만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RDI0TFl0QldNZkplcDhPRExNb1Zxdz09"
  },
  "s-69d032b87e": {
   "address": "경기 이천시 마장면 서이천로 138",
@@ -3207,6 +3286,38 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "57억 4,776만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SXVEVFp6LzkvclpGVVQ1alp5SDd3dz09"
+ },
+ "w-2b826ad8bd": {
+  "address": "경기 이천시 마장면 마도로 70-52",
+  "business": "반도체제조용기계부품(아크챔버) 제조",
+  "ceo": "황규태",
+  "checked": "2026-12-09",
+  "csn": "UFo0YzRZTEF6L2lMclV6em5zVjE4QT09",
+  "form": "1000대기업, 중소기업, 주식회사, 수출입 기업",
+  "founded": "1999년 3월 26일",
+  "group": "대기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.vel.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "175억 2,875만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UFo0YzRZTEF6L2lMclV6em5zVjE4QT09"
+ },
+ "w-61638b9061": {
+  "address": "경기 화성시 동탄구 동탄첨단산업1로 57, 5층 508호 (영천동,화성동탄2 인큐베이팅센터)",
+  "business": "반도체장비 제조",
+  "ceo": "김동율",
+  "checked": "2026-12-09",
+  "csn": "TC9kWlNBd2lmaTFwNkg2emlsc1hudz09",
+  "employees": "25명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2022년 6월 24일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "home_error": "robots",
+  "homepage": "http://microcure.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "42억 8,190만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TC9kWlNBd2lmaTFwNkg2emlsc1hudz09"
  },
  "w-78fc41cfe6": {
   "address": "경북 칠곡군 가산면 석우3길 8-12",

@@ -210,6 +210,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-68ac628b90",
+  "name": "다다",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RDI0TFl0QldNZkplcDhPRExNb1Zxdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-17c3c75031",
   "name": "다올FA",
   "group": "",
@@ -387,7 +402,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-00e6c805ea",
@@ -462,7 +477,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=KzRhWkI5UjlQb0tsb3JWZnk1ZFRSUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "w-61638b9061",
@@ -2085,6 +2100,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3a1d539dfb",
+  "name": "에이케이씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "상품 종합 도매업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OW9odE5BMTlYSWZaZXNZZGxHaW1zZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-72313ecec9",
   "name": "에프앤씨",
   "group": "",
@@ -2670,6 +2700,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-60dd28e50e",
+  "name": "이엠아이",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZWg3MUx1NUpkZytuTWt4L2FjTGRDdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-715aa19939",
   "name": "이첸",
   "group": "중소기업",
@@ -3000,6 +3045,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-4544e3576a",
+  "name": "지티",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N3hsNHVpSjNJczdNbWFGS3RRU28vQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-c294457b29",
   "name": "진영물류산업",
   "group": "",
@@ -3261,6 +3321,21 @@
   "type": "",
   "business": "",
   "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-dd9ce086ed",
+  "name": "퀀텀",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
   "hiring": "",
   "process": "",
   "career_url": "",
@@ -3538,6 +3613,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-842b9e64e3",
+  "name": "티디에스이노베이션",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 홍성군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=djFFU1BRUlVOYzlmUzY2UXFHV01sZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-c5f306e298",
