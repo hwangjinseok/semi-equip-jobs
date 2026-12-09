@@ -87,7 +87,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-85e9faa6c5",
@@ -252,7 +252,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "w-f9edc4164d",
@@ -357,7 +357,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-bd05a1cce0",
@@ -448,6 +448,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-2af337749b",
+  "name": "디엠에스",
+  "group": "대기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=KzRhWkI5UjlQb0tsb3JWZnk1ZFRSUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "w-61638b9061",
@@ -705,6 +720,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b26619a37d",
+  "name": "볼타오토메이션",
+  "group": "중견기업",
+  "type": "",
+  "business": "산업용 로봇 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=amh5aGRSeDlFYTd1Ym9TcEx4TE5TUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-34ccead6dc",
   "name": "브이원텍",
   "group": "",
@@ -805,6 +835,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-e0b78592a5",
+  "name": "비츠로브이엠",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NVZyZ2hlZXpLN1hJL0FMcnlqblZudz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -1030,6 +1075,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-caf56e4a05",
+  "name": "셈테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "다이오드, 트랜지스터 및 유사 반도체소자 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aitWVmc1bmlqd01VNExLdUtLdVBjQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2010,6 +2070,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-af0d7b1a97",
+  "name": "에이치티씨솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VVgxWW1hbWJtdktBTUZXZGhxaFVhQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-72313ecec9",
   "name": "에프앤씨",
   "group": "",
@@ -2151,6 +2226,21 @@
   "type": "",
   "business": "",
   "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-f691c7650f",
+  "name": "엠에스티엔지니어링",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
   "hiring": "",
   "process": "",
   "career_url": "",
@@ -2578,6 +2668,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-715aa19939",
+  "name": "이첸",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0x6WSszM3RKZjFNV051R2dtdUcrdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-8854ffc4e1",
@@ -3760,6 +3865,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L1JBZHZWK0NEREIrOTlXMFNYMnlPQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-e95ec2b817",
+  "name": "한국이엠에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEFTY1BlNyszVCtidDdhcEMyUm5iQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
