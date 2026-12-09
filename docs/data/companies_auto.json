@@ -1635,6 +1635,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-7cb94c5b52",
+  "name": "스카우트피플",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 서초구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZmR4Z0lDaG9sNnpQSWl0NVQzRHIrZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-995b7946ec",
   "name": "스카이커머스",
   "group": "",
@@ -1663,6 +1678,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-0bde17a2f6",
+  "name": "시너지파트너즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TGVMWm4wck1SUWQwZ0kwc0NKNUNqQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-cdcbcd458d",
@@ -2670,6 +2700,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-0cfb0521ec",
+  "name": "에이아이엠엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 의왕시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dDNyMXRPdjZvUHBuTzVVMlI5M3E3QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-c81754006f",
   "name": "에이아이플러스",
   "group": "",
@@ -3043,6 +3088,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-0cae8ba1ee",
+  "name": "엔터웨이파트너스",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c3BHeWp2VHdVUzF3UkpncG5QZS91UT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-f5351e028c",
@@ -3927,7 +3987,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-66e8c8027c",
@@ -4002,7 +4062,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QzJEcFhkczZXUUxSTUNsTFU3a1NHUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-3f8fa18045",
@@ -4180,6 +4240,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-29446a7ed1",
+  "name": "제이케이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "서울 구로구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkUreTJUWEZPQWczUWZXTGY3RCtBdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4495,6 +4570,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NzFJUmoxeU5nYWxLVlZzclViN1Q5dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-cfd770875f",
+  "name": "케이엠티엘에스",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -5080,6 +5170,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-7c88c7c9aa",
+  "name": "투핸즈하이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 기계 및 장비 수리업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OC9Wam1DRE5PanJ6TUxobmFCbmc4QT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
