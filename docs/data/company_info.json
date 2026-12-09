@@ -662,6 +662,14 @@
   "revenue": "51억 1,350만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QVoxL1Z6U1VtSGtTOXBGeUFaYWFqQT09"
  },
+ "j-2af476a114": {
+  "address": "충남 천안시 서북구 2공단1로 17",
+  "ceo": "임우상",
+  "checked": "2026-12-10",
+  "csn": "MHh2Q2VkSzZaV2p6d1ZzSno3d0Jvdz09",
+  "industry": "기타제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MHh2Q2VkSzZaV2p6d1ZzSno3d0Jvdz09"
+ },
  "j-2e4f8c2f32": {
   "address": "경기 안산시 상록구 팔곡산단2길 17",
   "business": "반도체장비,부품",
@@ -1984,6 +1992,9 @@
   "revenue": "44억 5,270만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z2Y1c2NiRDYvWitvZ0k4eVNvZHgxdz09"
  },
+ "s-0b5146c8f9": {
+  "checked": "2026-12-10"
+ },
  "s-0cc665a425": {
   "address": "경기 이천시 부발읍 경충대로 2106, 402호 (아미리,현대시티프라자)",
   "business": "반도체장비,멀티미디어,컴퓨터주변기기 제조/반도체장비 도소매,무역/부동산 임대",
@@ -2138,6 +2149,23 @@
   "homepage": "http://www.t-s-eng.com/",
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VDRQY1AvT0JZV1BmdFFnWktaWDl0dz09"
+ },
+ "s-1f39f221a9": {
+  "address": "부산 해운대구 좌동로 67, 2층 (중동,영은빌딩)",
+  "business": "번역 및 통역 서비스업,전자상거래업,외국인 관리지원 서비스업,광고 대행업,고용 알선업,시각 디자인업",
+  "ceo": "박시영",
+  "checked": "2026-12-10",
+  "csn": "dVA5ZjZHOG1tUm9UWmlheTNLbFphZz09",
+  "desc": "Langs Partners is a brand that supports foreigners in achieving their dreams in Korea, from finding employment to living a stable life. We also introduce excellent foreign talent…",
+  "employees": "9명",
+  "form": "중소기업, 주식회사",
+  "founded": "2020년 2월 26일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.langspartners.com",
+  "industry": "번역 및 통역 서비스업",
+  "revenue": "3억 1,151만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dVA5ZjZHOG1tUm9UWmlheTNLbFphZz09"
  },
  "s-1f9563a92b": {
   "address": "경기 김포시 양촌읍 황금4로 143",
@@ -2347,6 +2375,15 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "358억 6,305만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TW1Ud21OTEYxT2ZvWXZ5ZHMwaHNwUT09"
+ },
+ "s-3293b52cf6": {
+  "address": "경기 파주시 탄현면 평화로 711 (주)",
+  "ceo": "김남성",
+  "checked": "2026-12-10",
+  "csn": "ckZPRnJRUXlOa240MG5meENkKzVRUT09",
+  "employees": "282명",
+  "industry": "전기·전자·제어",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ckZPRnJRUXlOa240MG5meENkKzVRUT09"
  },
  "s-3652143a6e": {
   "address": "경기 파주시 운정4길 203, 1동",
@@ -2615,6 +2652,23 @@
   "csn": "b2d3UEJxRXNLczFhOG1kTUVUVFNLQT09",
   "industry": "기타제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b2d3UEJxRXNLczFhOG1kTUVUVFNLQT09"
+ },
+ "s-5ce3aefb4a": {
+  "address": "경기 평택시 산단로 88-19",
+  "business": "반도체 제조용 포토레지스트 스트리퍼 제조",
+  "ceo": "이경재/이동관",
+  "checked": "2026-12-10",
+  "csn": "encwMnpyb1B4bTFKektqREsyMi9LQT09",
+  "employees": "75명",
+  "form": "중소기업, 외국인 투자기업, 수출입 기업",
+  "founded": "1998년 7월 30일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "HTTPError",
+  "homepage": "http://www.airproducts.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "1,198억 5,966만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=encwMnpyb1B4bTFKektqREsyMi9LQT09"
  },
  "s-60bb273769": {
   "checked": "2026-12-08"
@@ -3120,6 +3174,20 @@
   "revenue": "55억 3,429만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnRrWFIwb3djK3JUU1prdUpzMTVhZz09"
  },
+ "s-a2d51af843": {
+  "address": "서울 금천구 가산디지털2로 18, 203호 (가산동,대륭테크노타운1차)",
+  "business": "소방설비공사,자동소화기설치공사,불꽃감지기설치공사/소방기구(자동소화기,유도등,감지기) 제조",
+  "ceo": "오경택",
+  "checked": "2026-12-10",
+  "csn": "d1ZjTDNuRmtFdzA2VFVyZjh1Q09BUT09",
+  "employees": "96명",
+  "founded": "1996년 2월 23일",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.noble119.com",
+  "industry": "소방시설 공사업",
+  "revenue": "229억 2,297만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1ZjTDNuRmtFdzA2VFVyZjh1Q09BUT09"
+ },
  "s-a2fbb54d01": {
   "address": "서울 강남구 자곡로 172, 605호 (자곡동,엑슬루프라임)",
   "business": "전자부품,화학약품 도소매,무역/반도체제조용기계 제조/부동산 임대",
@@ -3151,6 +3219,18 @@
   "industry": "사업시설 유지ㆍ관리 서비스업",
   "revenue": "1,086억 9,945만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1NkWmtkaWRiamF2SzNvd2R3QzROUT09"
+ },
+ "s-a6d750d14d": {
+  "address": "서울 금천구 디지털로9길 32, A동 1905호",
+  "business": "전기전자부품",
+  "ceo": "황지환/지석구",
+  "checked": "2026-12-10",
+  "csn": "WFN6anpFelRjZ2ExQjBkV0I1NzdEUT09",
+  "employees": "14명",
+  "founded": "2010년 5월 3일",
+  "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "revenue": "103억 6,702만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WFN6anpFelRjZ2ExQjBkV0I1NzdEUT09"
  },
  "s-a82561c0e9": {
   "address": "경기 안성시 보개면 양협길 29-30",
@@ -3556,6 +3636,18 @@
   "revenue": "10억 2,106만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eWhESE5JbUorSHRHYjRvNW5KUmVXUT09"
  },
+ "s-cf52925221": {
+  "address": "경기 오산시 수목원로88번길 현대테라타워CMC",
+  "business": "ROTECS는 한국과 일본 양국에 법인을 보유한 반도체 장비 전문 기업으로, 다양한 글로벌 현장에서 기술력을 인정받고 있습니다. 당사는 직원 복지를 최우선으로 생각하며, 안정적인 근무환경과 무상 교육을 통해 함께 성장할 수 있는 기반을 제공합니다.",
+  "ceo": "박선종",
+  "checked": "2026-12-10",
+  "csn": "MEdFT2NDM3BLVkNWYlhEUzM1bVBuQT09",
+  "desc": "로텍스(ROTECS)는 반도체 장비 도킹·셋업·개조·트러블슈팅 전문기업으로, 로텍스 아카데미를 운영하며 반도체 장비 자동화 로봇·피지컬 AI를 개발하고 있습니다.",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.rotecs.co.kr",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEdFT2NDM3BLVkNWYlhEUzM1bVBuQT09"
+ },
  "s-d1d9c705bd": {
   "address": "경기 평택시 고덕여염로 118, 514호",
   "business": "환경 관련 엔지니어링 서비스/반도체 제조용,디스플레이 제조용 기계 제조/환경설비건설공사",
@@ -3571,6 +3663,22 @@
   "homepage": "http://m-best.co.kr/",
   "industry": "환경 관련 엔지니어링 서비스업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZTdaV1FtejIrNWJlRm5uT010MUxRQT09"
+ },
+ "s-d307ec1cb0": {
+  "address": "경기 용인시 기흥구 흥덕1로 13, 타워동 1001호 (영덕동,흥덕아이티밸리)",
+  "business": "반도체검사용장비및관련부품제조판매",
+  "ceo": "진병진",
+  "checked": "2026-12-10",
+  "csn": "N2hIWmVCTUhPTEw3UDlFVjB4MTVmdz09",
+  "employees": "16명",
+  "form": "중소기업, 주식회사, 연구소, 수출입 기업",
+  "founded": "2008년 5월 19일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.on-test.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "17억 4,988만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2hIWmVCTUhPTEw3UDlFVjB4MTVmdz09"
  },
  "s-d45da9459a": {
   "address": "충남 아산시 음봉면 스마트산단1로 40",
@@ -3879,6 +3987,18 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "149억 2,060만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WHVySVZPYm1ZYU9ldDFCeUlUTnBvZz09"
+ },
+ "s-f1316000ab": {
+  "address": "부산 강서구 녹산화전로 23, B동 8호",
+  "business": "산업기계,철구조물제작,발전자재 제조",
+  "ceo": "김남수",
+  "checked": "2026-12-10",
+  "csn": "MHFuaHpOKzJSTjBDbm44bDE5RUtPQT09",
+  "employees": "3명",
+  "founded": "2012년 8월 14일",
+  "industry": "그 외 기타 특수목적용 기계 제조업",
+  "revenue": "1억 4,525만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MHFuaHpOKzJSTjBDbm44bDE5RUtPQT09"
  },
  "s-f187bcb30f": {
   "address": "대전 유성구 국제과학21로 50",

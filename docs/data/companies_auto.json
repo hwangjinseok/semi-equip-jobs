@@ -1,5 +1,20 @@
 [
  {
+  "id": "s-0b5146c8f9",
+  "name": "(유)이디에스코리아",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-227f82766d",
   "name": "Camtek Korea",
   "group": "",
@@ -630,6 +645,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-1f39f221a9",
+  "name": "랑스파트너스",
+  "group": "중소기업",
+  "type": "",
+  "business": "번역 및 통역 서비스업",
+  "site": "부산 해운대구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dVA5ZjZHOG1tUm9UWmlheTNLbFphZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-685ce63984",
   "name": "램리서치매뉴팩춰링코리아 유한회사",
   "group": "",
@@ -943,6 +973,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-5ce3aefb4a",
+  "name": "버슘머트리얼즈에스피씨코리아(유)",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=encwMnpyb1B4bTFKektqREsyMi9LQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-ef54d034d8",
@@ -2835,6 +2880,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-f1316000ab",
+  "name": "엔에스케이",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-2a7127d198",
   "name": "엔터웨이파트너스",
   "group": "",
@@ -3222,7 +3282,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-640b6b0251",
@@ -3810,6 +3870,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-1a9259e491",
+  "name": "제이더블유테크널러지",
+  "group": "중소기업",
+  "type": "",
+  "business": "전지 및 케이블 도매업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=elc5UElyKzJKM2xqd2VTSXk5SHRvUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-ebf23f070d",
   "name": "제이앤와이",
   "group": "기타",
@@ -3928,6 +4003,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-308ca809e0",
+  "name": "젠테크",
+  "group": "기타",
+  "type": "",
+  "business": "기계·설비·자동차",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a0NuVGU5Zjh6MXc3aENZQWc1cTRXQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "w-17d24b2e1d",
@@ -5010,6 +5100,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-1c9480d084",
+  "name": "파워마스터반도체",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dDd2bFBzc1FSN3UxMW1jM0Nza1BlQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-c0bcef4511",
   "name": "파인솔루션",
   "group": "중소기업",
@@ -5023,6 +5128,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-3f15260ce2",
+  "name": "퍼솔코리아(유)",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "서울 중구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eGk1Y2lpcWZ1d0JYTndINTh1Vk8rdz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-940c62a264",
@@ -5173,6 +5293,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-8b0036ffc4",
+  "name": "피에스티",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZmIvUDFwZkljdExZcnNhcHFqMlVkUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-0742c7e2b9",
@@ -5440,6 +5575,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-e3c3a3f23d",
+  "name": "현진시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cVRITnE5azNpd0RpTGdsWUNnczRMQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
