@@ -22,6 +22,8 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+import work24
+
 ROOT = Path(__file__).resolve().parent.parent
 # 화장품 품질 채용 사이트의 수집기를 가져와 반도체 장비용 설정(SITE = "semi")으로 돌린다
 SITE = "semi"
@@ -44,6 +46,9 @@ AGENCY_BUSINESS = re.compile(r"헤드헌팅|채용대행|인사컨설팅")
 # 회사 탭에 넣을 화장품 회사인지 볼 때 쓰는 낱말(화장비누는 화장품이다)
 COSMETIC_COMPANY = re.compile(r"화장품|코스메틱|뷰티|cosmetic|비누", re.I)
 DELAY_SEC = 2.5
+DISCOVERY_PAGES = 3   # 사람인 검색어마다 읽는 쪽수(한 쪽에 40건)
+W24_KEYWORDS = ["반도체 장비", "반도체 설비"]   # 고용24 검색어
+W24_BY_NAME = False   # 제목에 업종이 없어도 회사 이름이 회사 목록에 있으면 받는지
 BUDGET_SEC = 60 * 60   # 회사별 검색에 쓰는 시간 상한. 넘으면 남은 회사는 다음 실행으로 넘긴다
 
 RETRY_WAIT = 6        # 접속이 끊기거나 늦으면 이만큼 쉬고 한 번만 더 받아 본다
@@ -313,7 +318,7 @@ if SITE == "semi":
     ]
     TAGS = [(label, re.compile(rx, re.I)) for label, rx in TAGS]
     COMPANY_KEYWORDS = ["{name}"]                      # 회사의 공고를 직무 가리지 않고 모두 받는다
-    DISCOVERY_KEYWORDS = ["반도체 장비", "반도체장비 엔지니어"]
+    DISCOVERY_KEYWORDS = ["반도체 장비", "반도체장비 엔지니어", "반도체 설비", "반도체 장비 CS", "반도체 장비 설계", "반도체 장비 제어"]
     QUALITY_TITLE = re.compile(r".")
     COSMETIC = re.compile(r"반도체.*(장비|설비)|(장비|설비).*반도체")
     COSMETIC_COMPANY = re.compile(r"반도체.{0,12}(장비|설비|기계)|semiconductor\s*equip", re.I)
@@ -435,8 +440,8 @@ def same_job_key(rec):
     return norm(rec["company"]) + "|" + re.sub(r"[\W_]", "", rec["title"]).lower()
 
 
-def search(page, keyword):
-    url = SEARCH_URL.format(kw=urllib.parse.quote(keyword))
+def search(page, keyword, pageno=1):
+    url = SEARCH_URL.format(kw=urllib.parse.quote(keyword)) + (f"&recruitPage={pageno}" if pageno > 1 else "")
     resp = fetch(page, url)
     if resp.status != 200:
         raise RuntimeError(f"HTTP {resp.status}")
@@ -614,6 +619,7 @@ def main():
     info = load("company_info.json", {})   # enrich.py 가 채운 회사별 기업정보(사람인 회사 번호 포함)
     old = {p["id"]: p for p in load("postings.json", [])}
     jk_ok = False
+    w_ok = False
     found = {}            # id -> record
     checked_ok = set()    # 이번에 확인에 성공한 company_id
     discovery_ok = False
@@ -663,9 +669,15 @@ def main():
         if not args.no_discovery and not blocked:
             discovery_ok = True
             dcount = 0
-            for kw in DISCOVERY_KEYWORDS:
+            short = set()
+            for kw, pageno in [(k, n) for k in DISCOVERY_KEYWORDS for n in range(1, DISCOVERY_PAGES + 1)]:
+                if (kw, pageno - 1) in short:
+                    continue   # 앞 쪽이 다 차지 않았으면 다음 쪽은 없다
                 try:
-                    for item in search(page, kw):
+                    items = search(page, kw, pageno)
+                    if len(items) < 40:
+                        short.update((kw, n) for n in range(pageno, DISCOVERY_PAGES + 1))
+                    for item in items:
                         if not QUALITY_TITLE.search(item["title"]):
                             continue
                         if not COSMETIC.search(item["title"] + " " + item["sector"] + " " + item["corp"]):
@@ -735,6 +747,50 @@ def main():
             sources.append({"company_id": None, "name": "잡코리아 검색(" + ", ".join(DISCOVERY_KEYWORDS) + ")", "ok": jk_ok, "found": jcount, "error": jerr, "at": stamp})
             print(("OK  " if jk_ok else "FAIL"), "잡코리아", jcount, flush=True)
 
+        # 고용24: 같은 검색어로 찾는다. 사람인·잡코리아에 이미 있는 같은 회사, 같은 제목의 공고는 넣지 않는다
+        if not args.no_discovery and not args.retry_only:
+            w_ok, wcount, werr = True, 0, ""
+            have = {same_job_key(r) for r in found.values()}
+            have |= {same_job_key(r) for r in old.values() if r.get("source") in ("사람인", "잡코리아") and r["status"] == "open"}
+            for kw in W24_KEYWORDS:
+                for pageno in range(1, work24.PAGES + 1):
+                    try:
+                        items = work24.search(page, fetch, kw, pageno)
+                    except Exception as e:
+                        w_ok, werr = False, str(e).splitlines()[0][:120]
+                        print("FAIL 고용24", kw, werr, flush=True)
+                        break
+                    finally:
+                        time.sleep(DELAY_SEC)
+                    for item in items:
+                        if not QUALITY_TITLE.search(item["title"]):
+                            continue
+                        # 이 검색은 본문까지 넓게 걸리므로 제목이나 회사 이름으로 한 번 더 거른다
+                        if not (COSMETIC.search(item["title"] + " " + item["corp"]) or (W24_BY_NAME and norm(item["corp"]) in owners)):
+                            continue
+                        if AGENCY.search(item["corp"]) or AGENCY_NAME.search(item["corp"]):
+                            continue
+                        if norm(item["corp"]) not in owners:
+                            name = re.sub(r"\(주\)|㈜|주식회사|\(유\)", "", item["corp"]).strip()
+                            cid = "w-" + hashlib.md5(norm(item["corp"]).encode("utf-8")).hexdigest()[:10]
+                            if cid not in auto_ids:
+                                auto.append({"id": cid, "name": name, "group": "", "type": "", "business": "", "site": item["region"],
+                                             "hiring": "", "process": "", "career_url": "", "saramin_url": "", "agency": False, "auto": True})
+                                auto_ids.add(cid)
+                            owners[norm(item["corp"])] = (cid, name, False)
+                        rec = work24.record(item, owners.get(norm(item["corp"])), classify)
+                        if same_job_key(rec) in have or rec["id"] in found:
+                            continue
+                        have.add(same_job_key(rec))
+                        found[rec["id"]] = rec
+                        wcount += 1
+                    if len(items) < 40:
+                        break
+                if not w_ok:
+                    break
+            sources.append({"company_id": None, "name": "고용24 검색(" + ", ".join(W24_KEYWORDS) + ")", "ok": w_ok, "found": wcount, "error": werr, "at": stamp})
+            print(("OK  " if w_ok else "FAIL"), "고용24", wcount, flush=True)
+
         # 새로 본 회사의 기업 규모와 업종을 한 번만 확인해 둔다
         added = 0
         for cid, (csn, name) in list(pending.items())[:MAX_NEW_COMPANIES]:
@@ -758,6 +814,17 @@ def main():
             print("새 회사", added, "/", len(pending))
         browser.close()
 
+    # 자사 채용 사이트 공고(careers.py 가 읽어 둔 것). 사람인에 같은 회사, 같은 제목으로 이미 있는 것은 넣지 않는다
+    careers = load("careers.json", {})
+    have = {same_job_key(r) for r in found.values()}
+    have |= {same_job_key(r) for r in old.values() if r.get("source") == "사람인" and r["status"] == "open"}
+    for rec in careers.get("postings", []):
+        if same_job_key(rec) not in have:
+            found[rec["id"]] = dict(rec)
+    for site in careers.get("sites", []):
+        sources.append({"company_id": None, "name": "자사 채용 사이트 · " + site["name"], "ok": site["ok"], "found": site["found"],
+                        "error": site["error"], "at": site["at"]})
+
     listed = {norm(c["name"]) for c in load("companies_kcia.json", []) + load("companies_gmp.json", [])} | set(by_alias)
     off_topic = mark_companies(auto, info, list(old.values()) + list(found.values()), listed)
     if SITE == "semi":   # 파견·아웃소싱 회사로 드러난 곳의 공고도 뺀다
@@ -765,7 +832,7 @@ def main():
     auto.sort(key=lambda c: c["name"])
     save("companies_auto.json", auto)
 
-    any_ok = bool(checked_ok) or discovery_ok or jk_ok
+    any_ok = bool(checked_ok) or discovery_ok or jk_ok or w_ok
     result = {}
 
     # 1. 이번에 보인 공고: 새로 넣거나 고친다
@@ -806,10 +873,14 @@ def main():
             continue
         rec = dict(prev)
         if rec["status"] == "open":
-            if rec.get("source") == "잡코리아":
-                # 마감일이 없는 공고는 잡코리아 검색에 일주일 넘게 안 보이면 마감으로 본다
+            if pid.startswith("career-"):
+                # 채용 사이트의 접수 중 목록에서 빠진 공고는 마감. 못 읽은 사이트의 공고는 careers.py 가 목록에 남겨 둔다
+                if careers.get("at"):
+                    rec["status"], rec["closed_at"] = "closed", stamp
+            elif rec.get("source") in ("잡코리아", "고용24"):
+                # 마감일이 없는 공고는 그 검색에 일주일 넘게 안 보이면 마감으로 본다
                 last = datetime.fromisoformat(rec["last_seen"])
-                if jk_ok and not rec.get("deadline") and now - last > timedelta(days=7):
+                if (jk_ok if rec["source"] == "잡코리아" else w_ok) and not rec.get("deadline") and now - last > timedelta(days=7):
                     rec["status"], rec["closed_at"] = "closed", stamp
             elif rec["registered"]:
                 verified = rec["company_id"] in checked_ok
@@ -836,7 +907,7 @@ def main():
 
     # 분류는 매번 제목으로 다시 매긴다
     for rec in result.values():
-        if rec.get("source") in ("사람인", "잡코리아"):
+        if rec.get("source") in ("사람인", "잡코리아", "고용24", "자사 채용 사이트") and not rec["id"].startswith("manual-"):
             rec["job"] = classify(rec["title"])
 
     # 손으로 고친 값(overrides.json)을 덮어쓴다

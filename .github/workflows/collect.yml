@@ -64,6 +64,11 @@ jobs:
         run: |
           pip install -r collector/requirements.txt
           python -m playwright install --with-deps chromium
+      - name: 자사 채용 사이트 공고 받기(3시간에 한 번)
+        if: steps.gate.outputs.go == 'true'
+        run: python -u collector/careers.py
+        continue-on-error: true
+        timeout-minutes: 20
       - name: 공고 수집
         if: steps.gate.outputs.go == 'true'
         run: python -u collector/collect.py --batch 15

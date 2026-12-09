@@ -1,0 +1,15 @@
+{
+ "skip": "인재 *(풀|DB)|증명서류|Talent *Pool",
+ "bundle": false,
+ "sites": [
+  {"key": "tes", "company": "tes", "kind": "greeting", "base": "https://hites.career.greetinghr.com"},
+  {"key": "zeus", "company": "zeus", "kind": "greeting", "base": "https://zeus-recruit.career.greetinghr.com"},
+  {"key": "hanamts", "company": "hanamaterials", "kind": "greeting", "base": "https://hanamts.career.greetinghr.com"},
+  {"key": "fst", "company": "fst", "kind": "ninehire", "base": "https://fstcareers.ninehire.site", "list": "/"},
+  {"key": "tse", "company": "tse", "kind": "ninehire", "base": "https://tse21.ninehire.site", "list": "/"},
+  {"key": "apsystems", "company": "apsystems", "kind": "recruiter", "base": "https://apsystems.recruiter.co.kr"},
+  {"key": "kcgroup", "company": "kctech", "kind": "recruiter", "base": "https://kc-group.recruiter.co.kr"},
+  {"key": "komico", "company": "komico", "kind": "recruiter", "base": "https://komico.recruiter.co.kr"},
+  {"key": "tel", "company": "tel", "kind": "recruiter", "base": "https://tel.recruiter.co.kr"}
+ ]
+}
