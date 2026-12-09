@@ -405,6 +405,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ae388d4960",
+  "name": "더케이텍",
+  "group": "중견기업",
+  "type": "",
+  "business": "상용 인력 공급 및 인사관리 서비스업",
+  "site": "서울 서초구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ajFKc3JZT1F1SjBWZHptdGlLUi9tdz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-812b8fd959",
   "name": "동탄이엔지",
   "group": "중소기업",
@@ -1755,6 +1770,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f187bcb30f",
+  "name": "아이작리서치",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZHFOS25yZkVvOXZ5QmR0UEpwdVNsZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-b0786bcae9",
   "name": "아이커닉스",
   "group": "",
@@ -2037,7 +2067,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-e7403fbd3e",
@@ -2187,7 +2217,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1NkWmtkaWRiamF2SzNvd2R3QzROUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-4337720e7c",
@@ -2275,6 +2305,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-aa7d1ee480",
+  "name": "에이셋",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WDcraFpiM2pTaFhVRUZtYzJnY0Y5dz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2532,7 +2577,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OW9odE5BMTlYSWZaZXNZZGxHaW1zZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-fa0c20fe7a",
@@ -2695,6 +2740,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TW1Ud21OTEYxT2ZvWXZ5ZHMwaHNwUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-d1d9c705bd",
+  "name": "엠베스트",
+  "group": "중소기업",
+  "type": "",
+  "business": "환경 관련 엔지니어링 서비스업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZTdaV1FtejIrNWJlRm5uT010MUxRQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -3450,6 +3510,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3f8fa18045",
+  "name": "인풍코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 사업지원 서비스업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K29vL1orZmtybkdWUGVyclBPeElWQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-62d959cfb0",
   "name": "일레븐전자",
   "group": "",
@@ -3945,6 +4020,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-a1db260e70",
+  "name": "코닉스",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SzgzR0U0WlFXMnc4ZVk0Mm1scFIvZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-890ed7263a",
   "name": "코리아인스트루먼트",
   "group": "",
@@ -3955,6 +4045,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-7c92e7f260",
+  "name": "코리아인스트루먼트",
+  "group": "기타",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cXRQRUlRQnBVdzIwdEVTcWRzeVhmZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4348,6 +4453,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-2cea10fab8",
+  "name": "투비파트너즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "서울 서초구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b1JFb3lmRTliT2FGQStYUlVmNkhxUT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "w-21fe6e8aa1",
