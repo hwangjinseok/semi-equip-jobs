@@ -465,6 +465,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-0a55121b2c",
+  "name": "비포스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 산업용 기계 및 장비 도매업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z2Y1c2NiRDYvWitvZ0k4eVNvZHgxdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-53a402e1af",
   "name": "사람인에이치에스",
   "group": "중견기업",
