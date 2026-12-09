@@ -578,6 +578,22 @@
  "j-1a78f922af": {
   "checked": "2026-12-08"
  },
+ "j-1b940e9f57": {
+  "address": "인천 서해구 파랑로482번길 39",
+  "ceo": "신계철",
+  "checked": "2026-12-10",
+  "csn": "RVZ6V1JGanVULzNxdC82VFBMT2lJdz09",
+  "desc": "New Technology System ; 에스에스오트론은 다년간 축적한 기술과 노하우를 통해 반도체 장비 및 초정밀 자동화 장비, 정밀가공 부품을 생산하고 있습니다.",
+  "employees": "75명",
+  "form": "스타트업, 중소기업, 주식회사, 외부감사법인, 연구소, 수출입 기업",
+  "founded": "2008년 12월 8일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.ssotron.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "304억 1,937만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RVZ6V1JGanVULzNxdC82VFBMT2lJdz09"
+ },
  "j-1e0b4ef92c": {
   "address": "충남 아산시 둔포면 아산밸리로 374",
   "business": "전자응용가공공작기계,금속스프링,수출업",
@@ -2265,6 +2281,22 @@
   "revenue": "154억 1,591만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WnpZV3dxVVFXOWZ1aWZBQlRQelYvQT09"
  },
+ "s-3a1d539dfb": {
+  "address": "경기 화성시 장지안길 6",
+  "business": "무역,오퍼,소프트웨어개발,전기,전자,반도체장비설치 및 유지보수",
+  "ceo": "이종로",
+  "checked": "2026-12-10",
+  "csn": "OW9odE5BMTlYSWZaZXNZZGxHaW1zZz09",
+  "desc": "PCB 산업의 영원한 파트너 ㈜에이케이씨입니다.",
+  "employees": "65명",
+  "form": "중소기업, 주식회사, 외부감사법인, 연구소, 수출입 기업",
+  "founded": "2011년 7월 29일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://akcco.com",
+  "industry": "상품 종합 도매업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OW9odE5BMTlYSWZaZXNZZGxHaW1zZz09"
+ },
  "s-3a3718e14b": {
   "address": "경기 화성시 동탄구 동탄영천로 150, C동 501호 (영천동,현대실리콘앨리)",
   "business": "반도체부품,장비",
@@ -2937,6 +2969,22 @@
   "revenue": "278억 207만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TG1lSHFXMGhmb0tySWlmN1VQTHlLQT09"
  },
+ "s-a64322a11e": {
+  "address": "충북 청주시 흥덕구 가포산로 124",
+  "business": "반도체장비 PM,세정,반도체 설비,시설 관리/진공펌프 유지보수/디스플레이(LCD,OLED)장비 PM",
+  "ceo": "김재흥/김현주",
+  "checked": "2026-12-10",
+  "csn": "V1NkWmtkaWRiamF2SzNvd2R3QzROUT09",
+  "employees": "1,915명",
+  "form": "중소기업, 주식회사",
+  "founded": "2001년 8월 8일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.smceng.co.kr",
+  "industry": "사업시설 유지ㆍ관리 서비스업",
+  "revenue": "1,086억 9,945만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1NkWmtkaWRiamF2SzNvd2R3QzROUT09"
+ },
  "s-a82561c0e9": {
   "address": "경기 안성시 보개면 양협길 29-30",
   "business": "반도체장비,부품 도매,제조/컴퓨터입력장치,관련장비,자재 도소매/무역",
@@ -3020,6 +3068,18 @@
   "revenue": "755억 4,766만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WEt6OUVjeFQ3T0VteXpZK2tVbHBvZz09"
  },
+ "s-b709664260": {
+  "address": "경기 평택시 고덕면 도시지원1길 19, 지2층 비203호,비204호 (해창리,고덕에스티브이지식산업센터)",
+  "business": "반도체제조용기계,디스플레이제조용기계 제조",
+  "ceo": "이상오",
+  "checked": "2026-12-10",
+  "csn": "aEF3aFBhN2twWmZ4MndISnpzNndudz09",
+  "form": "중소기업, 외부감사법인",
+  "founded": "2021년 5월 28일",
+  "group": "중소기업",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aEF3aFBhN2twWmZ4MndISnpzNndudz09"
+ },
  "s-b927ac84cf": {
   "checked": "2026-12-08"
  },
@@ -3038,6 +3098,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "278억 7,069만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1BOYzlTSG50dzRWYThuZks2Y09Sdz09"
+ },
+ "s-b97f257427": {
+  "address": "경기 안양시 동안구 부림로170번길 41-4, 6층 (관양동,디에스세미콘)",
+  "business": "레이저장비,디스플레이등 재료가공,3D프린팅,재료 제조/3D프린팅,재료,레이저장비 도소매,무역/경영및기술컨설팅,레이저장비",
+  "ceo": "박홍진",
+  "checked": "2026-12-10",
+  "csn": "Q01ZR25rcWdYRXN3R3UrNmJUNmFBZz09",
+  "employees": "46명",
+  "form": "중소기업, 주식회사, 연구소, 수출입 기업",
+  "founded": "2010년 7월 6일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.bsptech.co.kr",
+  "industry": "그 외 기타 일반목적용 기계 제조업",
+  "revenue": "46억 6,731만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q01ZR25rcWdYRXN3R3UrNmJUNmFBZz09"
  },
  "s-b9c22ba790": {
   "address": "경기 화성시 만세구 향남읍 발안공단로3길 2, 1동 1206호 (구문천리,다인블루빌)",
@@ -3066,6 +3142,23 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "101억 6,459만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N0x5SVl3T1JPNHZpNm9QWEY2eThrZz09"
+ },
+ "s-c0a1ad8362": {
+  "address": "충남 아산시 음봉면 산동로 246-61",
+  "business": "반도체제조용장비,기계,무선통신,신재생에너지시스템부품 제조",
+  "ceo": "강현규",
+  "checked": "2026-12-10",
+  "csn": "Y0lzdEhNU2NkdXdTWWQycGNOU2xrQT09",
+  "desc": "ATENG, (주)에이티이엔지, 정밀부품가공 · 반도체소자 제조 전문 기업, ESG경영",
+  "employees": "43명",
+  "form": "중소기업, 주식회사, 병역특례 인증업체",
+  "founded": "2015년 8월 3일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.ateng.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "164억 7,773만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Y0lzdEhNU2NkdXdTWWQycGNOU2xrQT09"
  },
  "s-c4c49cdc41": {
   "address": "경기 안산시 단원구 첨단로 539 (원시동,포이스주식회사)",
@@ -3494,6 +3587,20 @@
  },
  "s-f7306a270f": {
   "checked": "2026-12-10"
+ },
+ "s-fa0c20fe7a": {
+  "address": "충북 청주시 흥덕구 2순환로742번길 39",
+  "business": "플라스틱사출성형(운반,산업,가정용),일반성형용기 제조",
+  "ceo": "이재진",
+  "checked": "2026-12-10",
+  "csn": "ajBsajRpd3Y1aXhUcVFkUWdxd0p3dz09",
+  "founded": "2004년 2월 14일",
+  "home_checked": "2026-12-10",
+  "home_error": "robots",
+  "homepage": "http://www.ats.co.kr",
+  "industry": "운송장비 조립용 플라스틱제품 제조업",
+  "revenue": "402억 2,368만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ajBsajRpd3Y1aXhUcVFkUWdxd0p3dz09"
  },
  "screen": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 51-9, 2층 (영천동,엠타워)",

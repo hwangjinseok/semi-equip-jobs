@@ -342,7 +342,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aFNyVEVpYkE2TkQ4bFB3ZmEyb2x3dz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-f88dd19236",
@@ -960,6 +960,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b97f257427",
+  "name": "비에스피",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 일반목적용 기계 제조업",
+  "site": "경기 안양시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q01ZR25rcWdYRXN3R3UrNmJUNmFBZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-fb48b1311b",
   "name": "비에이치에스티",
   "group": "",
@@ -1168,6 +1183,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-b709664260",
+  "name": "성남테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aEF3aFBhN2twWmZ4MndISnpzNndudz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-2ff9b7628c",
@@ -2100,6 +2130,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ee1bb8f1b6",
+  "name": "에스에프솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZktDWThiT08zbWQzUVVqR2c0by9Ldz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-c5dcc284fd",
   "name": "에스에프인촌",
   "group": "",
@@ -2775,6 +2820,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ab4c3f4227",
+  "name": "영테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "배전반 및 전기 자동제어반 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SnBpUzlwM1NLY1paYXRtSGhMYlNUdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b9c22ba790",
   "name": "오디아이",
   "group": "중소기업",
@@ -2886,6 +2946,21 @@
   "type": "",
   "business": "",
   "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "j-3a7766556f",
+  "name": "우아프로",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
   "hiring": "",
   "process": "",
   "career_url": "",
@@ -3675,6 +3750,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-1d88af2de0",
+  "name": "차고엔지니어링",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-2280230e10",
   "name": "참테크놀로지",
   "group": "중소기업",
@@ -3720,6 +3810,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-99338bc02d",
+  "name": "케이로보틱스",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 로봇 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUJlK2FPZWR6R1J4RjhKZVFRaGVqQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d883babe68",
   "name": "케이브이테크",
   "group": "기타",
@@ -3745,6 +3850,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-204e344e85",
+  "name": "케이에스엠",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NzFJUmoxeU5nYWxLVlZzclViN1Q5dz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4090,6 +4210,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-02388ed36d",
+  "name": "태주시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 기계ㆍ장비 조립용 플라스틱 제품 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZEdDQmlxYk5OWEplb1AvUUJXeTFDUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4590,6 +4725,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-3843bbf8d5",
+  "name": "피알티",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-1a78f922af",
   "name": "피앤에스인터내셔날",
   "group": "",
@@ -4678,6 +4828,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-1b910da490",
+  "name": "피토",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SVN4a0lOWWEvV3pjRlZEMU9xeldZZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-e1e0dbc06a",
