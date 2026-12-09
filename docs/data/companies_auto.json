@@ -330,6 +330,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-c2378906d1",
+  "name": "더셀",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eEd6NHhkSzlOVlp3YkxIUnNTb2dpQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d96526548d",
   "name": "더셀머트리얼즈",
   "group": "중소기업",
@@ -1125,6 +1140,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-163399805b",
+  "name": "셀비드",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NGRScjdUOE54QXhhMU5rWmtWU2lyQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-8f547814bc",
   "name": "셈테크",
   "group": "",
@@ -1167,7 +1197,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-9bd2e61e59",
@@ -1198,6 +1228,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-aefb8258ef",
+  "name": "순환엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Tkc1V1hvemJZdGYrVnFaa09JUHZ5UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-995b7946ec",
@@ -1348,6 +1393,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-6e8b17c6d5",
+  "name": "씨에스아이시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "컴퓨터 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YkRudW9YVll0ZE1mMmJsMzg2c0FnZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-0aec56fa41",
@@ -2070,6 +2130,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-9774e56c01",
+  "name": "에이지시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "주형 및 금형 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TUpOSm55eWFwZGpKdFdoT3lBeTJ3UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-aad42a3b76",
   "name": "에이치아이티에스",
   "group": "중소기업",
@@ -2203,6 +2278,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-c0a1ad8362",
+  "name": "에이티이엔지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Y0lzdEhNU2NkdXdTWWQycGNOU2xrQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-72313ecec9",
@@ -3883,6 +3973,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-7c7843b98b",
+  "name": "티에스엔이",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d0hMLzVSQmNVRUlaUkxLN09HL1R3QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-1efbcef4c6",
