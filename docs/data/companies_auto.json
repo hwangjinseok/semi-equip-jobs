@@ -270,6 +270,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-d526819915",
+  "name": "넥썸",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YnhramFDb3F6Nng3ZmxBT3NEY1huUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-a2d51af843",
   "name": "노불방재",
   "group": "중소기업",
@@ -1560,6 +1575,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-72679fecb8",
+  "name": "셀릭",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEdxYnkrRFlPMit0S1hxRkFjZldHQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-163399805b",
   "name": "셀비드",
   "group": "중소기업",
@@ -2385,6 +2415,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-216d3efdeb",
+  "name": "에스씨지",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=LytYODA2c2tXWlA0QURlRVcvTWdqdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4226afdbd7",
   "name": "에스아이엔지니어링",
   "group": "중소기업",
@@ -2668,6 +2713,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-54a88f052d",
+  "name": "에스피티",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-135dd4dca6",
@@ -3840,6 +3900,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d4b55ef3be",
+  "name": "이룸컨트롤",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업처리공정 제어장비 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cU80Q2J0TGU2MkhPbDkxRERFSkJHdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4c03c33342",
   "name": "이솔",
   "group": "중소기업",
@@ -4120,9 +4195,9 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K29vL1orZmtybkdWUGVyclBPeElWQT09",
-  "agency": false,
+  "agency": true,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-62d959cfb0",
@@ -4465,6 +4540,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OTJuSXJZQW5xVG1LNWFsWjBkSEluUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-f2c1482ada",
+  "name": "지엠테크",
+  "group": "기타",
+  "type": "",
+  "business": "전기·전자·제어",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SmJYWVBWemFDWGxENDdBR0lyT3dtQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -5113,6 +5203,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-7a41f42611",
+  "name": "테론",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TTZuQXNMOW9pUDRSVmprYUNFU2lhQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-0512666ab9",

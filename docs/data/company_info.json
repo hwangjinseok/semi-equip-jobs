@@ -832,6 +832,23 @@
   "revenue": "21억 9,102만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RGJZYkZrZjFueFRUWVN2TEZPNTc0UT09"
  },
+ "j-584239ac9a": {
+  "address": "경기 화성시 만세구 향남읍 토성로 260",
+  "business": "반도체，전기기계장치설비제조",
+  "ceo": "이종관",
+  "checked": "2026-12-10",
+  "csn": "bkFWOFpvZWxUZ1k0OUdYZkhBMUxPQT09",
+  "employees": "43명",
+  "form": "중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2002년 5월 8일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "URLError",
+  "homepage": "http://www.jns2002.co.kr",
+  "industry": "동력식 수지공구 제조업",
+  "revenue": "97억 6,456만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkFWOFpvZWxUZ1k0OUdYZkhBMUxPQT09"
+ },
  "j-5856e40007": {
   "address": "충남 아산시 음봉면 연암산로 62-4",
   "business": "반도체 및 디스플레이 장비 제조업,친환경 소재 · 부품 · 장비 제조업,응용소프트웨어 개발 및 공급업",
@@ -2740,6 +2757,15 @@
   "revenue": "1,265억 9,127만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K3ZtSzVYS3dUZGxMaVhGR0F0Nm9Vdz09"
  },
+ "s-54a88f052d": {
+  "address": "경기 양주시 백석읍 부흥로 1020",
+  "ceo": "문은희",
+  "checked": "2026-12-10",
+  "csn": "UjB3UnFFVEpmcVBMTE9hUDJKV3V2dz09",
+  "founded": "2018년 6월 7일",
+  "industry": "기타 산업용 기계 및 장비 도매업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UjB3UnFFVEpmcVBMTE9hUDJKV3V2dz09"
+ },
  "s-550734c680": {
   "address": "충남 천안시 서북구 직산읍 느르머리길 8",
   "business": "반도체장치,공장자동화장치",
@@ -2797,6 +2823,15 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "1,198억 5,966만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=encwMnpyb1B4bTFKektqREsyMi9LQT09"
+ },
+ "s-5f191dbc9a": {
+  "address": "인천 연수구 하모니로188번길 17",
+  "ceo": "이성주",
+  "checked": "2026-12-10",
+  "csn": "VUVaTTVHNmlNSmV2YXU0T2FFc2xGQT09",
+  "founded": "2011년 5월 5일",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUVaTTVHNmlNSmV2YXU0T2FFc2xGQT09"
  },
  "s-60bb273769": {
   "checked": "2026-12-08"
@@ -2962,6 +2997,22 @@
   "form": "중소기업, 주식회사",
   "group": "중소기업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0x6WSszM3RKZjFNV051R2dtdUcrdz09"
+ },
+ "s-72679fecb8": {
+  "address": "충남 천안시 서북구 직산읍 4산단3로 15",
+  "business": "반도체장비부품,반도체부품용실리콘잉곳 제조,도소매/부동산 임대",
+  "ceo": "정해균",
+  "checked": "2026-12-10",
+  "csn": "SEdxYnkrRFlPMit0S1hxRkFjZldHQT09",
+  "employees": "66명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2020년 11월 27일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "https://selig.co.kr/",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "571억 1,196만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEdxYnkrRFlPMit0S1hxRkFjZldHQT09"
  },
  "s-758f58eda6": {
   "address": "대구 달서구 달서대로 555, 2층 205호 (신당동,일신테크노밸리)",
@@ -3920,6 +3971,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "70억 918만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NnVQMkQzeTNwL2NxVEZBcFhhQms1UT09"
+ },
+ "s-d526819915": {
+  "address": "경기 오산시 남부대로362번길 40",
+  "business": "반도체부품",
+  "ceo": "김남원",
+  "checked": "2026-12-10",
+  "csn": "YnhramFDb3F6Nng3ZmxBT3NEY1huUT09",
+  "employees": "23명",
+  "form": "중소기업, 주식회사, 연구소",
+  "founded": "2014년 2월 10일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.nextherm.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "77억 7,605만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YnhramFDb3F6Nng3ZmxBT3NEY1huUT09"
  },
  "s-d532a29b7b": {
   "address": "경기 평택시 산단로16번길 38",
