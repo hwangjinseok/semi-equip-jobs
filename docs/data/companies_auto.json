@@ -765,6 +765,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-3c6ea7f7e9",
+  "name": "버슘머트리얼즈한양기공",
+  "group": "기타",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SU80TWdLbkp2VmZSSzZ1VjVuMnhUQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-49ebb111a7",
   "name": "볼타오토메이션",
   "group": "",
@@ -895,6 +910,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-25be4028f1",
+  "name": "비에이치에스티",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Qk52OXRoK1hZODRKd3I2Ynh2azZsZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -1557,7 +1587,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-b0786bcae9",
@@ -1752,7 +1782,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-2b8209f5a7",
@@ -1812,7 +1842,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-1b940e9f57",
@@ -4243,6 +4273,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-1b5f608cf2",
+  "name": "풍산시스템",
+  "group": "중견기업",
+  "type": "",
+  "business": "그 외 자동차용 신품 부품 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=czBJc3E1d3lBUFF3ZkU5S0tnN0svUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "w-cbb05b0ae0",

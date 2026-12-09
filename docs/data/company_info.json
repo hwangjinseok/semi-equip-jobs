@@ -546,6 +546,9 @@
   "revenue": "20억 4,234만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eXlBMTZxTEhpSHE2SkxZSEJDcTFRdz09"
  },
+ "j-135dd4dca6": {
+  "checked": "2026-12-10"
+ },
  "j-15b7c84ede": {
   "address": "경기 안성시 원곡면 새울길 9-44",
   "business": "반도체장비",
@@ -588,6 +591,23 @@
  },
  "j-1e104e3778": {
   "checked": "2026-12-09"
+ },
+ "j-1e7a5addfc": {
+  "address": "경기 수원시 권선구 산업로92번길 88",
+  "business": "반도체자동화설비",
+  "ceo": "선명곤/이리에노리히로",
+  "checked": "2026-12-10",
+  "csn": "RnNyby8vZkR2QVlRWExrWHNLUzlsdz09",
+  "employees": "18명",
+  "form": "중소기업, 주식회사",
+  "founded": "2004년 7월 27일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "URLError",
+  "homepage": "http://www.syscomsol.com",
+  "industry": "산업처리공정 제어장비 제조업",
+  "revenue": "62억 1,871만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RnNyby8vZkR2QVlRWExrWHNLUzlsdz09"
  },
  "j-227f82766d": {
   "checked": "2026-12-08"
@@ -922,6 +942,9 @@
   "revenue": "91억 2,650만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aFZ4Z1hQb2h0M29SSFZoaml3c1ZhQT09"
  },
+ "j-8f4337097a": {
+  "checked": "2026-12-10"
+ },
  "j-8f547814bc": {
   "address": "경기 수원시 영통구 덕영대로1556번길 16, E동 501호",
   "business": "반도체부품 제조",
@@ -970,6 +993,25 @@
  "j-9b0a64e3b2": {
   "checked": "2026-12-08"
  },
+ "j-9e19df137d": {
+  "address": "경기 화성시 동탄구 동탄첨단산업1로 27, 제에이동 에이2428호",
+  "ceo": "김진기",
+  "checked": "2026-12-10",
+  "csn": "ZktDWThiT08zbWQzUVVqR2c0by9Ldz09",
+  "employees": "73명",
+  "founded": "2021년 3월 18일",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZktDWThiT08zbWQzUVVqR2c0by9Ldz09"
+ },
+ "j-a764f84efd": {
+  "address": "경기 화성시 병점구 효행로 1068, 603동 D88호",
+  "business": "전자상거래",
+  "ceo": "심시영",
+  "checked": "2026-12-10",
+  "csn": "Wm1HL0ZOdkhJUWxiV2ZJS2xnQ1FnZz09",
+  "industry": "전자상거래 소매업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wm1HL0ZOdkhJUWxiV2ZJS2xnQ1FnZz09"
+ },
  "j-a85567c181": {
   "address": "경기 화성시 동탄구 동탄산단4길 9-16",
   "business": "반도체제조용기계,반도체부품 제조/무역/정보통신공사/부동산 임대/소프트웨어개발,판매",
@@ -985,6 +1027,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "124억 1,003만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZW82TklDWWNueEJPd01QemFFUmlNZz09"
+ },
+ "j-ac9c3cc574": {
+  "address": "경기 부천시 원미구 평천로832번길 30",
+  "business": "반도체,조명장치,전기전자,통신기기 제조/정보제공,소프트웨어 개발",
+  "ceo": "안태균",
+  "certs": [
+   "ISO 14001"
+  ],
+  "checked": "2026-12-10",
+  "csn": "QXBuRmlwQzBYRGRuOExHRmtvOFMyZz09",
+  "employees": "169명",
+  "founded": "1999년 3월 30일",
+  "home_checked": "2026-12-10",
+  "homepage": "http://spsemi.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXBuRmlwQzBYRGRuOExHRmtvOFMyZz09"
  },
  "j-ad5fec56ec": {
   "address": "경기 안산시 단원구 산단로163번길 97-11",
@@ -1808,6 +1866,18 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "245억 8,651만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OHJWd1Y1aUN1REYxSy9PUUQ1V1l3Zz09"
+ },
+ "s-09b68e11dd": {
+  "address": "경기 화성시 동탄구 동탄첨단산업1로 51-9, 1207호, 비202호 (영천동,동탄엠타워)",
+  "business": "반도체,LCD장비 및 부품,무역,리모델링 및 설치",
+  "ceo": "강경식",
+  "checked": "2026-12-10",
+  "csn": "bDcrakdmOWFOd0s3NzVuY3diL3NEQT09",
+  "employees": "63명",
+  "founded": "2018년 4월 24일",
+  "industry": "디스플레이 제조용 기계 제조업",
+  "revenue": "51억 9,737만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bDcrakdmOWFOd0s3NzVuY3diL3NEQT09"
  },
  "s-0a55121b2c": {
   "address": "경기 화성시 동탄구 동탄대로19길 10, 607호 (여울동,신유메디프라자)",
@@ -3598,6 +3668,16 @@
   "industry": "금속·재료·철강·요업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUNldWVHWXBVYXlUWkJTc3JCQjNjQT09"
  },
+ "w-12be7b3632": {
+  "address": "경기도 안성시 덕봉서원로 559-12 한주세라텍",
+  "business": "자동차부품",
+  "ceo": "이수숙",
+  "checked": "2026-12-10",
+  "csn": "YmEzdnBlaTBYWnRrTUwxYTluZWhDUT09",
+  "employees": "3명",
+  "industry": "기계·설비·자동차",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YmEzdnBlaTBYWnRrTUwxYTluZWhDUT09"
+ },
  "w-163dc7983a": {
   "address": "경기 오산시 독산성로232번길 14-32",
   "business": "반도체,LCD장비및부품,기타금속,비금속가공부품,무역업",
@@ -3682,6 +3762,9 @@
  },
  "w-be26e74a70": {
   "checked": "2026-12-09"
+ },
+ "w-c5dcc284fd": {
+  "checked": "2026-12-10"
  },
  "w-cfadef3be7": {
   "checked": "2026-12-09"
