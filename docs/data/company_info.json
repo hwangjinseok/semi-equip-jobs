@@ -877,6 +877,9 @@
   "revenue": "214억 1,336만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NE9yVlNndlo4SHpHUERHOVhCQWdDdz09"
  },
+ "j-62d959cfb0": {
+  "checked": "2026-12-10"
+ },
  "j-632237d213": {
   "address": "서울 금천구 가산디지털2로 169-23, 3층 (가산동,가산모비우스타워)",
   "business": "반도체장비,부품 제조",
@@ -2583,6 +2586,18 @@
   "revenue": "277억 2,258만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L0kwSjRwdStHTmlaN01QRzlBc1RPZz09"
  },
+ "s-3f8fa18045": {
+  "address": "서울 강남구 개포로 623, 10층 1030호 (개포동,대청타워)",
+  "business": "채용대행,근로자파견,도급",
+  "ceo": "심재은",
+  "checked": "2026-12-10",
+  "csn": "K29vL1orZmtybkdWUGVyclBPeElWQT09",
+  "employees": "30명",
+  "founded": "2014년 6월 23일",
+  "industry": "그 외 기타 분류 안된 사업지원 서비스업",
+  "revenue": "42억 4,575만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K29vL1orZmtybkdWUGVyclBPeElWQT09"
+ },
  "s-4226afdbd7": {
   "address": "경기 시흥시 공단1대로131번길 32, 211-1호 (정왕동,시화공단2나)",
   "business": "반도체제조장치",
@@ -3616,6 +3631,15 @@
   "founded": "2024년 11월 14일",
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Vkg1VWpEYmc3aHJHUXNhS0pUd3VaQT09"
+ },
+ "s-bd2955ead8": {
+  "address": "경기 화성시 진안동 858-6번지 명진테크",
+  "ceo": "김성준",
+  "checked": "2026-12-10",
+  "csn": "TEpZcTdVTzlraWUyTVBxd0h1aGRIZz09",
+  "employees": "10명",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TEpZcTdVTzlraWUyTVBxd0h1aGRIZz09"
  },
  "s-bd71bbf6ac": {
   "address": "경기 화성시 동탄구 동탄산단7길 14, 2,3층호",

@@ -150,6 +150,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-5f191dbc9a",
+  "name": "글로벌JMT",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "인천 연수구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUVaTTVHNmlNSmV2YXU0T2FFc2xGQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9cc22102a9",
   "name": "글로벌스카우트",
   "group": "중소기업",
@@ -900,6 +915,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-bd2955ead8",
+  "name": "명진테크",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TEpZcTdVTzlraWUyTVBxd0h1aGRIZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-3cb7853660",
   "name": "뮤텍코리아",
   "group": "",
@@ -1465,6 +1495,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-69126e899a",
+  "name": "세기정밀",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "부산 강서구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2VUc2EwSlNnazlEbTArTVVrclpMQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4243,6 +4288,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-e07fd72ca0",
+  "name": "제이엔제이",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUJXcGtRRmtBUHVTUkx3d1JpWk52Zz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-29446a7ed1",
