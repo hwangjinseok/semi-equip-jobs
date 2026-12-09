@@ -1422,7 +1422,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-2e4f8c2f32",
@@ -1437,7 +1437,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-391a2b3de7",
@@ -1497,7 +1497,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-462c48fa74",
@@ -1585,6 +1585,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bXNpMFZYMGZZRlFrWDJzV2k3dHgvQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "j-1e7a5addfc",
+  "name": "아이케이씨코리아",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -1813,6 +1828,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-e7403fbd3e",
+  "name": "에스에스오트론",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "인천 서해구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RVZ6V1JGanVULzNxdC82VFBMT2lJdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-a764f84efd",
@@ -2370,6 +2400,36 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-f5351e028c",
+  "name": "엔티에스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 외",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "j-4d8f3dc4a8",
+  "name": "엘브이아이테크놀러지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cb83c620cf",
   "name": "엘에이티",
   "group": "중소기업",
@@ -2805,6 +2865,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3293b52cf6",
+  "name": "유한회사에스씨티",
+  "group": "기타",
+  "type": "",
+  "business": "전기·전자·제어",
+  "site": "경기 파주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ckZPRnJRUXlOa240MG5meENkKzVRUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-13099f9f05",
   "name": "이노비즈",
   "group": "중소기업",
@@ -3090,6 +3165,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ebf23f070d",
+  "name": "제이앤와이",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXRtblR1M1I2RkMzcFFnMFkyRkVldz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-da89432ca4",
   "name": "제이에스텍",
   "group": "",
@@ -3148,6 +3238,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-eac71b9c6c",
+  "name": "제이티솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkpaK1piMTZHM2JOcm42d091TjdWdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "w-17d24b2e1d",
@@ -4018,6 +4123,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-d2c9ad67df",
+  "name": "티에스코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 하남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SENSaHd5S1JhMmxNTGJCREoyengydz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-2b70cbc9db",
