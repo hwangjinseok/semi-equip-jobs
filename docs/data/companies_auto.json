@@ -1290,6 +1290,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-2724647be2",
+  "name": "비에프테크",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZklISXhrNjB0b0pFQ0dSeFNiMmUwUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-59b79ca12c",
   "name": "비츠로브이엠",
   "group": "",
@@ -1587,7 +1602,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEdxYnkrRFlPMit0S1hxRkFjZldHQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-163399805b",
@@ -2445,6 +2460,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-eea707aac4",
+  "name": "에스아이티테크",
+  "group": "대기업",
+  "type": "",
+  "business": "산업처리공정 제어장비 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Rmd1NUJYSWJUVnd6VGVEYStxT3dNUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-a85567c181",
   "name": "에스알티",
   "group": "",
@@ -3270,6 +3300,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-d50029fa03",
+  "name": "엘엠텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N3BjK0VyOG50aTBHZit1bzNZQWJYdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-32913c1e78",
   "name": "엘오티씨이에스",
   "group": "중소기업",
@@ -3430,6 +3475,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L1pjUXBLT3pXNFJvcHZGbWFGc2FUdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-1af4755a1a",
+  "name": "영일프레시젼",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WjcrQTduQUpIL0crZW9VR3NLTUFDZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -3780,6 +3840,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-28c21af2ab",
+  "name": "유니테크",
+  "group": "기타",
+  "type": "",
+  "business": "기타제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M3Rtd2JZd3dyZmRSUWFRcUlHYlRYZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9b2138fa3a",
   "name": "유앤아이",
   "group": "기타",
@@ -3838,6 +3913,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-3b0914bce8",
+  "name": "유진디스컴",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "인천 계양구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZnJGOVhpc25Hdi9BeHNHaGlnRy9uQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-3293b52cf6",
@@ -4086,6 +4176,21 @@
   "type": "",
   "business": "",
   "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-75ea809e86",
+  "name": "인덱스솔루션",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
   "hiring": "",
   "process": "",
   "career_url": "",
@@ -4362,7 +4467,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-e07fd72ca0",
@@ -5741,6 +5846,21 @@
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b0Y0T2pCSEhNMmVaTmtrZCtkb09sdz09",
   "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-2469d2b0e6",
+  "name": "프로매치코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b2dpK1Yzc2VTamZCRitvd3ZmMzNGQT09",
+  "agency": true,
   "auto": true,
   "not_cosmetic": false
  },

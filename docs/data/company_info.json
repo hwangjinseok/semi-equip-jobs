@@ -832,6 +832,23 @@
   "revenue": "21억 9,102만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RGJZYkZrZjFueFRUWVN2TEZPNTc0UT09"
  },
+ "j-553a0e6157": {
+  "address": "충남 천안시 서북구 2공단4로 40-11, 1445호 (성성동,지원비즈캠퍼스동)",
+  "business": "디스플레이 제조용 기계 제조업",
+  "ceo": "김성현",
+  "checked": "2026-12-10",
+  "csn": "dHlCdWN6Yk1pdGpOcEZORkhaZzU3dz09",
+  "employees": "12명",
+  "form": "중소기업, 주식회사",
+  "founded": "2023년 10월 25일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "URLError",
+  "homepage": "http://www.xenonkorea.com",
+  "industry": "디스플레이 제조용 기계 제조업",
+  "revenue": "8억 9,067만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dHlCdWN6Yk1pdGpOcEZORkhaZzU3dz09"
+ },
  "j-584239ac9a": {
   "address": "경기 화성시 만세구 향남읍 토성로 260",
   "business": "반도체，전기기계장치설비제조",
@@ -2193,6 +2210,30 @@
   "revenue": "144억 8,046만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bU1xWm5rUDVSYSt1cllGWVNWN0gvZz09"
  },
+ "s-1a9259e491": {
+  "address": "경기 용인시 기흥구 흥덕중앙로 120, 1001호",
+  "business": "반도체 도소매,무역",
+  "ceo": "홍창훈",
+  "checked": "2026-12-10",
+  "csn": "elc5UElyKzJKM2xqd2VTSXk5SHRvUT09",
+  "employees": "7명",
+  "founded": "2014년 9월 15일",
+  "industry": "전지 및 케이블 도매업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=elc5UElyKzJKM2xqd2VTSXk5SHRvUT09"
+ },
+ "s-1af4755a1a": {
+  "address": "서울 금천구 범안로9길 13",
+  "ceo": "주동욱",
+  "checked": "2026-12-10",
+  "csn": "WjcrQTduQUpIL0crZW9VR3NLTUFDZz09",
+  "employees": "270명",
+  "form": "중소기업, 외부감사법인",
+  "founded": "2002년 10월 21일",
+  "group": "중소기업",
+  "industry": "그 외 기타 전자부품 제조업",
+  "revenue": "1,158억 8,435만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WjcrQTduQUpIL0crZW9VR3NLTUFDZz09"
+ },
  "s-1de4c3dced": {
   "address": "경기 용인시 처인구 남사읍 당하로 67-3",
   "business": "반도체장비,부품 제조/소프트웨어 개발/전자,반도체관련 엔지니어링",
@@ -2352,6 +2393,15 @@
   "homepage": "http://www.intecltd.co.kr",
   "industry": "상품 종합 도매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wmh4cnhlbWVwZzVJTjM0SWVvUmZlQT09"
+ },
+ "s-2724647be2": {
+  "address": "충남 천안시 서북구 2공단1로 17(성성동)",
+  "ceo": "박문석",
+  "checked": "2026-12-10",
+  "csn": "ZklISXhrNjB0b0pFQ0dSeFNiMmUwUT09",
+  "employees": "17명",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZklISXhrNjB0b0pFQ0dSeFNiMmUwUT09"
  },
  "s-292fb23f63": {
   "address": "서울 강남구 논현로 340, 604호",
@@ -2554,6 +2604,22 @@
   "industry": "메모리용 전자집적회로 제조업",
   "revenue": "804억 774만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RlhzMG1XS092Z012SFhDay8raHg4Zz09"
+ },
+ "s-3b0914bce8": {
+  "address": "인천 계양구 서운산단로2길 9",
+  "business": "반도체제조장비,엘씨디제조장비 제조",
+  "ceo": "이경우",
+  "checked": "2026-12-10",
+  "csn": "ZnJGOVhpc25Hdi9BeHNHaGlnRy9uQT09",
+  "employees": "53명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2002년 1월 9일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.yjsm.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "208억 5,273만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZnJGOVhpc25Hdi9BeHNHaGlnRy9uQT09"
  },
  "s-3bca88851f": {
   "address": "경기 화성시 동탄구 메타폴리스로 54, 310호 (반송동,동탄파라곤2차)",
@@ -3972,6 +4038,20 @@
   "revenue": "70억 918만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NnVQMkQzeTNwL2NxVEZBcFhhQms1UT09"
  },
+ "s-d50029fa03": {
+  "address": "충남 천안시 서북구 성거읍 망향로 903-5",
+  "business": "포토마스크,신재생에너지 제조",
+  "ceo": "이근식",
+  "checked": "2026-12-10",
+  "csn": "N3BjK0VyOG50aTBHZit1bzNZQWJYdz09",
+  "employees": "45명",
+  "founded": "2007년 12월 31일",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.lmtec.com",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "159억 7,894만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N3BjK0VyOG50aTBHZit1bzNZQWJYdz09"
+ },
  "s-d526819915": {
   "address": "경기 오산시 남부대로362번길 40",
   "business": "반도체부품",
@@ -4294,6 +4374,18 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "115억 2,953만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZVBiSU0wT2tMNldzVDFrS2lIOWdJUT09"
+ },
+ "s-eea707aac4": {
+  "address": "경기 화성시 병점구 반월남길 86-10",
+  "business": "자동화설비,동부품,정보통신장비 제조,판매/설비공사/소프트웨어 개발",
+  "ceo": "김상길",
+  "checked": "2026-12-10",
+  "csn": "Rmd1NUJYSWJUVnd6VGVEYStxT3dNUT09",
+  "employees": "82명",
+  "founded": "2014년 10월 22일",
+  "industry": "산업처리공정 제어장비 제조업",
+  "revenue": "84억 330만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Rmd1NUJYSWJUVnd6VGVEYStxT3dNUT09"
  },
  "s-eeb9bfe6f7": {
   "address": "인천 연수구 갯벌로145번길 16 (송도동,송도테크노파크)",
