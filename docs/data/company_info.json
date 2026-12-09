@@ -529,6 +529,9 @@
   "revenue": "20억 4,234만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eXlBMTZxTEhpSHE2SkxZSEJDcTFRdz09"
  },
+ "j-17c3c75031": {
+  "checked": "2026-12-09"
+ },
  "j-1a78f922af": {
   "checked": "2026-12-08"
  },
@@ -707,6 +710,23 @@
   "revenue": "145억 9,073만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MkZhQlJRNGFLRmlnQkdFWU5taVdrQT09"
  },
+ "j-8b701a7dfc": {
+  "address": "대전 유성구 테크노2로 90",
+  "business": "제어계측기기 제조/무역/소프트웨어개발",
+  "ceo": "이형석",
+  "checked": "2026-12-09",
+  "csn": "aFZ4Z1hQb2h0M29SSFZoaml3c1ZhQT09",
+  "desc": "㈜나노시스템은 세계적 수준의 3차원 측정·검사 분야의 솔루션 파트너입니다. 반도체·FPD·고밀도 PCB·미세 가공 분야 등에 3차원 미세 표면 형상 측정 시스템을 제공",
+  "employees": "49명",
+  "form": "중소기업, 외부감사법인, 수출입 기업",
+  "founded": "2003년 4월 21일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.nanosystemz.com",
+  "industry": "전자기 측정, 시험 및 분석기구 제조업",
+  "revenue": "91억 2,650만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aFZ4Z1hQb2h0M29SSFZoaml3c1ZhQT09"
+ },
  "j-8f547814bc": {
   "address": "경기 수원시 영통구 덕영대로1556번길 16, E동 501호",
   "business": "반도체부품 제조",
@@ -804,6 +824,22 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "894억 700만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZFVCVVJXYWZEZVkwSlJ5NmRRa3ZjUT09"
+ },
+ "j-bd05a1cce0": {
+  "address": "경기 이천시 백사면 보인산로 56",
+  "business": "반도체 제조용 기계 제조",
+  "ceo": "김영재",
+  "checked": "2026-12-09",
+  "csn": "dlgyVzdFTEozQ051RHhKaTdpN1pkdz09",
+  "employees": "30명",
+  "form": "중소기업, 주식회사",
+  "founded": "2014년 7월 3일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.mtn.or.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "48억 4,803만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlgyVzdFTEozQ051RHhKaTdpN1pkdz09"
  },
  "j-bd1512a4db": {
   "address": "경기 수원시 권선구 오목천로152번길 65 HPSP",
@@ -983,6 +1019,9 @@
   "homepage": "http://www.nyseplasma.com",
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=STFyR2o5c0J6M1RwbFlJcXZhRnJVUT09"
+ },
+ "j-f88dd19236": {
+  "checked": "2026-12-09"
  },
  "j-fd76f87506": {
   "checked": "2026-12-09"
@@ -1950,6 +1989,14 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "88억 6,631만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bm9QV1ZubHlxL0pNdG1pb1A0K1ZXZz09"
+ },
+ "s-5caac314c2": {
+  "address": "충남 천안시 서북구 성정두정로 12 두정메트로존",
+  "ceo": "주태현 외 1명",
+  "checked": "2026-12-09",
+  "csn": "b2d3UEJxRXNLczFhOG1kTUVUVFNLQT09",
+  "industry": "기타제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b2d3UEJxRXNLczFhOG1kTUVUVFNLQT09"
  },
  "s-60bb273769": {
   "checked": "2026-12-08"
@@ -3090,6 +3137,47 @@
   "homepage": "http://www.vmsemi.com",
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d3Uwb0k3bG0wQ0ViV2xoZzF0d2haZz09"
+ },
+ "w-09eb55746b": {
+  "address": "대구광역시 달서구 성서공단로51길 58 대동정밀세라믹",
+  "business": "반도체 및 디스플레이 제조장비에 사용되는 세라믹 소재 및 부품을 생산하는 전문 기업",
+  "ceo": "윤석보",
+  "checked": "2026-12-09",
+  "csn": "VUNldWVHWXBVYXlUWkJTc3JCQjNjQT09",
+  "employees": "15명",
+  "industry": "금속·재료·철강·요업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUNldWVHWXBVYXlUWkJTc3JCQjNjQT09"
+ },
+ "w-163dc7983a": {
+  "address": "경기 오산시 독산성로232번길 14-32",
+  "business": "반도체,LCD장비및부품,기타금속,비금속가공부품,무역업",
+  "ceo": "박기산",
+  "checked": "2026-12-09",
+  "csn": "SXVEVFp6LzkvclpGVVQ1alp5SDd3dz09",
+  "employees": "14명",
+  "form": "중소기업, 주식회사",
+  "founded": "2021년 4월 27일",
+  "group": "중소기업",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "57억 4,776만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SXVEVFp6LzkvclpGVVQ1alp5SDd3dz09"
+ },
+ "w-78fc41cfe6": {
+  "address": "경북 칠곡군 가산면 석우3길 8-12",
+  "business": "반도체장비 및 전자부품,무역업,임대업",
+  "ceo": "권오철",
+  "checked": "2026-12-09",
+  "csn": "MHZNNUZYMjc0dDVmQjA3VG5iWmF1dz09",
+  "employees": "4명",
+  "form": "중소기업, 주식회사",
+  "founded": "2011년 10월 6일",
+  "group": "중소기업",
+  "industry": "산업용 로봇 제조업",
+  "revenue": "10억 6,100만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MHZNNUZYMjc0dDVmQjA3VG5iWmF1dz09"
+ },
+ "w-f9edc4164d": {
+  "checked": "2026-12-09"
  },
  "wonikips": {
   "address": "경기 평택시 진위면 진위산단로 75",
