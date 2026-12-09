@@ -752,6 +752,17 @@
   "industry": "기타 가공 공작기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eW5Kd1ltRHY3WUl5SjI0S1VMOTYrZz09"
  },
+ "j-3a7766556f": {
+  "address": "충남 천안시 서북구 2공단5로 52 룩소르 비즈타워 850호",
+  "business": "반도체 후 공정 설비 Prober / Tester / Bonder Setup 및 이설 Wafer Test / Prober Test 모든 기업이 고객",
+  "ceo": "박정일",
+  "checked": "2026-12-10",
+  "csn": "Q2orMy8zbmZLeWFCbmJ4TTlVcUNWQT09",
+  "founded": "2023년 8월 14일",
+  "industry": "반도체·광학·LCD",
+  "revenue": "5억원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q2orMy8zbmZLeWFCbmJ4TTlVcUNWQT09"
+ },
  "j-3cb7853660": {
   "address": "서울 금천구 가산디지털1로 233, 1113호 (가산동,에이스하이엔드타워9차)",
   "business": "산업기기，멀티미디어",
@@ -2624,6 +2635,18 @@
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eE92TlRuQnhXNUZVN0MwL21FaXhRQT09"
  },
+ "s-640b6b0251": {
+  "address": "경기 화성시 동탄구 동탄대로23길 121, 우미뉴브 제17층 1711호",
+  "business": "반도체 부품 제조업",
+  "ceo": "이준호",
+  "checked": "2026-12-10",
+  "csn": "MzVROHJwU0p0WVhyYUgvYXBWMzZ6UT09",
+  "employees": "17명",
+  "founded": "2024년 10월 8일",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "1억 6,774만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MzVROHJwU0p0WVhyYUgvYXBWMzZ6UT09"
+ },
  "s-68ac628b90": {
   "address": "충남 천안시 서북구 직산읍 부송로 144",
   "business": "반도체 자동화장비",
@@ -3201,6 +3224,20 @@
   "industry": "배전반 및 전기 자동제어반 제조업",
   "revenue": "36억 3,288만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SnBpUzlwM1NLY1paYXRtSGhMYlNUdz09"
+ },
+ "s-acdff8d70c": {
+  "address": "울산 울주군 삼남읍 삼동로 23",
+  "business": "조명관련기기,광원광학관련기기 제조/수출입,수출대행",
+  "ceo": "윤승환",
+  "checked": "2026-12-10",
+  "csn": "ek5INC93cGJMemNEL05nZ0xWd0UxUT09",
+  "employees": "75명",
+  "founded": "2000년 5월 3일",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.unilam.co.kr",
+  "industry": "전구 및 램프 제조업",
+  "revenue": "127억 87만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ek5INC93cGJMemNEL05nZ0xWd0UxUT09"
  },
  "s-aefb8258ef": {
   "checked": "2026-12-09",
@@ -4178,6 +4215,22 @@
  "w-3ba1012d09": {
   "checked": "2026-12-09"
  },
+ "w-41a6436509": {
+  "address": "경기 화성시 만세구 양감면 암소고개로 86-31, 1동",
+  "business": "반도체.반도체부품,도장 및 기타 피막 처리업,반도체.반도체부품,무역(수출),무역(수입)",
+  "ceo": "김병기/최덕현",
+  "checked": "2026-12-10",
+  "csn": "cXVPZVlmdnpjTUt5S2wrRElpSFBWQT09",
+  "employees": "23명",
+  "form": "중소기업, 주식회사",
+  "founded": "2013년 1월 22일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.wellmer.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "33억 7,494만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cXVPZVlmdnpjTUt5S2wrRElpSFBWQT09"
+ },
  "w-61638b9061": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 57, 5층 508호 (영천동,화성동탄2 인큐베이팅센터)",
   "business": "반도체장비 제조",
@@ -4224,6 +4277,9 @@
   "industry": "액정 표시장치 제조업",
   "revenue": "86억 4,382만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SzBFYzlFLzR1WVFzNUNWdnpxb2F5dz09"
+ },
+ "w-9e155ebada": {
+  "checked": "2026-12-10"
  },
  "w-b35376b29a": {
   "checked": "2026-12-09"

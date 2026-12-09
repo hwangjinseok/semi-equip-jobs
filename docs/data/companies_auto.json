@@ -225,6 +225,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-a2d51af843",
+  "name": "노불방재",
+  "group": "중소기업",
+  "type": "",
+  "business": "소방시설 공사업",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1ZjTDNuRmtFdzA2VFVyZjh1Q09BUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-68ac628b90",
   "name": "다다",
   "group": "중소기업",
@@ -630,6 +645,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-cf52925221",
+  "name": "로텍스",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEdFT2NDM3BLVkNWYlhEUzM1bVBuQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-79f21bc65d",
   "name": "루켄테크놀러지스",
   "group": "",
@@ -867,7 +897,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RnZ1NUppam9JZkZLQmlKQ0V0aVMvUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-5d53efadb8",
@@ -2610,6 +2640,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-a6d750d14d",
+  "name": "에이치앤제이코프",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WFN6anpFelRjZ2ExQjBkV0I1NzdEUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cd5e6f4426",
   "name": "에이치에스세이프티",
   "group": "중소기업",
@@ -2967,7 +3012,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eE1VNFpWdmVHN0F0OUxXTjVNbHIxUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-9a70031ded",
@@ -3100,6 +3145,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S3RZZHUyN2dqcFdjMmtrQWlVeW5KUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-d307ec1cb0",
+  "name": "온테스트",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2hIWmVCTUhPTEw3UDlFVjB4MTVmdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4980,6 +5040,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-bd9b003cfb",
+  "name": "페이즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "응용 소프트웨어 개발 및 공급업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NlpzdVZJYTMwQkNWaERxdXFMMlhXUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-c4c49cdc41",
   "name": "포이스",
   "group": "중소기업",
@@ -5095,6 +5170,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWYxZ3hkc00rNWQxZ044bXQ5ZDk2QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-0742c7e2b9",
+  "name": "피에스피",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 엔지니어링 서비스업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NURpWFJjRzFyNUFjVWtYQXlMSTdiUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
