@@ -1572,7 +1572,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wmh4cnhlbWVwZzVJTjM0SWVvUmZlQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-60bb273769",
