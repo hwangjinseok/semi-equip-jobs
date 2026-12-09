@@ -529,6 +529,26 @@
   "revenue": "20억 4,234만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eXlBMTZxTEhpSHE2SkxZSEJDcTFRdz09"
  },
+ "j-15b7c84ede": {
+  "address": "경기 안성시 원곡면 새울길 9-44",
+  "business": "반도체장비",
+  "ceo": "윤능구",
+  "certs": [
+   "ISO 9001"
+  ],
+  "checked": "2026-12-09",
+  "csn": "RG1XU216blZab0tmRzlZZmh6Y1MvUT09",
+  "desc": "소로나는 그동안 축적해온 반도체, 디스플레이 등의 제조공정 기술을 바탕으로 반도체, 디스플레이, LED, MEMS 등의 제조에 사용되는 박막증착 및 식각 장비를 생산하는 전문업체입니다",
+  "employees": "11명",
+  "form": "스타트업, 중소기업, 수출입 기업",
+  "founded": "2004년 12월 18일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.sorona.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "26억 6,686만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RG1XU216blZab0tmRzlZZmh6Y1MvUT09"
+ },
  "j-17c3c75031": {
   "checked": "2026-12-09"
  },
@@ -726,6 +746,18 @@
  "j-66e8c8027c": {
   "checked": "2026-12-09"
  },
+ "j-6a84f95204": {
+  "address": "경기 광주시 곤지암읍 광여로 694-16",
+  "business": "산업용오븐,노및오븐",
+  "ceo": "강신규",
+  "checked": "2026-12-09",
+  "csn": "cTg0and4WWRPTFU5WlRFeDdJbkFwZz09",
+  "employees": "15명",
+  "founded": "2007년 2월 8일",
+  "industry": "산업용 오븐, 노 및 노용 버너 제조업",
+  "revenue": "33억 5,991만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cTg0and4WWRPTFU5WlRFeDdJbkFwZz09"
+ },
  "j-7401152462": {
   "address": "경기 수원시 영통구 덕영대로1556번길 16, E동 901호 (영통동,디지털엠파이어빌딩)",
   "business": "컴퓨터 제조업,반도체 제조용 기계 제조업,디스플레이 제조용 기계 제조업,소프트웨어 자문,개발 및 공급",
@@ -757,6 +789,9 @@
   "industry": "그 외 기타 전기장비 제조업",
   "revenue": "173억 830만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T1c2bHNydTY1Z09QUUt1YlNnbms0dz09"
+ },
+ "j-7d57a32e96": {
+  "checked": "2026-12-09"
  },
  "j-8556df77fb": {
   "address": "경기 안산시 단원구 별망로 453, 401호,402호,403호,404호 (목내동,광양프런티어밸리2 지식산업센터)",
@@ -842,6 +877,18 @@
   "csn": "SUozWnVWYW0zUnRxTm5KbTJaV0lwUT09",
   "industry": "전자상거래 소매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SUozWnVWYW0zUnRxTm5KbTJaV0lwUT09"
+ },
+ "j-995b7946ec": {
+  "address": "경기 화성시 동탄구 동탄대로 677-12, 621호 (영천동,효성아이씨티타워)",
+  "business": "종합무역업,후처리가공업 및 기타 가공물업,전자상거래업,해외직구대행업",
+  "ceo": "김나경",
+  "checked": "2026-12-09",
+  "csn": "dUJES0ZuT0RtbURKbjNmMThhMFc3Zz09",
+  "employees": "4명",
+  "founded": "2015년 7월 28일",
+  "industry": "상품 종합 도매업",
+  "revenue": "26억 1,503만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dUJES0ZuT0RtbURKbjNmMThhMFc3Zz09"
  },
  "j-99f15d1010": {
   "address": "경기 안산시 단원구 해안로 272, 가동호호",
@@ -2092,6 +2139,22 @@
   "revenue": "9억 3,028만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WGxwMms2c280V2MyV3hMbUsrQ0doZz09"
  },
+ "s-4b30a87ed8": {
+  "address": "경기 광주시 곤지암읍 경충대로 732-37",
+  "business": "반도체검사장비(웨이퍼프로버) 제조",
+  "ceo": "김지석/유완식",
+  "checked": "2026-12-09",
+  "csn": "SWV1YTJzVlhVcmg5OUNaL250bFl0QT09",
+  "employees": "426명",
+  "form": "중견기업, 주식회사, 외부감사법인, 연구소, 병역특례 인증업체, 수출입 기업",
+  "founded": "2009년 6월 25일",
+  "group": "중견기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.semics.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "4,502억 9,713만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SWV1YTJzVlhVcmg5OUNaL250bFl0QT09"
+ },
  "s-4c03c33342": {
   "address": "경기 화성시 동탄구 동탄산단10길 45",
   "business": "반도체장비 제조,개발",
@@ -2667,6 +2730,22 @@
  },
  "s-b927ac84cf": {
   "checked": "2026-12-08"
+ },
+ "s-b95c492f2a": {
+  "address": "경기 화성시 만세구 양감면 토성로 594-7",
+  "business": "반도체장비 제조/무역",
+  "ceo": "박성재",
+  "checked": "2026-12-09",
+  "csn": "V1BOYzlTSG50dzRWYThuZks2Y09Sdz09",
+  "employees": "51명",
+  "form": "스타트업, 중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2008년 9월 4일",
+  "group": "중소기업",
+  "home_checked": "2026-12-09",
+  "homepage": "http://www.desol.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "278억 7,069만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1BOYzlTSG50dzRWYThuZks2Y09Sdz09"
  },
  "s-b9c22ba790": {
   "address": "경기 화성시 만세구 향남읍 발안공단로3길 2, 1동 1206호 (구문천리,다인블루빌)",
@@ -3400,6 +3479,17 @@
  },
  "w-cfadef3be7": {
   "checked": "2026-12-09"
+ },
+ "w-e3a049e140": {
+  "address": "충북 청주시 청원구 율봉로 142 아름빌딩 4층 410호",
+  "ceo": "손영준",
+  "checked": "2026-12-09",
+  "csn": "UUxIOU90VlJhQ1RRK1J4M3hEYzk3QT09",
+  "form": "중소기업, 주식회사",
+  "founded": "2021년 1월 1일",
+  "group": "중소기업",
+  "industry": "시설관리·경비·용역",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UUxIOU90VlJhQ1RRK1J4M3hEYzk3QT09"
  },
  "w-f619f1c6b7": {
   "address": "경기 김포시 태장로 755, 1동 605호 (장기동,김포한강신도시지타워지식산업센터)",

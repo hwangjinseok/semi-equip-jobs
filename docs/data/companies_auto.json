@@ -480,6 +480,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-b95c492f2a",
+  "name": "디이에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1BOYzlTSG50dzRWYThuZks2Y09Sdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-61638b9061",
   "name": "람다마이크로",
   "group": "",
@@ -598,6 +613,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-df08d88efa",
+  "name": "매봉엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MkliSmU0SVdZaUozcDIwRjVoRG5LUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-9ee040242b",
@@ -810,6 +840,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-c1a1eb14ab",
+  "name": "비에스티",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QVoxL1Z6U1VtSGtTOXBGeUFaYWFqQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-17b9f9a02b",
   "name": "비에스파트너",
   "group": "중소기업",
@@ -927,7 +972,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-e81db9ebef",
@@ -957,7 +1002,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-c5230c78da",
@@ -1665,6 +1710,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-4226afdbd7",
+  "name": "에스아이엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TVZvRXdqUHFvdk01QkRKVjhsODhDUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-a85567c181",
   "name": "에스알티",
   "group": "",
@@ -1885,6 +1945,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-09b68e11dd",
+  "name": "에이스트",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bDcrakdmOWFOd0s3NzVuY3diL3NEQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2460,6 +2535,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-640b6b0251",
+  "name": "우아하이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MzVROHJwU0p0WVhyYUgvYXBWMzZ6UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-219ad04a2c",
   "name": "우주이엔지",
   "group": "중소기업",
@@ -2820,6 +2910,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b17f3081eb",
+  "name": "인스프로",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bHZudGx4R0V6SXJJMXVoYUwyMDBydz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-23f9db906f",
   "name": "인텍코포레이션",
   "group": "중소기업",
@@ -3150,6 +3255,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d883babe68",
+  "name": "케이브이테크",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WXBKUm1mM2dpVUt4MmtFeXZtMHl1dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-f219a210db",
   "name": "케이에스맥",
   "group": "",
@@ -3253,6 +3373,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-987372e8e8",
+  "name": "코리아테크노",
+  "group": "기타",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 광주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZFVCVVJXYWZEZVkwSlJ5NmRRa3ZjUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-632237d213",
@@ -3478,6 +3613,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-9cf8626592",
+  "name": "태진엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UzNKV3RIODVXazY5QTJHRmhCcGhVUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-3596db28d3",
