@@ -285,6 +285,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-7904114c26",
+  "name": "대아엔터프라이즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "상품 종합 도매업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U1RFRzRYUTZLN0JEVFpsVlQ0L0Vmdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-f9edc4164d",
   "name": "대흥ENG",
   "group": "",
@@ -445,6 +460,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-b9b199db43",
+  "name": "드림솔",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MGdVbWVxK3grVW5CRUp5aWgzWk11Zz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -715,6 +745,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MkliSmU0SVdZaUozcDIwRjVoRG5LUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-d63330c4c0",
+  "name": "메가터치",
+  "group": "중소기업",
+  "type": "",
+  "business": "축전지 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ync3cEd5THphNFFoYm8zUVlkSnIzUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -1377,7 +1422,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eno1NHFKWTlvY29ycG90ZTJVUXZxUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-e6bc9d5a2c",
@@ -1485,6 +1530,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-140ed7a225",
+  "name": "쎄미엠",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4b30a87ed8",
   "name": "쎄믹스",
   "group": "중견기업",
@@ -1543,6 +1603,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-6afdabe682",
+  "name": "씨앤에스",
+  "group": "대기업",
+  "type": "",
+  "business": "응용 소프트웨어 개발 및 공급업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dS80d2oxSWovazQ5T2x2L0ljdXp6UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-7d57a32e96",
@@ -1722,7 +1797,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dXVtdzRxN3pXK3RZS3lqS04vRURtUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-8aaa8b4ddf",
@@ -2622,7 +2697,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-3bca88851f",
@@ -3165,6 +3240,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-acdff8d70c",
+  "name": "유니램",
+  "group": "기타",
+  "type": "",
+  "business": "전구 및 램프 제조업",
+  "site": "울산 울주군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ek5INC93cGJMemNEL05nZ0xWd0UxUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9b2138fa3a",
   "name": "유앤아이",
   "group": "기타",
@@ -3390,6 +3480,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-612490abb9",
+  "name": "이콘테스트",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VklPQ1pqd3pEVWIxaGtTMzNaN21FQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-8854ffc4e1",
   "name": "이큐글로벌",
   "group": "중견기업",
@@ -3580,6 +3685,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXRtblR1M1I2RkMzcFFnMFkyRkVldz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-fd9ab71074",
+  "name": "제이에스세미콘",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T3VxUThKR3dJYWhVcVZMREpKY08xZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true

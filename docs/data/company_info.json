@@ -480,6 +480,21 @@
   "revenue": "108억 6,344만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UG1GNnUwaEs1WGI3NGlXUEowc3d6Zz09"
  },
+ "j-0468850104": {
+  "address": "서울 서초구 명달로 118",
+  "business": "공조기，크린장비，특수냉동기,알미늄복합판넬,위생냉난방공조설비，철물공사,냉난방기，공기청정기，가정용전기기기,의료기기,연구기자재,실험동물기자재",
+  "ceo": "한상규/한혁희",
+  "checked": "2026-12-10",
+  "csn": "TEN1cmNvNExMbnlpd0ZSYlBic2djUT09",
+  "employees": "11명",
+  "form": "중소기업, 주식회사",
+  "founded": "1990년 3월 22일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.wooleeeng.co.kr",
+  "industry": "공기 조화장치 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TEN1cmNvNExMbnlpd0ZSYlBic2djUT09"
+ },
  "j-0512666ab9": {
   "address": "경기 안성시 원곡면 지문로 51-12",
   "business": "반도체,LCD장비,부품 제조",
@@ -2016,6 +2031,9 @@
   "revenue": "380억 2,989만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VktZdEh1cXdnQUdCMThNbkNZTkk0UT09"
  },
+ "s-140ed7a225": {
+  "checked": "2026-12-10"
+ },
  "s-14af92053e": {
   "address": "충남 아산시 탕정면 용머리길 16, 207호, 208호, 209호, 210호",
   "business": "전자·전기부품,반도체설비,이미용기기,전자·전기기기,스마트설비,낚시용품",
@@ -2602,6 +2620,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "1억 9,150만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M0pkTkxlc0N5djY2TUlwNjg2TVVGdz09"
+ },
+ "s-6afdabe682": {
+  "address": "경기 수원시 영통구 덕영대로1556번길 16, B동 14층 1405호 (영통동,영통디지털엠파이어)",
+  "business": "소프트웨어 개발,공급",
+  "ceo": "공영화",
+  "checked": "2026-12-10",
+  "csn": "dS80d2oxSWovazQ5T2x2L0ljdXp6UT09",
+  "employees": "563명",
+  "form": "1000대기업, 중소기업, 주식회사",
+  "founded": "2000년 6월 28일",
+  "group": "대기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.cnssoft.co.kr/",
+  "industry": "응용 소프트웨어 개발 및 공급업",
+  "revenue": "370억 6,238만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dS80d2oxSWovazQ5T2x2L0ljdXp6UT09"
  },
  "s-6f7c6b71b2": {
   "address": "경기 용인시 기흥구 지삼로107번길 68-1",
@@ -3438,6 +3472,22 @@
   "revenue": "76억 4,876만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K01tSjhwQ0xVRUp1QXg3Tm1LdXc1dz09"
  },
+ "s-d63330c4c0": {
+  "address": "충남 천안시 서북구 3공단2로 42",
+  "business": "배터리 핀,반도체 핀,ICT 핀 제조",
+  "ceo": "박진",
+  "checked": "2026-12-10",
+  "csn": "Ync3cEd5THphNFFoYm8zUVlkSnIzUT09",
+  "employees": "332명",
+  "form": "중소기업, 코스닥, 주식회사, 수출입 기업",
+  "founded": "2010년 9월 9일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.megatouch.co.kr",
+  "industry": "축전지 제조업",
+  "revenue": "432억 4,018만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ync3cEd5THphNFFoYm8zUVlkSnIzUT09"
+ },
  "s-d93c710f53": {
   "address": "대전 유성구 테크노2로 300",
   "business": "AMCs 모니터링 시스템,공정 프로세스 모니터링 시스템,TMS 제조",
@@ -4041,6 +4091,9 @@
  },
  "w-cfadef3be7": {
   "checked": "2026-12-09"
+ },
+ "w-d499dc0d4b": {
+  "checked": "2026-12-10"
  },
  "w-e3a049e140": {
   "address": "충북 청주시 청원구 율봉로 142 아름빌딩 4층 410호",
