@@ -75,6 +75,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3223aa6411",
+  "name": "거성에스디",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L2NQNWgvU3BZL3dhL2lNUzlhUndEQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-78fc41cfe6",
   "name": "고려엔지니어링",
   "group": "",
@@ -315,6 +330,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-8f2fbfda06",
+  "name": "더블유테크",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "경기도 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aFNyVEVpYkE2TkQ4bFB3ZmEyb2x3dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-f88dd19236",
   "name": "더셀",
   "group": "",
@@ -358,6 +388,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-0da7c56f69",
+  "name": "더진솔",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전기장비 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2oza3Z3SGdsdUV6RHpLV0M2RUJOdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-812b8fd959",
@@ -1560,6 +1605,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-84c907b8c2",
+  "name": "아이알에스씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dXVtdzRxN3pXK3RZS3lqS04vRURtUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8aaa8b4ddf",
   "name": "아이에스티이",
   "group": "중소기업",
@@ -1588,6 +1648,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-db0a623010",
+  "name": "아이엠에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "액정 표시장치 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SzBFYzlFLzR1WVFzNUNWdnpxb2F5dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-b0786bcae9",
@@ -1632,7 +1707,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-ed80e4df89",
@@ -1742,6 +1817,21 @@
  {
   "id": "s-fe1e04bc12",
   "name": "어플라이드엠디",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-f7306a270f",
+  "name": "에스-탑",
   "group": "기타",
   "type": "",
   "business": "",
@@ -2082,7 +2172,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bDcrakdmOWFOd0s3NzVuY3diL3NEQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-0cc665a425",
@@ -2895,6 +2985,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-915eadf216",
+  "name": "유에스테크",
+  "group": "기타",
+  "type": "",
+  "business": "기타제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MHh2Q2VkSzZaV2p6d1ZzSno3d0Jvdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-3293b52cf6",
   "name": "유한회사에스씨티",
   "group": "기타",
@@ -3205,6 +3310,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXRtblR1M1I2RkMzcFFnMFkyRkVldz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-d8c0f58da0",
+  "name": "제이에스솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업처리공정 제어장비 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cGNmOFNaOTZEeUo0SmZjQ2FZbE8wZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -3565,6 +3685,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bm9QV1ZubHlxL0pNdG1pb1A0K1ZXZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-7482b4f3ed",
+  "name": "코니스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UEE2dnd1anFFR3lMa3ZsS0M5R3BMUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -4513,6 +4648,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-9fb90bf5a2",
+  "name": "한울반도체",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 군포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T3JpcnRHZGpISzlTYjk5SXpaaVpMUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "w-90868cf5b1",

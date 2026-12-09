@@ -514,6 +514,9 @@
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K3pRQlM4ci96NE1sTnBXcXZleHRJUT09"
  },
+ "j-096f87d79a": {
+  "checked": "2026-12-10"
+ },
  "j-0aec56fa41": {
   "address": "충남 아산시 음봉면 스마트산단로 116 (산동리,아산스마트밸리)",
   "business": "반도체장비 제조/부동산 임대",
@@ -877,6 +880,18 @@
  },
  "j-7d57a32e96": {
   "checked": "2026-12-09"
+ },
+ "j-7f842d7f59": {
+  "address": "경기 화성시 만세구 양감면 은행나무로62번길 92-24",
+  "business": "반도체장비",
+  "ceo": "박형태",
+  "checked": "2026-12-10",
+  "csn": "VVgxWW1hbWJtdktBTUZXZGhxaFVhQT09",
+  "employees": "16명",
+  "founded": "2020년 9월 9일",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "14억 8,791만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VVgxWW1hbWJtdktBTUZXZGhxaFVhQT09"
  },
  "j-8556df77fb": {
   "address": "경기 안산시 단원구 별망로 453, 401호,402호,403호,404호 (목내동,광양프런티어밸리2 지식산업센터)",
@@ -2178,6 +2193,16 @@
   "revenue": "109억 2,326만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SVRnajRNYWJFS1I3ZzZHWGtSWUJJdz09"
  },
+ "s-3223aa6411": {
+  "checked": "2026-12-10",
+  "csn": "L2NQNWgvU3BZL3dhL2lNUzlhUndEQT09",
+  "employees": "28명",
+  "form": "중소기업, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.geosungsd.co.kr/",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L2NQNWgvU3BZL3dhL2lNUzlhUndEQT09"
+ },
  "s-32913c1e78": {
   "address": "경기 오산시 지곶중앙로 1-20",
   "business": "반도체,디스플레이부품,진공부대장비 제조,도소매,수리/무역",
@@ -2765,6 +2790,18 @@
   "founded": "2012년 8월 9일",
   "industry": "반도체·광학·LCD",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Nk5Scis0QW9ydUMrSkcrelpZQzYrZz09"
+ },
+ "s-9774e56c01": {
+  "address": "경기 화성시 동탄구 동탄순환대로 878, 1001호 (영천동,동탄아이티타워)",
+  "business": "반도체 및 디스플레이 설비제조.설비부품 제조업",
+  "ceo": "이수형",
+  "checked": "2026-12-10",
+  "csn": "TUpOSm55eWFwZGpKdFdoT3lBeTJ3UT09",
+  "employees": "9명",
+  "founded": "2019년 1월 22일",
+  "industry": "주형 및 금형 제조업",
+  "revenue": "22억 6,186만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TUpOSm55eWFwZGpKdFdoT3lBeTJ3UT09"
  },
  "s-9a5d6edc71": {
   "address": "경기 용인시 기흥구 중부대로 184, 에이동 비204호, 102호, 103호, 104호, 105호, 2405호, 2406호",
@@ -3428,6 +3465,9 @@
   "revenue": "149억 2,060만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WHVySVZPYm1ZYU9ldDFCeUlUTnBvZz09"
  },
+ "s-f7306a270f": {
+  "checked": "2026-12-10"
+ },
  "screen": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 51-9, 2층 (영천동,엠타워)",
   "business": "전자,전기기기 도소매,무역,점검,보수",
@@ -3764,6 +3804,9 @@
   "checked": "2026-12-09"
  },
  "w-c5dcc284fd": {
+  "checked": "2026-12-10"
+ },
+ "w-c81754006f": {
   "checked": "2026-12-10"
  },
  "w-cfadef3be7": {
