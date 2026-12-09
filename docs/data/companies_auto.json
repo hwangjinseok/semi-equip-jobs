@@ -255,6 +255,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-435b6f40bc",
+  "name": "나유타",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-efae89fa92",
   "name": "나이스플라즈마",
   "group": "",
@@ -1155,6 +1170,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b0a47a10dc",
+  "name": "브이에이티",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZVBMLzJIOWZrTm1QNmhhOHJCc2JNZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-34ccead6dc",
   "name": "브이원텍",
   "group": "",
@@ -1570,6 +1600,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-b81d1578a3",
+  "name": "세움이앤씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MkZhQlJRNGFLRmlnQkdFWU5taVdrQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -5685,6 +5730,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-e7b6b0b148",
+  "name": "티원시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VDIzaGZIazYzWWVWVHIrcWtUWG11QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-fea84f96dc",
   "name": "티이엠씨씨엔에스",
   "group": "",
@@ -5880,6 +5940,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-e6b5dcdb4d",
+  "name": "플랜",
+  "group": "기타",
+  "type": "",
+  "business": "전기·전자·제어",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MmRzUWNUTEF4R0JoT3ppTkc4R3QzZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-3843bbf8d5",
   "name": "피알티",
   "group": "",
@@ -5968,6 +6043,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-28b38a0a8f",
+  "name": "피엔피",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0RwVllkQ2dsWS9GWGwzSlpOVlFZdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-e36e532386",
@@ -6223,6 +6313,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-8c7512f72f",
+  "name": "홍해산업",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TW1xOVlUYUNwRWU0b20wQlI0Tk0vdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-6a0d829ca5",

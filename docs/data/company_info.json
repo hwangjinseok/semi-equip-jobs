@@ -2417,6 +2417,18 @@
   "revenue": "47억 5,692만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dDNpSDJ3bXlSRHorcDVsdG1iTGtrQT09"
  },
+ "s-29446a7ed1": {
+  "address": "서울 구로구 디지털로31길 38-21, 1005호 , 1006호 (구로동,이앤씨벤쳐드림타워3차)",
+  "business": "전자부품컴퓨터주변기기",
+  "ceo": "김광렬",
+  "checked": "2026-12-10",
+  "csn": "bkUreTJUWEZPQWczUWZXTGY3RCtBdz09",
+  "employees": "39명",
+  "founded": "1987년 9월 2일",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "60억 6,088만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkUreTJUWEZPQWczUWZXTGY3RCtBdz09"
+ },
  "s-2af337749b": {
   "address": "경기 용인시 기흥구 흥덕중앙로 120, 6층 (영덕동,흥덕유타워)",
   "business": "LCD제조장비,반도체설비,초기세정기 제조,도매,수출",
@@ -2485,6 +2497,14 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "2억 4,384만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RnZ1NUppam9JZkZLQmlKQ0V0aVMvUT09"
+ },
+ "s-308ca809e0": {
+  "address": "충남 천안시 서북구 백석공단5길 6",
+  "ceo": "박준구",
+  "checked": "2026-12-10",
+  "csn": "a0NuVGU5Zjh6MXc3aENZQWc1cTRXQT09",
+  "industry": "기계·설비·자동차",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a0NuVGU5Zjh6MXc3aENZQWc1cTRXQT09"
  },
  "s-3223aa6411": {
   "checked": "2026-12-10",
@@ -3095,6 +3115,18 @@
   "industry": "그 외 기타 특수목적용 기계 제조업",
   "revenue": "121억 1,080만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NHVXMkczaFBlTUVqUklycEdCbHBZQT09"
+ },
+ "s-75ea809e86": {
+  "address": "충남 천안시 서북구 직산읍 신갈1길 53-22",
+  "business": "반도체생산설비부품",
+  "ceo": "김영진",
+  "checked": "2026-12-10",
+  "csn": "ZUJRWjhHOTNISkhGYmN5Vjc4T2dsdz09",
+  "employees": "191명",
+  "founded": "2021년 3월 9일",
+  "industry": "전자기 측정, 시험 및 분석기구 제조업",
+  "revenue": "62억 3,961만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZUJRWjhHOTNISkhGYmN5Vjc4T2dsdz09"
  },
  "s-7691fb9aee": {
   "address": "경기 화성시 동탄구 삼성1로 160, 401호",
@@ -4038,6 +4070,23 @@
   "revenue": "70억 918만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NnVQMkQzeTNwL2NxVEZBcFhhQms1UT09"
  },
+ "s-d4b55ef3be": {
+  "address": "충남 아산시 탕정면 용머리길 40, 720호 (아산탕정유니콘101 지식산업센터)",
+  "business": "자동화 장비",
+  "ceo": "유정인",
+  "checked": "2026-12-10",
+  "csn": "cU80Q2J0TGU2MkhPbDkxRERFSkJHdz09",
+  "employees": "49명",
+  "form": "중소기업, 주식회사",
+  "founded": "2018년 1월 23일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "HTTPError",
+  "homepage": "http://www.eroomcontrol.co.kr",
+  "industry": "산업처리공정 제어장비 제조업",
+  "revenue": "33억 1,114만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cU80Q2J0TGU2MkhPbDkxRERFSkJHdz09"
+ },
  "s-d50029fa03": {
   "address": "충남 천안시 서북구 성거읍 망향로 903-5",
   "business": "포토마스크,신재생에너지 제조",
@@ -4310,6 +4359,20 @@
   "home_error": "robots",
   "homepage": "http://www.visionsmi.com",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Skh5N1B0U3VsbXgrMHljdUltMVgyUT09"
+ },
+ "s-eac71b9c6c": {
+  "address": "경기 평택시 오성면 교포3길 71",
+  "business": "반도체 제조용 기계,기계설비,가스공사,배관설비공사,가스시설공사,비파괴 검사",
+  "ceo": "임종길",
+  "checked": "2026-12-10",
+  "csn": "bkpaK1piMTZHM2JOcm42d091TjdWdz09",
+  "employees": "16명",
+  "form": "중소기업, 주식회사, 연구소, 병역특례 인증업체",
+  "founded": "2021년 8월 31일",
+  "group": "중소기업",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "16억 5,254만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkpaK1piMTZHM2JOcm42d091TjdWdz09"
  },
  "s-eafb47e6d4": {
   "address": "경기 군포시 군포첨단산업2로 81",
@@ -4758,6 +4821,18 @@
   "revenue": "57억 4,776만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SXVEVFp6LzkvclpGVVQ1alp5SDd3dz09"
  },
+ "w-18d7de45c4": {
+  "address": "경기 화성시 만세구 향남읍 발안공단로 92-45, 2동",
+  "business": "반도체장비",
+  "ceo": "김준규",
+  "checked": "2026-12-10",
+  "csn": "UkpxM3lXTGpwNmFuVk40aGZwYm9OQT09",
+  "employees": "14명",
+  "founded": "2021년 11월 10일",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "23억 2,879만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UkpxM3lXTGpwNmFuVk40aGZwYm9OQT09"
+ },
  "w-2867555e7d": {
   "address": "충남 아산시 둔포면 봉신로 258-54",
   "business": "공조기，크린장비，덕트외,기계설비공사,리니어가이드및 볼스크류외,비주거용 건물 임대업",
@@ -4881,6 +4956,16 @@
  },
  "w-d499dc0d4b": {
   "checked": "2026-12-10"
+ },
+ "w-da89432ca4": {
+  "address": "경기 부천시 오정구 오정로 27-26",
+  "business": "전자부품 제조",
+  "ceo": "배대직",
+  "checked": "2026-12-10",
+  "csn": "NVRCSkZwNW1vV0ZpVDF3NHhYOUh1QT09",
+  "industry": "그 외 기타 전자부품 제조업",
+  "revenue": "7억 1,811만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NVRCSkZwNW1vV0ZpVDF3NHhYOUh1QT09"
  },
  "w-e3a049e140": {
   "address": "충북 청주시 청원구 율봉로 142 아름빌딩 4층 410호",
