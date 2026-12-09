@@ -1575,6 +1575,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-66e8c8027c",
+  "name": "인스프로",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-23f9db906f",
   "name": "인텍코포레이션",
   "group": "중소기업",
