@@ -3024,6 +3024,21 @@
   "revenue": "60억 6,088만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkUreTJUWEZPQWczUWZXTGY3RCtBdz09"
  },
+ "s-2a06c7be11": {
+  "address": "충남 아산시 음봉면 스마트산단로 91",
+  "business": "기계 제조,도소매",
+  "ceo": "윤진국",
+  "checked": "2026-12-11",
+  "csn": "eDVWaElsTGhlVnNrS0VOYjFKNjV0Zz09",
+  "form": "중소기업, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2012년 1월 27일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.ets1.co.kr",
+  "industry": "그 외 기타 특수목적용 기계 제조업",
+  "revenue": "738억 2,154만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eDVWaElsTGhlVnNrS0VOYjFKNjV0Zz09"
+ },
  "s-2af337749b": {
   "address": "경기 용인시 기흥구 흥덕중앙로 120, 6층 (영덕동,흥덕유타워)",
   "business": "LCD제조장비,반도체설비,초기세정기 제조,도매,수출",
@@ -3270,6 +3285,17 @@
   "industry": "산업용 냉장 및 냉동 장비 제조업",
   "revenue": "6억 6,134만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N1JacmlENmVhODJMSm1yZDZmN3MzUT09"
+ },
+ "s-381829787c": {
+  "address": "경기 오산시 오산로 33, 상가동 3층 303호 (갈곶동,화남아파트)",
+  "ceo": "신완식",
+  "checked": "2026-12-11",
+  "csn": "Uy9zN3YvbWlVT25uWi9XZllrS1JhUT09",
+  "form": "중소기업, 주식회사",
+  "founded": "2020년 1월 6일",
+  "group": "중소기업",
+  "industry": "그 외 자동차용 신품 부품 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Uy9zN3YvbWlVT25uWi9XZllrS1JhUT09"
  },
  "s-387f5c581a": {
   "address": "경기 안성시 대덕면 만세로 274",
@@ -4124,6 +4150,23 @@
   "revenue": "5,170억 9,587만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZnpGWTVJbURFRkdxTk5LbmpPNklhQT09"
  },
+ "s-65e56eca44": {
+  "address": "충남 천안시 서북구 직산읍 부송로 165-23",
+  "business": "반도체장비,엘시디장비 제조/철골구조물공사,건물용기계장비설치공사/부동산 임대",
+  "ceo": "이기현",
+  "checked": "2026-12-11",
+  "csn": "UGpCRmhXeGx3K3FUb1hmb1FtL1JpZz09",
+  "employees": "543명",
+  "form": "1000대기업, 중소기업, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2011년 3월 25일",
+  "group": "대기업",
+  "home_checked": "2026-12-11",
+  "home_error": "HTTPError",
+  "homepage": "https://www.gsiauto.com/",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "1,172억 5,399만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UGpCRmhXeGx3K3FUb1hmb1FtL1JpZz09"
+ },
  "s-68ac628b90": {
   "address": "충남 천안시 서북구 직산읍 부송로 144",
   "business": "반도체 자동화장비",
@@ -4203,6 +4246,9 @@
   "industry": "응용 소프트웨어 개발 및 공급업",
   "revenue": "370억 6,238만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dS80d2oxSWovazQ5T2x2L0ljdXp6UT09"
+ },
+ "s-6c1fe29ce2": {
+  "checked": "2026-12-11"
  },
  "s-6c4ca53a62": {
   "address": "서울 서초구 마방로10길 5",
@@ -5633,6 +5679,22 @@
   "revenue": "101억 6,459만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N0x5SVl3T1JPNHZpNm9QWEY2eThrZz09"
  },
+ "s-beb1eb6c33": {
+  "address": "서울 성동구 연무장길 89, 2층 202호",
+  "business": "비금속 광물제품 제조업,위생용 및 산업용 도자기 제조업,내화, 비내화 요업제품 제조업,고순도 세라믹스 정밀가공,반도체 및 관련 장비 부품 제조업,기타 공학",
+  "ceo": "조신후",
+  "checked": "2026-12-11",
+  "csn": "WFBMV2tvNGdwZllPTGFObVhoMmJyQT09",
+  "employees": "29명",
+  "form": "중소기업, 주식회사",
+  "founded": "2023년 6월 21일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.madde.co.kr",
+  "industry": "그 외 기타 분류 안된 비금속 광물제품 제조업",
+  "revenue": "5,783만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WFBMV2tvNGdwZllPTGFObVhoMmJyQT09"
+ },
  "s-c02a454675": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 20, 513호 (영천동,삼성테크노타워)",
   "business": "산업용 로봇,전기용 기계장비 및 관련 기자재 도매업,수송용 기계 및 장비 도매업,의료, 정밀 및 과학기기 도매업,기타 산업용 기계 및 장비 도,건물 및 토목엔",
@@ -6502,6 +6564,26 @@
   "industry": "전기·전자·제어",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dzhYeCtqRFFRMW9jOHBDV2NYbXFwZz09"
  },
+ "s-e57bc0181c": {
+  "address": "경기 평택시 진위면 마산11로 1",
+  "business": "반도체장비(부품) 제조,도소매,무역",
+  "ceo": "정진성",
+  "certs": [
+   "COSMOS"
+  ],
+  "checked": "2026-12-11",
+  "csn": "OEQwTjFuRS9aT3F5TndUaEdoWUZoUT09",
+  "desc": "극저온 냉각기술 전문기업 - 사업분야 : 초전도/양자컴퓨터, 의료/바이오, 방산/우주항공, 환경/수소에너지등",
+  "employees": "44명",
+  "form": "중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2020년 8월 14일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://cryohi.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "33억 4,477만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OEQwTjFuRS9aT3F5TndUaEdoWUZoUT09"
+ },
  "s-e5ac289c15": {
   "address": "경기 화성시 만세구 장안면 장안공단1길 37",
   "business": "산업용 기초화학물(도금약품) 제조,도매,오퍼",
@@ -6615,6 +6697,21 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "16억 5,254만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkpaK1piMTZHM2JOcm42d091TjdWdz09"
+ },
+ "s-ead6980794": {
+  "address": "경북 구미시 4공단로7길 53-77",
+  "business": "반도체용 장비재료(실리콘,쿼츠,알루미나 등) 제조,무역",
+  "ceo": "배종식",
+  "checked": "2026-12-11",
+  "csn": "b0hQNHVKWmJtbW5idTlacWtyRWlZdz09",
+  "employees": "468명",
+  "form": "중견기업, 코스닥, 주식회사, 외부감사법인, 연구소, 병역특례 인증업체, 수출입 기업",
+  "founded": "2000년 1월 17일",
+  "group": "중견기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.worldexint.com",
+  "industry": "그 외 기타 전자부품 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b0hQNHVKWmJtbW5idTlacWtyRWlZdz09"
  },
  "s-eafb47e6d4": {
   "address": "경기 군포시 군포첨단산업2로 81",
@@ -7472,6 +7569,20 @@
  },
  "w-c81754006f": {
   "checked": "2026-12-10"
+ },
+ "w-cbb05b0ae0": {
+  "address": "경기 화성시 효행구 봉담읍 모세골길 2-7",
+  "business": "전자관",
+  "ceo": "조을권",
+  "checked": "2026-12-11",
+  "csn": "Q25PYWxMbXowd20wcjEvOUI0NVdKdz09",
+  "employees": "28명",
+  "founded": "1994년 9월 7일",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.poongwontech.com",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "43억 5,531만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q25PYWxMbXowd20wcjEvOUI0NVdKdz09"
  },
  "w-cfadef3be7": {
   "checked": "2026-12-09"

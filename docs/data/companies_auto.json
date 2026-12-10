@@ -27,7 +27,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VjJ0NzEzU0ttSGxLNGZRTlk1YUNZdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-227f82766d",
@@ -1405,6 +1405,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MkliSmU0SVdZaUozcDIwRjVoRG5LUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-beb1eb6c33",
+  "name": "매이드",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 비금속 광물제품 제조업",
+  "site": "서울 성동구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WFBMV2tvNGdwZllPTGFObVhoMmJyQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -3490,6 +3505,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUowOGtsSjNvQ0hKeUQ1SU9sR1dzZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-6c1fe29ce2",
+  "name": "어펙션",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -5595,6 +5625,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-ead6980794",
+  "name": "월덱스",
+  "group": "중견기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b0hQNHVKWmJtbW5idTlacWtyRWlZdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-41a6436509",
   "name": "웰머",
   "group": "",
@@ -6300,6 +6345,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-2a06c7be11",
+  "name": "이티에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eDVWaElsTGhlVnNrS0VOYjFKNjV0Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-6e68717fdb",
   "name": "이화컴퍼니",
   "group": "",
@@ -6853,6 +6913,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-65e56eca44",
+  "name": "지에스아이오토메이션",
+  "group": "대기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UGpCRmhXeGx3K3FUb1hmb1FtL1JpZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-a2fbb54d01",
@@ -9133,5 +9208,20 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-687a7a4b4b",
+  "name": "힐티코리아",
+  "group": "중견기업",
+  "type": "",
+  "business": "건설ㆍ광업용 기계 및 장비 도매업",
+  "site": "서울 송파구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R2ZrS2VRQzdrdlQ2eU9OenNuak1EQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  }
 ]
