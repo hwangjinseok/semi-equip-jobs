@@ -450,6 +450,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d0255e001a",
+  "name": "다이이치코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 트럭 및 적재기 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RnBlKytOSTNSaHVxdHZXSXBHSExBZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d270596c88",
   "name": "다코",
   "group": "기타",
@@ -910,6 +925,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-10dde5c511",
+  "name": "람다마이크로",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TC9kWlNBd2lmaTFwNkg2emlsc1hudz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -2250,6 +2280,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-09cfcebfb9",
+  "name": "시스윈로보틱스",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 로봇 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YkRjZzU4bWpKZWJncnpkQXZUWFNOZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cdcbcd458d",
   "name": "시아토",
   "group": "중소기업",
@@ -2505,6 +2550,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-75e389caea",
+  "name": "씨에스티컴퍼니",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VXlkM1JqeWw2bTI3cEtQczQ2WWczZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f5bda3b4fd",
   "name": "씨에스피",
   "group": "중소기업",
@@ -2608,6 +2668,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-32cd644413",
+  "name": "아론케이",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MTJqMFJ1QkkyN1FSRjVya3MrSVN5dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-5b3010a81c",
@@ -2985,6 +3060,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-1d7331bc51",
+  "name": "에드파",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VldROWdPSjlnL0V5SWxFdnFDdTN3QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b1ebd61f87",
   "name": "에버텍",
   "group": "중소기업",
@@ -3270,6 +3360,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f2015e37f3",
+  "name": "에스에프이",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z3NPUGlkVjQ4bnRWeTV6SnpKbDk2UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-c5dcc284fd",
   "name": "에스에프인촌",
   "group": "",
@@ -3437,6 +3542,21 @@
  {
   "id": "s-54a88f052d",
   "name": "에스피티",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-7514714f9d",
+  "name": "에이디시랩",
   "group": "기타",
   "type": "",
   "business": "",
@@ -4005,6 +4125,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-353eb91b8c",
+  "name": "엔브이에스",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f1316000ab",
   "name": "엔에스케이",
   "group": "기타",
@@ -4303,6 +4438,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-4c94a09345",
+  "name": "엠파인테크놀로지한국",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Vnd0dVpwN3YyYnZ3MkdYMkVHb1dQQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-b69bb687b4",
@@ -5127,7 +5277,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cStudWlYajZBZDRvNzJuTGxnODhTUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-7d2b0262e8",
