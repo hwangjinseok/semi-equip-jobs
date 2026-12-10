@@ -615,6 +615,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-b0094778d8",
+  "name": "대양테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-f9edc4164d",
   "name": "대흥ENG",
   "group": "",
@@ -2112,7 +2127,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aFpYZnNPSlBpU2ZDMTNXcHg3WWNkQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-ce08fe2cfc",
@@ -4900,6 +4915,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VVhXUW0zdzgwWHNrVDcvN200czlyQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-12ad5eac6b",
+  "name": "엠원테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
