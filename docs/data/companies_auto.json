@@ -1050,6 +1050,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-3a01a30cb3",
+  "name": "라온솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "응용 소프트웨어 개발 및 공급업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VlN2b0I3ZUVQRmN6bEcwMVQ3aXBUZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-5c6d655145",
   "name": "라이팩",
   "group": "중소기업",
@@ -3355,6 +3370,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-41d7c00a08",
+  "name": "애니캐스팅",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "서울 강서구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WkxhS1BoMEMzNFA2RUJmbTVLK2JYdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -6540,6 +6570,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-381829787c",
+  "name": "제일넷",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 자동차용 신품 부품 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Uy9zN3YvbWlVT25uWi9XZllrS1JhUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-446abb4a2c",
   "name": "제타",
   "group": "중소기업",
@@ -7752,7 +7797,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dytaQUFLTXVlQTFvek9JQ0J2OWtHUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-842b9e64e3",
@@ -8022,7 +8067,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K09TVHl2Y0tQQVhqcmZtRTErc2I1Zz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-fd76f87506",
@@ -8082,7 +8127,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N1R5YzgwMlhoelJha2JoTXVSSUZjdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-3f15260ce2",
@@ -8685,6 +8730,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-3da94b40c1",
+  "name": "한신",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NnRMTTNZcG9zWXlQTEhPdkVsY1ZHZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-5856e40007",
   "name": "한양티에스",
   "group": "",
@@ -8728,6 +8788,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-f392126bd8",
+  "name": "한조",
+  "group": "중소기업",
+  "type": "",
+  "business": "구조용 금속 판제품 및 공작물 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1ZpV1pIS0hSd0dGcU9FcFhHVkRCdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-3389d62a67",
