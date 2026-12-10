@@ -2258,6 +2258,18 @@
   "revenue": "28억 3,033만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dEx2cW5PYldwMVQ5UXNubHJpSGFRUT09"
  },
+ "s-045465899c": {
+  "address": "전북 익산시 삼기면 산단오룡길 126-45",
+  "business": "화공약품,화학제품 제조,도소매",
+  "ceo": "박정우",
+  "checked": "2026-12-11",
+  "csn": "WWZPTmFFeXMyMW5pVi9vOUtYL1pYUT09",
+  "employees": "31명",
+  "founded": "2020년 7월 8일",
+  "industry": "기타 기초 무기 화학물질 제조업",
+  "revenue": "252억 3,413만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WWZPTmFFeXMyMW5pVi9vOUtYL1pYUT09"
+ },
  "s-04cb4c6516": {
   "address": "경기 평택시 진위면 마산12로 23",
   "business": "반도체제조장비,액정디스플레이 제조",
@@ -2274,6 +2286,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "245억 8,651만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OHJWd1Y1aUN1REYxSy9PUUQ1V1l3Zz09"
+ },
+ "s-05a2218b34": {
+  "address": "경기 평택시 진위면 마산9로 100",
+  "business": "디스플레이 제조용 기계 제조업",
+  "ceo": "이준호",
+  "checked": "2026-12-11",
+  "csn": "VGZ0TjFRU01iUEJvK1JEZk5uTTZ3Zz09",
+  "employees": "43명",
+  "form": "중소기업, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2016년 11월 18일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "home_error": "robots",
+  "homepage": "http://www.huvio.co.kr",
+  "industry": "디스플레이 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VGZ0TjFRU01iUEJvK1JEZk5uTTZ3Zz09"
  },
  "s-0742c7e2b9": {
   "address": "경기 용인시 처인구 유림로 165-22",
@@ -4335,6 +4363,23 @@
   "revenue": "1,172억 5,399만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UGpCRmhXeGx3K3FUb1hmb1FtL1JpZz09"
  },
+ "s-687a7a4b4b": {
+  "address": "서울 송파구 법원로11길 12, 7층 (문정동,한양타워)",
+  "business": "광업용기계장비(타정공구,함머드릴,브레이커,다이아몬드코아천공기) 도소매",
+  "ceo": "홍윤표",
+  "checked": "2026-12-11",
+  "csn": "R2ZrS2VRQzdrdlQ2eU9OenNuak1EQT09",
+  "desc": "힐티, 힐티코리아, 힐티 홈페이지",
+  "employees": "250명",
+  "form": "중견기업, 외국인 투자기업, 외부감사법인, 수출입 기업",
+  "founded": "1986년 7월 10일",
+  "group": "중견기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.hilti.co.kr",
+  "industry": "건설ㆍ광업용 기계 및 장비 도매업",
+  "revenue": "1,111억 6,619만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R2ZrS2VRQzdrdlQ2eU9OenNuak1EQT09"
+ },
  "s-68ac628b90": {
   "address": "충남 천안시 서북구 직산읍 부송로 144",
   "business": "반도체 자동화장비",
@@ -4821,6 +4866,16 @@
   "industry": "응용 소프트웨어 개발 및 공급업",
   "revenue": "55억 7,743만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=THJ0RXVkVFdGQjBFbnFSMGRkR1BMZz09"
+ },
+ "s-81b12d692c": {
+  "address": "경기 오산시 경기대로761번길 30 지식산업센터",
+  "ceo": "조건상",
+  "checked": "2026-12-11",
+  "csn": "L01DUHcyc2IrQjNhMTFpNmF2eksxZz09",
+  "employees": "3명",
+  "founded": "2026년 6월 16일",
+  "industry": "환경·설비",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L01DUHcyc2IrQjNhMTFpNmF2eksxZz09"
  },
  "s-81b3ddc1b9": {
   "address": "경기 수원시 권선구 산업로155번길 139",
@@ -7855,6 +7910,17 @@
   "industry": "산업용 로봇 제조업",
   "revenue": "10억 6,100만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MHZNNUZYMjc0dDVmQjA3VG5iWmF1dz09"
+ },
+ "w-90868cf5b1": {
+  "address": "경기 평택시 지제2길 17-4, 나동",
+  "business": "정보통신공사,전기공사,소방공사/전기,소방자재,통신기기,자재 도소매",
+  "ceo": "오홍표",
+  "checked": "2026-12-11",
+  "csn": "N2NCZWE0ekFUWFVKTWhBWlVFRHlMdz09",
+  "employees": "14명",
+  "founded": "2023년 7월 13일",
+  "industry": "일반 통신 공사업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2NCZWE0ekFUWFVKTWhBWlVFRHlMdz09"
  },
  "w-9605fc90f1": {
   "checked": "2026-12-10"

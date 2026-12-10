@@ -4590,6 +4590,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-045465899c",
+  "name": "에이치에스머티리얼즈",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 기초 무기 화학물질 제조업",
+  "site": "전북 익산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WWZPTmFFeXMyMW5pVi9vOUtYL1pYUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cd5e6f4426",
   "name": "에이치에스세이프티",
   "group": "중소기업",
@@ -9237,7 +9252,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1ZpV1pIS0hSd0dGcU9FcFhHVkRCdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-3389d62a67",
