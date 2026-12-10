@@ -3349,6 +3349,22 @@
   "revenue": "71억 763만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MTJqMFJ1QkkyN1FSRjVya3MrSVN5dz09"
  },
+ "s-3389d62a67": {
+  "address": "충남 천안시 동남구 풍세면 풍세산단로 199",
+  "business": "반도체제조용기계장비,전자부품,에너지저장장치(ESS)개발,전기공급,전기제어장치 제조/무역/비주거용건물 임대,부동산 개발,재개발,재건축,분양대행,개발대행/컴",
+  "ceo": "최성진",
+  "checked": "2026-12-11",
+  "csn": "dWxkTzVBdHg1UDZoNGJBOGtrdHhFdz09",
+  "employees": "203명",
+  "form": "스타트업, 중소기업, 주식회사, 연구소",
+  "founded": "2010년 8월 6일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.hanjoohitech.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "430억 2,469만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dWxkTzVBdHg1UDZoNGJBOGtrdHhFdz09"
+ },
  "s-34abcb5006": {
   "address": "경기 부천시 원미구 수도로 90",
   "business": "엔지니어링",
@@ -7291,6 +7307,21 @@
   "csn": "SmJYWVBWemFDWGxENDdBR0lyT3dtQT09",
   "industry": "전기·전자·제어",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SmJYWVBWemFDWGxENDdBR0lyT3dtQT09"
+ },
+ "s-f392126bd8": {
+  "address": "충남 천안시 서북구 백석공단1로 94",
+  "business": "정밀판금,반도체장비부품,냉동기기,2차전지장비 제조",
+  "ceo": "이동춘/이승환",
+  "checked": "2026-12-11",
+  "csn": "d1ZpV1pIS0hSd0dGcU9FcFhHVkRCdz09",
+  "employees": "63명",
+  "founded": "1999년 8월 5일",
+  "home_checked": "2026-12-11",
+  "home_error": "HTTPError",
+  "homepage": "http://www.hanzo.co.kr",
+  "industry": "구조용 금속 판제품 및 공작물 제조업",
+  "revenue": "98억 7,807만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1ZpV1pIS0hSd0dGcU9FcFhHVkRCdz09"
  },
  "s-f5541454b4": {
   "address": "대전 유성구 테크노1로 62-7",
