@@ -1560,6 +1560,16 @@
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=STFyR2o5c0J6M1RwbFlJcXZhRnJVUT09"
  },
+ "j-f219a210db": {
+  "address": "경기 화성시 동탄구 동탄산단7길 14",
+  "ceo": "김재규",
+  "checked": "2026-12-10",
+  "csn": "dUlhUythRThFQjd5YXJGU0hCQ3Uvdz09",
+  "employees": "6명",
+  "founded": "2020년 5월 19일",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dUlhUythRThFQjd5YXJGU0hCQ3Uvdz09"
+ },
  "j-f5351e028c": {
   "checked": "2026-12-10"
  },
@@ -2571,6 +2581,22 @@
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "revenue": "79억 8,517만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S3RZZHUyN2dqcFdjMmtrQWlVeW5KUT09"
+ },
+ "s-204e344e85": {
+  "address": "충북 청주시 흥덕구 고락로40번길 43",
+  "business": "반도체장비,반도체장비,부품,무역,비주거용 건물 임대업,반도체장비수리",
+  "ceo": "손장선",
+  "checked": "2026-12-10",
+  "csn": "NzFJUmoxeU5nYWxLVlZzclViN1Q5dz09",
+  "employees": "13명",
+  "form": "중소기업, 주식회사",
+  "founded": "2001년 11월 2일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.ksmworld.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "21억 5,483만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NzFJUmoxeU5nYWxLVlZzclViN1Q5dz09"
  },
  "s-208b2356ae": {
   "address": "경기 의정부시 산단로98번길 24",
@@ -3808,6 +3834,20 @@
   "revenue": "370억 6,238만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dS80d2oxSWovazQ5T2x2L0ljdXp6UT09"
  },
+ "s-6c4ca53a62": {
+  "address": "서울 서초구 마방로10길 5",
+  "business": "반도체 제조",
+  "ceo": "배석홍",
+  "checked": "2026-12-10",
+  "csn": "dUd6aTltb0VHbDBrVzllNURmZU0rZz09",
+  "form": "1000대기업, 중견기업, 코스피",
+  "founded": "2006년 9월 11일",
+  "group": "대기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.kec.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dUd6aTltb0VHbDBrVzllNURmZU0rZz09"
+ },
  "s-6f7c6b71b2": {
   "address": "경기 용인시 기흥구 지삼로107번길 68-1",
   "business": "반도체장비,전자기기,화합물및화학제품,반도체부품 제조/수출입,무역/부동산 임대/장비수리",
@@ -3905,6 +3945,20 @@
   "industry": "기기용 자동측정 및 제어장치 제조업",
   "revenue": "24억 2,229만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2RXbit0WGpIbi9LQkphTlpKcEdzQT09"
+ },
+ "s-7482b4f3ed": {
+  "address": "경기 화성시 동탄구 동탄산단6길 15-23, 본관 3층",
+  "business": "반도체장비,계측기,반도체소재,부품,첨단장비 제조",
+  "ceo": "최종립",
+  "checked": "2026-12-10",
+  "csn": "UEE2dnd1anFFR3lMa3ZsS0M5R3BMUT09",
+  "employees": "3명",
+  "founded": "2024년 10월 23일",
+  "home_checked": "2026-12-10",
+  "home_error": "URLError",
+  "homepage": "https://www.konis.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UEE2dnd1anFFR3lMa3ZsS0M5R3BMUT09"
  },
  "s-7514714f9d": {
   "checked": "2026-12-10"
@@ -4390,6 +4444,20 @@
   "revenue": "22억 6,186만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TUpOSm55eWFwZGpKdFdoT3lBeTJ3UT09"
  },
+ "s-99338bc02d": {
+  "address": "경기 안산시 단원구 별망로128번길 34",
+  "business": "산업용 로봇 제조업,디스플레이 제조용 기계 제조업,기타 전자부품 제조장비 제조업,기계 및 장비 무역 수출,전자상거래 소매업,비주거용 건물 임대업",
+  "ceo": "김광석",
+  "checked": "2026-12-10",
+  "csn": "eUJlK2FPZWR6R1J4RjhKZVFRaGVqQT09",
+  "employees": "21명",
+  "form": "중소기업, 주식회사, 연구소, 수출입 기업",
+  "founded": "2022년 5월 30일",
+  "group": "중소기업",
+  "industry": "산업용 로봇 제조업",
+  "revenue": "39억 6,034만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUJlK2FPZWR6R1J4RjhKZVFRaGVqQT09"
+ },
  "s-9a5d6edc71": {
   "address": "경기 용인시 기흥구 중부대로 184, 에이동 비204호, 102호, 103호, 104호, 105호, 2405호, 2406호",
   "business": "반도체메모리검사장비 제조,판매/소프트웨어 개발,전자관련설비 연구개발,전자 엔지니어링",
@@ -4521,6 +4589,23 @@
   "industry": "의료기기 도매업",
   "revenue": "55억 3,429만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VnRrWFIwb3djK3JUU1prdUpzMTVhZz09"
+ },
+ "s-a1db260e70": {
+  "address": "경기 안성시 원곡면 지문로 203-50",
+  "business": "전자부품 제조",
+  "ceo": "윤정민",
+  "checked": "2026-12-10",
+  "csn": "SzgzR0U0WlFXMnc4ZVk0Mm1scFIvZz09",
+  "desc": "㈜코닉스는 파인 세라믹 전문 기업으로서 최고의 기술력과 철저한 품질 우선 경영을 기업모토로 운영되고 있습니다.",
+  "employees": "70명",
+  "form": "중소기업, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2013년 1월 2일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.ko-nics.co.kr",
+  "industry": "그 외 기타 전자부품 제조업",
+  "revenue": "173억 7,393만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SzgzR0U0WlFXMnc4ZVk0Mm1scFIvZz09"
  },
  "s-a2d51af843": {
   "address": "서울 금천구 가산디지털2로 18, 203호 (가산동,대륭테크노타운1차)",
@@ -5343,6 +5428,9 @@
   "industry": "반도체·광학·LCD",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEdFT2NDM3BLVkNWYlhEUzM1bVBuQT09"
  },
+ "s-cfd770875f": {
+  "checked": "2026-12-10"
+ },
  "s-d0255e001a": {
   "address": "충남 아산시 배방읍 희망로46번길 46-6, 3층",
   "business": "기타산업용기계,장비,부품,반도체 제조용 기계 제조업,디스플레이 제조용 기계 제조업,각종설비기기및전기제품,통신기기,기타산업용기계,장비,부품,무역,임대및",
@@ -5577,6 +5665,16 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "50억 8,153만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cVJJelZIODJqamJPdWxtTU4rOWExdz09"
+ },
+ "s-d883babe68": {
+  "address": "경기 화성시 동탄구 동탄영천로 150",
+  "business": "KVTECH는 반도체 및 디스플레이 제조장비의 설치·시운전(SET-UP), 유지보수 및 기술지원을 전문으로 하는 기업입니다.",
+  "ceo": "손정민",
+  "checked": "2026-12-10",
+  "csn": "WXBKUm1mM2dpVUt4MmtFeXZtMHl1dz09",
+  "founded": "2026년 8월 4일",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WXBKUm1mM2dpVUt4MmtFeXZtMHl1dz09"
  },
  "s-d898ab7844": {
   "address": "서울 강남구 영동대로 517, 24층 (삼성동,아셈타워)",
@@ -5861,6 +5959,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "119억 5,329만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlV5TTFtK1hBQ0FWTG0yWEljUWFKQT09"
+ },
+ "s-eb649a97e4": {
+  "address": "충남 아산시 음봉면 월암로 352",
+  "business": "반도체장비,LCD제조장비 제조",
+  "ceo": "김정호",
+  "checked": "2026-12-10",
+  "csn": "ck84TmVKSkF0dlVhS3luam1kQnYrdz09",
+  "employees": "63명",
+  "form": "중소기업, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2011년 1월 3일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.changsung.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "232억 3,528만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ck84TmVKSkF0dlVhS3luam1kQnYrdz09"
  },
  "s-ebe9a180f9": {
   "address": "경기 용인시 기흥구 용구대로 1977",
@@ -6377,6 +6491,9 @@
   "homepage": "http://www.vmsemi.com",
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d3Uwb0k3bG0wQ0ViV2xoZzF0d2haZz09"
+ },
+ "w-015e616099": {
+  "checked": "2026-12-10"
  },
  "w-09eb55746b": {
   "address": "대구광역시 달서구 성서공단로51길 58 대동정밀세라믹",
