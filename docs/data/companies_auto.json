@@ -15,6 +15,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-2313298bec",
+  "name": "(유)피브이에이테플라코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "응용 소프트웨어 개발 및 공급업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VjJ0NzEzU0ttSGxLNGZRTlk1YUNZdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-227f82766d",
   "name": "Camtek Korea",
   "group": "",
@@ -3510,6 +3525,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-8e620505a3",
+  "name": "에버브레인컨설팅",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 성동구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U0U5VkQxQVJMNVNwTGxudU1KNkdWdz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-b1ebd61f87",
   "name": "에버텍",
   "group": "중소기업",
@@ -4723,6 +4753,21 @@
   "agency": true,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-e2383287b7",
+  "name": "엔티앤에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "인천 연수구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UUtwNUxkZGdFemxzQlNoMDFyS1A4UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-f5351e028c",
@@ -6148,6 +6193,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "j-0f39aa4e5f",
+  "name": "이젠아카데미",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "서울 서초구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-715aa19939",
@@ -7881,6 +7941,21 @@
   "type": "",
   "business": "",
   "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "j-25ecbee1b4",
+  "name": "트리플코어스테크놀러지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 용인시",
   "hiring": "",
   "process": "",
   "career_url": "",
