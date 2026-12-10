@@ -810,6 +810,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-ca7ea0977d",
+  "name": "더슬기로운",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-1e8c2082e0",
   "name": "더썬",
   "group": "중소기업",
