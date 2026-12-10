@@ -2221,6 +2221,23 @@
   "industry": "그 외 기타 전기장비 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2oza3Z3SGdsdUV6RHpLV0M2RUJOdz09"
  },
+ "s-0f409b6cca": {
+  "address": "서울 서초구 강남대로27길 9, 4층 (양재동,수암빌딩)",
+  "business": "반도체부품검사장비 제조/전기전자광학부품 도소매/연구개발",
+  "ceo": "서청수",
+  "checked": "2026-12-10",
+  "csn": "a2VZdHVMeTNtckFKYVB6NmY5RUxwdz09",
+  "desc": "광학용 모듈, 비전 검사 시스템, 초고속 3D 비전 검사기(WiseScope) 생산",
+  "employees": "69명",
+  "form": "중소기업, 외국인 투자기업, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2010년 10월 11일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.sdoptics.com",
+  "industry": "물질 검사, 측정 및 분석기구 제조업",
+  "revenue": "46억 418만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2VZdHVMeTNtckFKYVB6NmY5RUxwdz09"
+ },
  "s-11153b1047": {
   "address": "충남 아산시 둔포면 이화서길 73-13",
   "business": "반도체생산설비 제조/소프트웨어 개발",
@@ -2489,6 +2506,23 @@
   "industry": "기타 무선 통신장비 제조업",
   "revenue": "3,393억 3,494만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WGp4dEkyRkpjRFhWMDZHMDRibitrUT09"
+ },
+ "s-208dcc0b35": {
+  "address": "충북 음성군 금왕읍 멍심이길 195",
+  "business": "반도체, LCD 제조장비 부품,반도체, LCD 제조장비 부품",
+  "ceo": "안용극",
+  "checked": "2026-12-10",
+  "csn": "bTNoQWZodk9uOW1mRTNFVklGVFhydz09",
+  "desc": "반도체 Diffusion Heater, Solar Furnace Heater, 고객 맞춤 정밀 제어용 히터.",
+  "employees": "8명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2009년 9월 29일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.solex.co.kr",
+  "industry": "액정 표시장치 제조업",
+  "revenue": "22억 9,822만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bTNoQWZodk9uOW1mRTNFVklGVFhydz09"
  },
  "s-219ad04a2c": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 27, B동 829호 (영천동,금강아이엑스타워)",
@@ -2861,6 +2895,20 @@
   "industry": "산업용 냉장 및 냉동 장비 제조업",
   "revenue": "6억 6,134만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N1JacmlENmVhODJMSm1yZDZmN3MzUT09"
+ },
+ "s-387f5c581a": {
+  "address": "경기 안성시 대덕면 만세로 274",
+  "business": "평판디스플레이패널용 장비 제조,수출입",
+  "ceo": "이승호/김명호/양장규/이예지나",
+  "checked": "2026-12-10",
+  "csn": "cm83UXZsZU4xaDB0OXFKRGFGT2h6Zz09",
+  "desc": "첨단 플라즈마 및 고진공 기술을 기반으로 디스플레이·반도체 장비를 제공하는 ICD입니다.",
+  "employees": "279명",
+  "founded": "2000년 2월 26일",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.icd.co.kr",
+  "industry": "디스플레이 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cm83UXZsZU4xaDB0OXFKRGFGT2h6Zz09"
  },
  "s-38a3c1ffc1": {
   "address": "경기 용인시 처인구 포곡읍 포곡로272번길 10",
@@ -3314,6 +3362,21 @@
   "revenue": "105억 7,675만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clZzdTNnaUt1RmR1ODN6SExIWmw0dz09"
  },
+ "s-5c6d655145": {
+  "address": "서울 영등포구 선유로9길 10, 914호, 915호, 916호, 917호, 918호 (문래동6가,문래에스케이브이원센)",
+  "business": "기타 반도체 소자 제조업",
+  "ceo": "박동우",
+  "checked": "2026-12-10",
+  "csn": "RGhCZ0RoUUdSYm1rNG1lWCtWdHZoZz09",
+  "employees": "18명",
+  "form": "중소기업, 주식회사",
+  "founded": "2019년 11월 19일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.lipac.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RGhCZ0RoUUdSYm1rNG1lWCtWdHZoZz09"
+ },
  "s-5caac314c2": {
   "address": "충남 천안시 서북구 성정두정로 12 두정메트로존",
   "ceo": "주태현 외 1명",
@@ -3567,6 +3630,21 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "571억 1,196만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEdxYnkrRFlPMit0S1hxRkFjZldHQT09"
+ },
+ "s-740b6fa163": {
+  "address": "경기 화성시 병점구 세자로396번길 27, 2층",
+  "business": "자동제어 장비, 자동제어반, 자동물류라인 제조 및 설계",
+  "ceo": "표재우",
+  "checked": "2026-12-10",
+  "csn": "a2RXbit0WGpIbi9LQkphTlpKcEdzQT09",
+  "employees": "17명",
+  "founded": "2025년 3월 6일",
+  "industry": "기기용 자동측정 및 제어장치 제조업",
+  "revenue": "24억 2,229만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2RXbit0WGpIbi9LQkphTlpKcEdzQT09"
+ },
+ "s-7514714f9d": {
+  "checked": "2026-12-10"
  },
  "s-758f58eda6": {
   "address": "대구 달서구 달서대로 555, 2층 205호 (신당동,일신테크노밸리)",
@@ -4369,6 +4447,22 @@
   "industry": "건물용 기계ㆍ장비 설치 공사업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TnRDZG5Ha0VhTGNLUWE5MzU3ZVZadz09"
  },
+ "s-b3a1068dcc": {
+  "address": "충남 천안시 서북구 3공단6로 140",
+  "business": "반도체제조장비 제조,도매,무역/태양광 발전",
+  "ceo": "나카하라마코토/차재혁",
+  "checked": "2026-12-10",
+  "csn": "RmV3VjVnRVpYY291OEdrdWxsOUI5Zz09",
+  "employees": "295명",
+  "form": "중견기업, 외국 법인기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1996년 4월 24일",
+  "group": "중견기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.advantest.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "8,282억 8,895만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RmV3VjVnRVpYY291OEdrdWxsOUI5Zz09"
+ },
  "s-b69bb687b4": {
   "address": "경기 평택시 고덕중앙로 320 원희캐슬고덕 지식산업센터",
   "ceo": "이근하",
@@ -4815,6 +4909,22 @@
   "homepage": "http://www.rotecs.co.kr",
   "industry": "반도체·광학·LCD",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEdFT2NDM3BLVkNWYlhEUzM1bVBuQT09"
+ },
+ "s-d0255e001a": {
+  "address": "충남 아산시 배방읍 희망로46번길 46-6, 3층",
+  "business": "기타산업용기계,장비,부품,반도체 제조용 기계 제조업,디스플레이 제조용 기계 제조업,각종설비기기및전기제품,통신기기,기타산업용기계,장비,부품,무역,임대및",
+  "ceo": "오노유스케",
+  "checked": "2026-12-10",
+  "csn": "RnBlKytOSTNSaHVxdHZXSXBHSExBZz09",
+  "employees": "28명",
+  "form": "중소기업, 외국인 투자기업, 주식회사, 수출입 기업",
+  "founded": "2012년 4월 5일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.daiichi-shisetsu.co.jp",
+  "industry": "산업용 트럭 및 적재기 제조업",
+  "revenue": "124억 1,188만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RnBlKytOSTNSaHVxdHZXSXBHSExBZz09"
  },
  "s-d1d9c705bd": {
   "address": "경기 평택시 고덕여염로 118, 514호",
@@ -5432,6 +5542,22 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "150억 6,506만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZHFOS25yZkVvOXZ5QmR0UEpwdVNsZz09"
+ },
+ "s-f2015e37f3": {
+  "address": "충남 천안시 서북구 직산읍 4산단4로 42",
+  "business": "반도체제조용기계,자동화장비,리드프레임,전자부품 제조",
+  "ceo": "손호원",
+  "checked": "2026-12-10",
+  "csn": "Z3NPUGlkVjQ4bnRWeTV6SnpKbDk2UT09",
+  "employees": "49명",
+  "form": "중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2009년 6월 10일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.super-sfe.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "71억 1,637만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z3NPUGlkVjQ4bnRWeTV6SnpKbDk2UT09"
  },
  "s-f210bef9a4": {
   "address": "경기 평택시 진위면 마산6로 20",

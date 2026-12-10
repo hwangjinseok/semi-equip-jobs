@@ -2190,6 +2190,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-208dcc0b35",
+  "name": "솔렉스",
+  "group": "중소기업",
+  "type": "",
+  "business": "액정 표시장치 제조업",
+  "site": "충북 음성군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bTNoQWZodk9uOW1mRTNFVklGVFhydz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8f666bace3",
   "name": "솔리드메카",
   "group": "중소기업",
@@ -2367,7 +2382,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YkRjZzU4bWpKZWJncnpkQXZUWFNOZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-cdcbcd458d",
@@ -2637,7 +2652,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VXlkM1JqeWw2bTI3cEtQczQ2WWczZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-f5bda3b4fd",
@@ -3225,6 +3240,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-0f409b6cca",
+  "name": "에스디옵틱스",
+  "group": "중소기업",
+  "type": "",
+  "business": "물질 검사, 측정 및 분석기구 제조업",
+  "site": "서울 서초구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2VZdHVMeTNtckFKYVB6NmY5RUxwdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-2b8209f5a7",
   "name": "에스브이에스",
   "group": "중소기업",
@@ -3670,6 +3700,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-740b6fa163",
+  "name": "에이바",
+  "group": "중소기업",
+  "type": "",
+  "business": "기기용 자동측정 및 제어장치 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2RXbit0WGpIbi9LQkphTlpKcEdzQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4390,6 +4435,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TW1Ud21OTEYxT2ZvWXZ5ZHMwaHNwUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-a5854a00a2",
+  "name": "엘케이테크놀러지",
+  "group": "기타",
+  "type": "",
+  "business": "배전반 및 전기 자동제어반 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MVl4Y0ZWZVc2aHJGOGl1a1VoSmlOdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -5445,6 +5505,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-46837b7c62",
+  "name": "이엘티센서",
+  "group": "중소기업",
+  "type": "",
+  "business": "전자감지장치 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SFN0WHlob3lxajJyb3VoaVY5UEFnQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b012660b67",
   "name": "이엘피",
   "group": "중소기업",
@@ -5970,6 +6045,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-b53a07fc93",
+  "name": "제이티아이",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-446abb4a2c",
   "name": "제타",
   "group": "중소기업",
@@ -6178,6 +6268,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "w-9605fc90f1",
+  "name": "진성테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "w-c294457b29",
