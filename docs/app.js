@@ -261,7 +261,7 @@
     Promise.all([getJSON("postings.json"), getCompanies()]).then(function (res) {
       var posts = res[0].map(expire).map(ownerOf), types = {}, groups = {}, foreign = {};
       res[1].forEach(function (c) { types[c.id] = c.kind; groups[c.id] = c.group; known[c.id] = 1; if (c.foreign) foreign[c.id] = 1; });
-      var state = { job: "", entry: false, foreign: false, closed: false, pay: false, dorm: false, bus: false, meal: false, noshift: false, type: "", group: "", sido: "", emp: "", sort: "deadline", q: "", fresh: false };
+      var state = { job: "", entry: false, exp: false, foreign: false, closed: false, pay: false, dorm: false, bus: false, meal: false, noshift: false, type: "", group: "", sido: "", emp: "", sort: "deadline", q: "", fresh: false };
       var mem = memory("postings", state, ["q", "fresh"]), SELECTS = [["f-job", "job"], ["f-type", "type"], ["f-group", "group"], ["f-sido", "sido"], ["f-emp", "emp"], ["f-sort", "sort"]];
       var CONDS = [["dorm", "기숙사"], ["bus", "통근버스"], ["meal", "식사·식대"]];
       function has(p, v) { return (p.cond || []).indexOf(v) >= 0; }
@@ -300,6 +300,7 @@
           if (!state.closed && p.status !== "open") return false;
           if (state.job && (p.job || "기타").split("/").indexOf(state.job) < 0) return false;
           if (state.entry && !p.entry) return false;
+          if (state.exp && p.career && !/경력/.test(p.career)) return false;
           if (state.foreign && !foreign[p.company_id]) return false;
           if (state.pay && !payOf(p)) return false;
           if (state.type && types[p.company_id] !== state.type) return false;
@@ -327,7 +328,13 @@
         b.addEventListener("click", function () { state.job = b.dataset.job; redraw(); });
       });
       document.querySelectorAll("[data-toggle]").forEach(function (b) {
-        b.addEventListener("click", function () { state[b.dataset.toggle] = !state[b.dataset.toggle]; redraw(); });
+        b.addEventListener("click", function () {
+          var k = b.dataset.toggle;
+          state[k] = !state[k];
+          // 신입과 경력은 둘 중 하나만 고른다
+          if (state[k] && (k === "entry" || k === "exp")) state[k === "entry" ? "exp" : "entry"] = false;
+          redraw();
+        });
       });
       SELECTS.forEach(function (m) {
         document.getElementById(m[0]).addEventListener("change", function (e) { state[m[1]] = e.target.value; redraw(); });
