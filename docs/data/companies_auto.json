@@ -225,6 +225,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b83da1ad9c",
+  "name": "나노시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "전자기 측정, 시험 및 분석기구 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aFZ4Z1hQb2h0M29SSFZoaml3c1ZhQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-bd71bbf6ac",
   "name": "나노젯코리아",
   "group": "중소기업",
@@ -865,6 +880,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-1ac5910afc",
+  "name": "로봇앤드디자인",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 로봇 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0daSktDWHplbUlVTW9EOEliUnNxZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2115,6 +2145,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-d526389e07",
+  "name": "씨씨에스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-93ec719bad",
   "name": "씨앤아이테크놀로지",
   "group": "중소기업",
@@ -2430,6 +2475,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-acf0249f02",
+  "name": "아이엠에스나노텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "서울 구로구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Vmx4VndaYzhxN0xlelR5YkpuY0FHUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f187bcb30f",
   "name": "아이작리서치",
   "group": "중소기업",
@@ -2547,7 +2607,22 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=STRTekNKSHJ0dGRscmhzbEZxazdJUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-b0ce0811c2",
+  "name": "아크리비스시스템즈코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q24xSU9keGFtVkwwV0t5eldSbDZSZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-eafb47e6d4",
@@ -3477,7 +3552,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R0JlUVlmYVEyUjlXQ1V2aHA3R3BxZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-7f842d7f59",
@@ -4410,6 +4485,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-0bd13235ad",
+  "name": "유정시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "서울 구로구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K0hhY0FkQTdmQkFuT05FdmxvMVVWUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-3b0914bce8",
   "name": "유진디스컴",
   "group": "중소기업",
@@ -4860,6 +4950,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-76a57502de",
+  "name": "일레븐전자",
+  "group": "중소기업",
+  "type": "",
+  "business": "플라스틱 접착처리 제품 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SFZMcXZ6a2JLL1ZFSzh3Q0dHc2JxZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-bd1512a4db",
   "name": "임테크",
   "group": "",
@@ -5200,6 +5305,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-041285ebf8",
+  "name": "지엘에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b25jV3NRZUYrd1VCUFMxZ2p0ZURKUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -6925,6 +7045,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TW1xOVlUYUNwRWU0b20wQlI0Tk0vdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-299a350b22",
+  "name": "휴민로보틱스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UXNYbzYyZWdrbHZZYXlPcWE5b2ZmUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
