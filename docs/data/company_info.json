@@ -2508,6 +2508,22 @@
   "group": "중소기업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NGRScjdUOE54QXhhMU5rWmtWU2lyQT09"
  },
+ "s-178a6cba95": {
+  "address": "세종 가름로 232, A동 412호 (어진동,세종비지니스센터)",
+  "business": "소형발사체,로켓추진기관,과학로켓 제조,시험평가용역",
+  "ceo": "김수종",
+  "checked": "2026-12-10",
+  "csn": "UEREaFhRakdpVnRiVlluRVplYVhUZz09",
+  "employees": "251명",
+  "form": "중소기업, 코스닥, 주식회사, 병역특례 인증업체",
+  "founded": "2017년 9월 19일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.innospc.com",
+  "industry": "유인 항공기, 항공우주선 및 보조장치 제조업",
+  "revenue": "27억 4,649만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UEREaFhRakdpVnRiVlluRVplYVhUZz09"
+ },
  "s-17b9f9a02b": {
   "address": "경기 용인시 기흥구 중부대로 184, A동 1808호",
   "checked": "2026-12-10",
@@ -2597,6 +2613,21 @@
   "industry": "그 외 자동차용 신품 부품 제조업",
   "revenue": "1,216억 8,625만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=czBJc3E1d3lBUFF3ZkU5S0tnN0svUT09"
+ },
+ "s-1c436c651e": {
+  "address": "충북 진천군 광혜원면 용소1길 9-2",
+  "business": "석영유리제품 제조,도소매",
+  "ceo": "랄프슈나이더/이정섭",
+  "checked": "2026-12-10",
+  "csn": "V2FNRnd3c3VJRWdoVFQ0NkVuWTEzQT09",
+  "desc": "영신쿼츠는 반도체 산업을 위한 고품질 석영 유리 제품의 선도적 공급업체입니다",
+  "employees": "226명",
+  "founded": "1985년 2월 5일",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.ysq.co.kr",
+  "industry": "기타 산업용 유리제품 제조업",
+  "revenue": "1,016억 8,488만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V2FNRnd3c3VJRWdoVFQ0NkVuWTEzQT09"
  },
  "s-1c9480d084": {
   "address": "충북 청주시 흥덕구 옥산면 과학산업4로 79-20",
@@ -3985,6 +4016,21 @@
   "revenue": "1억 6,774만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MzVROHJwU0p0WVhyYUgvYXBWMzZ6UT09"
  },
+ "s-64a663f1bc": {
+  "address": "충남 천안시 서북구 성거읍 망향로 854",
+  "business": "실리콘웨이퍼 제조",
+  "ceo": "조찬래",
+  "checked": "2026-12-10",
+  "csn": "ZnpGWTVJbURFRkdxTk5LbmpPNklhQT09",
+  "desc": "Global Wafers Group엠이엠씨코리아의 홈페이지로. 당사의 기술, 제품 등 다양한 정보를 제공합니다.",
+  "employees": "963명",
+  "founded": "1990년 12월 18일",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.memc.co.kr/",
+  "industry": "다이오드, 트랜지스터 및 유사 반도체소자 제조업",
+  "revenue": "5,170억 9,587만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZnpGWTVJbURFRkdxTk5LbmpPNklhQT09"
+ },
  "s-68ac628b90": {
   "address": "충남 천안시 서북구 직산읍 부송로 144",
   "business": "반도체 자동화장비",
@@ -5322,6 +5368,18 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "8,282억 8,895만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RmV3VjVnRVpYY291OEdrdWxsOUI5Zz09"
+ },
+ "s-b3fcf4490b": {
+  "address": "경기 안산시 단원구 해봉로 92",
+  "checked": "2026-12-10",
+  "csn": "TTRTL0NjUytXMGMwUVJFaEwvN0hvQT09",
+  "desc": "반도체, 디스플레이 장비 제조 전문 기업 (주)티에스케이 입니다.",
+  "employees": "22명",
+  "form": "중소기업, 주식회사, 병역특례 인증업체",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.tsk-inc.co.kr",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TTRTL0NjUytXMGMwUVJFaEwvN0hvQT09"
  },
  "s-b69bb687b4": {
   "address": "경기 평택시 고덕중앙로 320 원희캐슬고덕 지식산업센터",
