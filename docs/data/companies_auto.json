@@ -2100,6 +2100,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-e2b26d044f",
+  "name": "성우테크론",
+  "group": "기타",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경남 창원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aFpYZnNPSlBpU2ZDMTNXcHg3WWNkQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-ce08fe2cfc",
   "name": "성진세미텍",
   "group": "중소기업",
@@ -3045,6 +3060,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-d934e27174",
+  "name": "아이에치티",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q0pxRDJJZXJJVVZ5MWhBWCs2UDNtUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-9ae7861151",
   "name": "아이엠에스",
   "group": "",
@@ -3178,6 +3208,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-ad3ab7e4f6",
+  "name": "아이티에스(ITSCo.,Ltd)",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기·전자·제어",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b3VaRVZ3bDdUSHRnODNBMENSV1JMQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-9a5d6edc71",
@@ -5010,6 +5055,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-7cc32e4657",
+  "name": "오에스아이",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기회로 접속장치 제조업",
+  "site": "대구 달서구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RTZJMW53OTJRdTh1dndUSnZaSHNKdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-d499dc0d4b",
   "name": "오에스에프솔루션",
   "group": "",
@@ -5202,7 +5262,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-3a7766556f",
@@ -5623,6 +5683,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-b015daeee4",
+  "name": "이노로보틱스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Mmt2UXFHS2ZmVzJXdlJ5NWo2eGNkdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-d4f8190615",
@@ -8335,6 +8410,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NW54WTZWTmtyVnpydlh2NkY4RllYUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-51c241a1e7",
+  "name": "한국오츠카전자",
+  "group": "중소기업",
+  "type": "",
+  "business": "정밀기기 및 과학기기 도매업",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WUpJZlI4UTdmUlR0ck52U1d0Rlh4QT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
