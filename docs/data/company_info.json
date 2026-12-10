@@ -2189,6 +2189,23 @@
   "industry": "그 외 기타 전기장비 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2oza3Z3SGdsdUV6RHpLV0M2RUJOdz09"
  },
+ "s-11153b1047": {
+  "address": "충남 아산시 둔포면 이화서길 73-13",
+  "business": "반도체생산설비 제조/소프트웨어 개발",
+  "ceo": "류욱렬",
+  "checked": "2026-12-10",
+  "csn": "dGFKKzlOSEdQN3AzRnNxWHVoU3Judz09",
+  "employees": "11명",
+  "form": "중소기업, 수출입 기업",
+  "founded": "2000년 3월 2일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "URLError",
+  "homepage": "http://www.ntp21.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "50억 6,163만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGFKKzlOSEdQN3AzRnNxWHVoU3Judz09"
+ },
  "s-11d8ccb874": {
   "checked": "2026-12-08",
   "csn": "RFlIZVRuS2RZY1A1Nkl4LzVUT1RjZz09",
@@ -4937,6 +4954,21 @@
   "industry": "전기·전자·제어",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dzhYeCtqRFFRMW9jOHBDV2NYbXFwZz09"
  },
+ "s-e5ac289c15": {
+  "address": "경기 화성시 만세구 장안면 장안공단1길 37",
+  "business": "산업용 기초화학물(도금약품) 제조,도매,오퍼",
+  "checked": "2026-12-10",
+  "csn": "Ky9uaG5wWkNIOTRpWGlhVEZ5VndTZz09",
+  "employees": "116명",
+  "form": "중견기업, 외국인 투자기업, 외부감사법인, 수출입 기업",
+  "founded": "1996년 5월 6일",
+  "group": "중견기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.atotech.com",
+  "industry": "기타 기초 무기 화학물질 제조업",
+  "revenue": "1,168억 6,847만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ky9uaG5wWkNIOTRpWGlhVEZ5VndTZz09"
+ },
  "s-e6bc9d5a2c": {
   "address": "경기 화성시 동탄구 메타폴리스로 54, 202호 (반송동,동탄파라곤2차)",
   "business": "반도체제조장비,검사장비 도매",
@@ -5227,6 +5259,23 @@
   "industry": "운송장비 조립용 플라스틱제품 제조업",
   "revenue": "402억 2,368만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ajBsajRpd3Y1aXhUcVFkUWdxd0p3dz09"
+ },
+ "s-fc27a6278c": {
+  "address": "경기 부천시 원미구 부천로198번길 36, 101동 906호, 907호 (춘의동,춘의테크노파크)",
+  "business": "반도체기자재?전기?전자부품",
+  "ceo": "정옥심",
+  "checked": "2026-12-10",
+  "csn": "Zm12ckNOWnFRR2hjU3dCYTBObHZVdz09",
+  "employees": "14명",
+  "form": "스타트업, 중소기업, 주식회사, 수출입 기업",
+  "founded": "2004년 11월 9일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "robots",
+  "homepage": "http://www.iresemitec.com/",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "28억 1,173만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zm12ckNOWnFRR2hjU3dCYTBObHZVdz09"
  },
  "s-fd9ab71074": {
   "address": "경기 화성시 동탄구 동탄문화센터로 61, 503호 (반송동,아시아프라자)",

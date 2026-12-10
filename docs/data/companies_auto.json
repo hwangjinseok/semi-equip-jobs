@@ -1035,6 +1035,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-18145300d2",
+  "name": "리드엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NllyNFVyalJPOTNTbm5RcnRtOXdVQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d5f6ff282b",
   "name": "리빙케어",
   "group": "중소기업",
@@ -1840,6 +1855,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aEF3aFBhN2twWmZ4MndISnpzNndudz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-ce08fe2cfc",
+  "name": "성진세미텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZjQ3VG13dHRCRkZuMVNBU1U0ZWJSUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -4005,6 +4035,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-11153b1047",
+  "name": "엔티피",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGFKKzlOSEdQN3AzRnNxWHVoU3Judz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-3d2e6cc8d4",
   "name": "엘리멘탈사이언티픽인스트루먼츠코리아",
   "group": "중소기업",
@@ -4030,6 +4075,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-5e8f86c2b8",
+  "name": "엘에스테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WCtGdXRtSDZRZGJoZkhGUnJ6bWxFUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4347,7 +4407,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wi8vMVc4cUh5dFEwY2UxOHJTbExJdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-9b319e65d2",
