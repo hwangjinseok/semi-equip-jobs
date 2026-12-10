@@ -210,6 +210,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-7ce0305626",
+  "name": "글로벤스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M0J3MXJhZWxMTTVKbjNTbDc1TkVuZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-cc15f36e88",
   "name": "금호테크",
   "group": "",
@@ -3985,6 +4000,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWwwdlhiSXJQK2Rvb044d0hLWkI2QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-7a681b0960",
+  "name": "에이에스텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eVg4aExvMXNvSDRSUnc1aTkwa0QxQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -8155,6 +8185,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bTJHU2t5aXF2QzRTSEZhSCtiRXFQdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-90fde36f00",
+  "name": "픽셀",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UDk3alRDOVhiL2I0VU92cTBiMEFvdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
