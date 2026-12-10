@@ -120,6 +120,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-242a5119ac",
+  "name": "가온텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bnVFMlluTmx4QTAvU0hGeXBiQmVpQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-3223aa6411",
   "name": "거성에스디",
   "group": "중소기업",
@@ -945,6 +960,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-5c6d655145",
+  "name": "라이팩",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "서울 영등포구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RGhCZ0RoUUdSYm1rNG1lWCtWdHZoZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-61638b9061",
   "name": "람다마이크로",
   "group": "",
@@ -1288,6 +1318,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-50edab7fa4",
+  "name": "명성오토메이션",
+  "group": "중소기업",
+  "type": "",
+  "business": "기기용 자동측정 및 제어장치 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWIreG1mRHpUM0xsSzVyNUpwZ1hCQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-c10597fc2f",
@@ -4350,6 +4395,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-9ae64f57b5",
+  "name": "엘티씨에이엠",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MUxwMFYzSS95SElORlZLS2NsRUd5dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d1d9c705bd",
   "name": "엠베스트",
   "group": "중소기업",
@@ -4540,6 +4600,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L1pjUXBLT3pXNFJvcHZGbWFGc2FUdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-6927cdd5a4",
+  "name": "영우디에스피",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXhuT2EwVkMyMDNicDBxdDNUOGFhZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -6150,6 +6225,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-eb649a97e4",
+  "name": "창성",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ck84TmVKSkF0dlVhS3luam1kQnYrdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-015e616099",
   "name": "채움기업",
   "group": "",
@@ -6596,6 +6686,21 @@
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eTF2bDlVaW1CK3JBQ0VRUVFUNDZRUT09",
   "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-07d979a453",
+  "name": "키스템프그룹",
+  "group": "중소기업",
+  "type": "",
+  "business": "상용 인력 공급 및 인사관리 서비스업",
+  "site": "서울 중구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wm5sVDd5dlZoQktsUHd1Y0IxYk85UT09",
+  "agency": true,
   "auto": true,
   "not_cosmetic": false
  },
@@ -7423,6 +7528,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-b021d5afbc",
+  "name": "프로페셔날핸즈인핸즈코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bGMrbnZwV2x1T09JR2FLUkpWYnowdz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-e6b5dcdb4d",
