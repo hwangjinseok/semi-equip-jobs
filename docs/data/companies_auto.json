@@ -465,6 +465,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-5910d9a71b",
+  "name": "대성엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "동력식 수지공구 제조업",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clZzdTNnaUt1RmR1ODN6SExIWmw0dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-7904114c26",
   "name": "대아엔터프라이즈",
   "group": "중소기업",
@@ -490,6 +505,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-44797d02d6",
+  "name": "더금영",
+  "group": "대기업",
+  "type": "",
+  "business": "건물용 기계ㆍ장비 설치 공사업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U2RwMnI4UnZHQkFxNGRxQStCZ2NRdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2415,6 +2445,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b3a1068dcc",
+  "name": "아드반테스트코리아",
+  "group": "중견기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RmV3VjVnRVpYY291OEdrdWxsOUI5Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-ebe9a180f9",
   "name": "아론",
   "group": "중소기업",
@@ -2713,6 +2758,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-e5ac289c15",
+  "name": "아토텍코리아",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 기초 무기 화학물질 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ky9uaG5wWkNIOTRpWGlhVEZ5VndTZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-38a3c1ffc1",
@@ -3165,6 +3225,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ec0e312d55",
+  "name": "에스케이에코플랜트",
+  "group": "대기업",
+  "type": "",
+  "business": "토목시설물 건설업",
+  "site": "서울 종로구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WG1QTDJiZ0p2c3Y2T212c0s5NE9OUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-0f116ba984",
   "name": "에스티아이테크코리아",
   "group": "",
@@ -3388,6 +3463,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-8d11c59354",
+  "name": "에이에스에스피(ASSP)",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "경기 하남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MDJRMExhNERJVFZQSy9WVTkxTUJlUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-23080f672f",
@@ -4573,6 +4663,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-317ce83c48",
+  "name": "유에스티코퍼레이션",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MTRkUmxjZGNzZEQrZ2NWL0FobW5xUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-0bd13235ad",
@@ -6090,6 +6195,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-fb0a2a517b",
+  "name": "태현테크놀리지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-3596db28d3",
   "name": "테라텍",
   "group": "",
@@ -6295,6 +6415,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-d091181d9c",
+  "name": "티더블유세미콘",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 가공 공작기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dytaQUFLTXVlQTFvek9JQ0J2OWtHUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
