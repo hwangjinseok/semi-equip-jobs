@@ -45,6 +45,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ed11389cb6",
+  "name": "S-TECH",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "대구 달성군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z1lTTzJxeS9Ob2kvSkE0a2RTTnQvdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-9b0a64e3b2",
   "name": "SMC 엔지니어링",
   "group": "",
@@ -388,6 +403,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-8a38bbed88",
+  "name": "니어아이티",
+  "group": "중소기업",
+  "type": "",
+  "business": "내부 전기배선 공사업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b1NSUEhxQ3piTDI5SGFQbTI1VUhUZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-68ac628b90",
@@ -2682,7 +2712,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MTJqMFJ1QkkyN1FSRjVya3MrSVN5dz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-5b3010a81c",
@@ -2740,6 +2770,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SVo4bkhsb3dydk1HZUlJTkxscmd4QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-387f5c581a",
+  "name": "아이씨디",
+  "group": "기타",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cm83UXZsZU4xaDB0OXFKRGFGT2h6Zz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -3072,7 +3117,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VldROWdPSjlnL0V5SWxFdnFDdTN3QT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-b1ebd61f87",
@@ -4395,6 +4440,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-c6a075e0f4",
+  "name": "엠엑스로보틱스",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 물품 취급장비 제조업",
+  "site": "서울 중구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bVMxMVgzQTg3bzR3bHNwbjhHWkhKZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d6185cf6ec",
   "name": "엠엠티",
   "group": "중소기업",
@@ -5115,6 +5175,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d4f8190615",
+  "name": "이노메트리",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TUhmcVIrcVd2WFczNFVJRkVKTHVsQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-13099f9f05",
   "name": "이노비즈",
   "group": "중소기업",
@@ -5728,6 +5803,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-d63cdc6537",
+  "name": "제이엔에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "동력식 수지공구 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkFWOFpvZWxUZ1k0OUdYZkhBMUxPQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-e07fd72ca0",
@@ -7155,6 +7245,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-aa0cb0d593",
+  "name": "팸텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N1R5YzgwMlhoelJha2JoTXVSSUZjdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-3f15260ce2",
   "name": "퍼솔코리아(유)",
   "group": "중소기업",
@@ -7195,6 +7300,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NlpzdVZJYTMwQkNWaERxdXFMMlhXUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-da99e402ae",
+  "name": "포시스",
+  "group": "중소기업",
+  "type": "",
+  "business": "주형 및 금형 제조업",
+  "site": "인천 남동구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TGtCMTZncWJBaE5uZUh2emNJYk1RQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
