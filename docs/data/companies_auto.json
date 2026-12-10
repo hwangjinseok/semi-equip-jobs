@@ -507,7 +507,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RnBlKytOSTNSaHVxdHZXSXBHSExBZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-d270596c88",
@@ -1590,6 +1590,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-4ce209dbf7",
+  "name": "브이비젼",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 송파구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z1I4QzUyUU5XMkJrd0gzN0h0QmtIZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-b0a47a10dc",
   "name": "브이에이티",
   "group": "중소기업",
@@ -1873,6 +1888,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-a7598bd652",
+  "name": "새한나노텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경남 창원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZlR1UmhYeUNEUGc5elo1czY0NzByQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-ad5fec56ec",
@@ -2202,7 +2232,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bTNoQWZodk9uOW1mRTNFVklGVFhydz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-8f666bace3",
@@ -3252,7 +3282,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2VZdHVMeTNtckFKYVB6NmY5RUxwdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-2b8209f5a7",
@@ -4200,6 +4230,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-f133bac03a",
+  "name": "에임즈인터내셔널코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WGZDM2QyZFRGTlNRRCtqQUZkN29QZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-72313ecec9",
   "name": "에프앤씨",
   "group": "",
@@ -4345,6 +4390,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGFKKzlOSEdQN3AzRnNxWHVoU3Judz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-7788ed7a63",
+  "name": "엔피엠",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cGRxZ05RajBTbjdMcDRhUlhqNVMwdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -4828,6 +4888,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-4a0790a9cb",
+  "name": "올란",
+  "group": "기타",
+  "type": "",
+  "business": "기타제조업",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RjNtSkhVQkdadDlCQ01sYi92L1p5Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-0468850104",
@@ -6765,6 +6840,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-472e4b76d7",
+  "name": "큐이미징",
+  "group": "중소기업",
+  "type": "",
+  "business": "사진기, 영사기 및 관련 장비 제조업",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1U0M0RhRTVmc1lyVTQ2ZkxPUG03dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-ee481c9607",
   "name": "크레셈",
   "group": "중소기업",
@@ -7015,6 +7105,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WGp4dEkyRkpjRFhWMDZHMDRibitrUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-8100c93182",
+  "name": "템피드",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cHZ5NHMwUmphZFdtUVZ4RHZkWDlOdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -7585,6 +7690,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-91ffe9f27d",
+  "name": "퓨리텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZGw0bllwRGdEWWxIYmlCRVgwSTZyUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true

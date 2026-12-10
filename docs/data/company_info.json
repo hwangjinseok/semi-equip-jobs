@@ -2868,6 +2868,9 @@
   "industry": "기타 엔지니어링 서비스업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGxVWEloVEJRSm9jTW1kWEV1OFBZQT09"
  },
+ "s-353eb91b8c": {
+  "checked": "2026-12-10"
+ },
  "s-36038ff28f": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 63-12, 613호,614호,615호 (영천동,동탄비즈타워)",
   "business": "반도체장비 제조,도소매,무역",
@@ -3402,6 +3405,22 @@
   "revenue": "1,198억 5,966만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=encwMnpyb1B4bTFKektqREsyMi9LQT09"
  },
+ "s-5e8f86c2b8": {
+  "address": "경기 평택시 진위면 마산9로 9",
+  "business": "전자부품등",
+  "ceo": "김봉호",
+  "checked": "2026-12-10",
+  "csn": "WCtGdXRtSDZRZGJoZkhGUnJ6bWxFUT09",
+  "employees": "28명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2010년 7월 20일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.lstec.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "115억 7,761만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WCtGdXRtSDZRZGJoZkhGUnJ6bWxFUT09"
+ },
  "s-5f191dbc9a": {
   "address": "인천 연수구 하모니로188번길 17",
   "ceo": "이성주",
@@ -3712,6 +3731,23 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "3,492억 4,939만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGJsVXVpaCtCbS9wSFNpMWFEcURGdz09"
+ },
+ "s-7788ed7a63": {
+  "address": "경기 수원시 권선구 산업로155번길 214",
+  "business": "반도체장비,진공장비 제조/무역",
+  "ceo": "최재욱",
+  "checked": "2026-12-10",
+  "csn": "cGRxZ05RajBTbjdMcDRhUlhqNVMwdz09",
+  "employees": "31명",
+  "form": "중소기업, 주식회사, 외부감사법인",
+  "founded": "2001년 4월 2일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "HTTPError",
+  "homepage": "http://www.npmi.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "42억 7,958만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cGRxZ05RajBTbjdMcDRhUlhqNVMwdz09"
  },
  "s-7904114c26": {
   "address": "서울 강남구 역삼로25길 3",
@@ -4102,6 +4138,21 @@
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aDh1TlVJS3BiNnRnSTBXeVFsbnJuQT09"
  },
+ "s-9ae64f57b5": {
+  "address": "경기 평택시 산단로15번길 45",
+  "business": "태양전지,반도체,화학제품,장비 제조/화학제품 도소매",
+  "ceo": "이민석",
+  "checked": "2026-12-10",
+  "csn": "MUxwMFYzSS95SElORlZLS2NsRUd5dz09",
+  "form": "중소기업, 주식회사",
+  "founded": "2004년 11월 25일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.ltcam.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "1,022억 1,319만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MUxwMFYzSS95SElORlZLS2NsRUd5dz09"
+ },
  "s-9b2138fa3a": {
   "address": "경기 화성시 동탄면송리561-44",
   "ceo": "이재진",
@@ -4222,6 +4273,17 @@
   "revenue": "445억 1,767만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NWlaUDhJL0ZhajNyZ2xFeDRjeUMvZz09"
  },
+ "s-a5854a00a2": {
+  "address": "경기 화성시 만세구 양감면 두머리길 31, 2동",
+  "business": "전자제어장치 전자기기자동화설비 및 제작,혼성 및 재생 플라스틱 소재 물질 제조업,식품 자동화설비 제작,전자부품도소매",
+  "ceo": "이향용",
+  "checked": "2026-12-10",
+  "csn": "MVl4Y0ZWZVc2aHJGOGl1a1VoSmlOdz09",
+  "founded": "2021년 4월 1일",
+  "industry": "배전반 및 전기 자동제어반 제조업",
+  "revenue": "18억 2,316만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MVl4Y0ZWZVc2aHJGOGl1a1VoSmlOdz09"
+ },
  "s-a5a74aba0a": {
   "address": "충남 천안시 서북구 직산읍 직산로 136, 313호 (삼은리,정보영상융합센터)",
   "business": "소사장제",
@@ -4263,6 +4325,22 @@
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "revenue": "103억 6,702만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WFN6anpFelRjZ2ExQjBkV0I1NzdEUT09"
+ },
+ "s-a7598bd652": {
+  "address": "경남 창원시 의창구 북면 동전산단동로 59",
+  "business": "반도체,디스플레이장비 제작",
+  "ceo": "안국진",
+  "checked": "2026-12-10",
+  "csn": "ZlR1UmhYeUNEUGc5elo1czY0NzByQT09",
+  "employees": "13명",
+  "form": "중소기업, 주식회사",
+  "founded": "2000년 4월 7일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.saehannanotech.com",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "98억 3,834만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZlR1UmhYeUNEUGc5elo1czY0NzByQT09"
  },
  "s-a82561c0e9": {
   "address": "경기 안성시 보개면 양협길 29-30",
@@ -4698,6 +4776,21 @@
   "homepage": "http://www.te-maat.com",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clF0a3kxSzR1UkZsSGJubEFqcmhBdz09"
+ },
+ "s-c6a075e0f4": {
+  "address": "서울 중구 후암로 110, 20층 (남대문로5가,서울시티타워)",
+  "business": "자동화물류시스템,자동화공정설비(물품취급장비,무인운반시스템,하역운반기계) 제조,설비공사",
+  "ceo": "강동준",
+  "checked": "2026-12-10",
+  "csn": "bVMxMVgzQTg3bzR3bHNwbjhHWkhKZz09",
+  "employees": "264명",
+  "form": "중견기업, 코스닥, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "1989년 8월 22일",
+  "group": "중견기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.mxrobotics.co.kr",
+  "industry": "기타 물품 취급장비 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bVMxMVgzQTg3bzR3bHNwbjhHWkhKZz09"
  },
  "s-c82d79ef3c": {
   "address": "경기 안성시 공도읍 만수동길 31-22",
