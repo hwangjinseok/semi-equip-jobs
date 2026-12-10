@@ -2485,6 +2485,9 @@
   "revenue": "46억 418만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2VZdHVMeTNtckFKYVB6NmY5RUxwdz09"
  },
+ "s-108a0739e0": {
+  "checked": "2026-12-11"
+ },
  "s-11153b1047": {
   "address": "충남 아산시 둔포면 이화서길 73-13",
   "business": "반도체생산설비 제조/소프트웨어 개발",
@@ -3008,6 +3011,19 @@
   "homepage": "http://www.intecltd.co.kr",
   "industry": "상품 종합 도매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wmh4cnhlbWVwZzVJTjM0SWVvUmZlQT09"
+ },
+ "s-2412f1b048": {
+  "address": "경기 화성시 동탄구 동탄대로 683, 903호 (영천동,에스에이치스퀘어투)",
+  "business": "반도체장비",
+  "ceo": "백동익",
+  "checked": "2026-12-11",
+  "csn": "T0JrMkpHR2VoaDlxUDgwaG9zT2tEQT09",
+  "form": "중소기업, 주식회사",
+  "founded": "2022년 6월 27일",
+  "group": "중소기업",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "22억 6,149만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T0JrMkpHR2VoaDlxUDgwaG9zT2tEQT09"
  },
  "s-242a5119ac": {
   "address": "경기 화성시 만세구 향남읍 발안로474번길 19-27",
@@ -3559,6 +3575,15 @@
   "revenue": "277억 2,258만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L0kwSjRwdStHTmlaN01QRzlBc1RPZz09"
  },
+ "s-3da94b40c1": {
+  "address": "충남 천안시 서북구 두정중1길 6-4 구터빌딩",
+  "ceo": "송재문",
+  "checked": "2026-12-11",
+  "csn": "NnRMTTNZcG9zWXlQTEhPdkVsY1ZHZz09",
+  "employees": "8명",
+  "industry": "시설관리·경비·용역",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NnRMTTNZcG9zWXlQTEhPdkVsY1ZHZz09"
+ },
  "s-3f8fa18045": {
   "address": "서울 강남구 개포로 623, 10층 1030호 (개포동,대청타워)",
   "business": "채용대행,근로자파견,도급",
@@ -3654,6 +3679,23 @@
   "industry": "전자상거래 소매 중개업",
   "revenue": "40억 3,017만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UU5BNldHak9zRG5hWXZmSFFMSmFXUT09"
+ },
+ "s-43b3bb5ced": {
+  "address": "충북 청주시 청원구 오창읍 양청송대길 82",
+  "business": "반도체장비,부품 제조,도매,수리",
+  "ceo": "이정용",
+  "checked": "2026-12-11",
+  "csn": "WjZYMDNaOUFrTHd3OTVnNmIyeHpYUT09",
+  "employees": "26명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "1992년 1월 3일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "home_error": "HTTPError",
+  "homepage": "http://www.semitc.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "115억 890만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WjZYMDNaOUFrTHd3OTVnNmIyeHpYUT09"
  },
  "s-446abb4a2c": {
   "address": "경기 안산시 단원구 엠티브이4로16번길 13",
@@ -3971,6 +4013,22 @@
   "industry": "기기용 자동측정 및 제어장치 제조업",
   "revenue": "127억 7,932만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWIreG1mRHpUM0xsSzVyNUpwZ1hCQT09"
+ },
+ "s-51c241a1e7": {
+  "address": "경기 성남시 분당구 성남대로925번길 41, 6층 비호 (야탑동,파인디지털)",
+  "business": "과학기기,광학기기,공업계측기,과학기기, 광학기기, 공업계측기,수출입,소프트웨어개발,연구및개발업(나노분석,광응용연구)",
+  "ceo": "김대형",
+  "checked": "2026-12-11",
+  "csn": "WUpJZlI4UTdmUlR0ck52U1d0Rlh4QT09",
+  "employees": "33명",
+  "form": "중소기업, 외국인 투자기업, 주식회사, 수출입 기업",
+  "founded": "2003년 8월 8일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "https://otsukael.co.kr/",
+  "industry": "정밀기기 및 과학기기 도매업",
+  "revenue": "85억 4,808만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WUpJZlI4UTdmUlR0ck52U1d0Rlh4QT09"
  },
  "s-54a88f052d": {
   "address": "경기 양주시 백석읍 부흥로 1020",
@@ -5051,6 +5109,9 @@
   "revenue": "43억 8,621만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZGw0bllwRGdEWWxIYmlCRVgwSTZyUT09"
  },
+ "s-92e9baecd8": {
+  "checked": "2026-12-11"
+ },
  "s-93e59b075e": {
   "address": "경기 화성시 정남산단로 100",
   "ceo": "김성수",
@@ -5257,6 +5318,22 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.imetis.co.kr",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWtZRStBRlc3NGg3c2J6MG5qVnkzQT09"
+ },
+ "s-9fb90bf5a2": {
+  "address": "경기 군포시 고산로 166, 104동 1001호 (당정동,에스케이벤티움)",
+  "business": "비전검사장비 제조",
+  "ceo": "김백산",
+  "checked": "2026-12-11",
+  "csn": "T3JpcnRHZGpISzlTYjk5SXpaaVpMUT09",
+  "desc": "오랜 노하우와 AI를 기반으로한 고객 맞춤형 머신비전 검사장비 솔루션을 제공하는 반도체 검사장비 전문기업입니다.",
+  "employees": "71명",
+  "form": "중소기업, 코스닥, 주식회사, 수출입 기업",
+  "founded": "2019년 3월 5일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.hanwoolsemi.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T3JpcnRHZGpISzlTYjk5SXpaaVpMUT09"
  },
  "s-a1244313a0": {
   "address": "경기 화성시 동탄구 동탄순환대로 830, 브이1동 411호, 412호, 413호, 414호 (영천동,동탄에스케이브이1)",
@@ -5569,6 +5646,15 @@
   "homepage": "http://www.itscompany.co.kr",
   "industry": "전기·전자·제어",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b3VaRVZ3bDdUSHRnODNBMENSV1JMQT09"
+ },
+ "s-adc0cda189": {
+  "address": "충남 천안시 서북구 성환읍 대학로 91 남서울대학교",
+  "ceo": "박문오단 대표",
+  "checked": "2026-12-11",
+  "csn": "em9SbmI5bm45U1RWNzlybHNMeSsvdz09",
+  "employees": "8명",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=em9SbmI5bm45U1RWNzlybHNMeSsvdz09"
  },
  "s-aefb8258ef": {
   "checked": "2026-12-09",
@@ -6269,6 +6355,9 @@
   "revenue": "144억 440만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dytaQUFLTXVlQTFvek9JQ0J2OWtHUT09"
  },
+ "s-d091e8ef6b": {
+  "checked": "2026-12-11"
+ },
  "s-d1d9c705bd": {
   "address": "경기 평택시 고덕여염로 118, 514호",
   "business": "환경 관련 엔지니어링 서비스/반도체 제조용,디스플레이 제조용 기계 제조/환경설비건설공사",
@@ -6873,6 +6962,18 @@
   "home_error": "robots",
   "homepage": "http://www.visionsmi.com",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Skh5N1B0U3VsbXgrMHljdUltMVgyUT09"
+ },
+ "s-e95ec2b817": {
+  "address": "충남 천안시 서북구 오성로 134, 201호 (성정동,온누리빌딩)",
+  "business": "전기,전자부품 제조/고용알선/데이터베이스,온라인정보제공",
+  "ceo": "박남규",
+  "checked": "2026-12-11",
+  "csn": "SEFTY1BlNyszVCtidDdhcEMyUm5iQT09",
+  "employees": "57명",
+  "founded": "2000년 7월 25일",
+  "industry": "그 외 기타 전자부품 제조업",
+  "revenue": "52억 754만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEFTY1BlNyszVCtidDdhcEMyUm5iQT09"
  },
  "s-eac71b9c6c": {
   "address": "경기 평택시 오성면 교포3길 71",

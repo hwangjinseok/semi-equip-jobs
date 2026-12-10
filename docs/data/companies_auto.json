@@ -105,6 +105,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-108a0739e0",
+  "name": "SNT",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b927ac84cf",
   "name": "无锡宜科半导体设备维护有限公司",
   "group": "기타",
@@ -2025,6 +2040,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d091e8ef6b",
+  "name": "비티케이셈",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-0a55121b2c",
   "name": "비포스",
   "group": "중소기업",
@@ -2095,6 +2125,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-fab8acd922",
+  "name": "삼일테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WkxFYUVLTFRBeEN0NlVJYkovT095UT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -2280,6 +2325,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-a6db9f05f9",
+  "name": "성진테크",
+  "group": "기타",
+  "type": "",
+  "business": "전기·전자·제어",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SDJpZUwvL2s1M0p3ZjBHM0t3anM2dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-61c7766bd7",
   "name": "성화테크",
   "group": "기타",
@@ -2338,6 +2398,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-43b3bb5ced",
+  "name": "세미테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WjZYMDNaOUFrTHd3OTVnNmIyeHpYUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-9ab4824c18",
@@ -3990,6 +4065,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-2412f1b048",
+  "name": "에스이엠",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-162102e485",
   "name": "에스이티",
   "group": "중소기업",
@@ -5245,6 +5335,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ry9VVzJKdXNBZVl3N1dBSzBleEM1dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-92e9baecd8",
+  "name": "영도글로발",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -8920,9 +9025,9 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bTJHU2t5aXF2QzRTSEZhSCtiRXFQdz09",
-  "agency": false,
+  "agency": true,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-346301c9f4",
