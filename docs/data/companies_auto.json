@@ -165,6 +165,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-160ced76a2",
+  "name": "고려대학교세종산학협력단",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "세종",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-78fc41cfe6",
   "name": "고려엔지니어링",
   "group": "",
@@ -4767,7 +4782,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UUtwNUxkZGdFemxzQlNoMDFyS1A4UT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-f5351e028c",
@@ -7962,7 +7977,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-d091181d9c",

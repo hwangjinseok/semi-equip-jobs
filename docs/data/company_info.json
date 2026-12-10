@@ -564,6 +564,23 @@
   "revenue": "20억 4,234만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eXlBMTZxTEhpSHE2SkxZSEJDcTFRdz09"
  },
+ "j-0f39aa4e5f": {
+  "address": "서울 서초구 서초대로77길 41, 5층,9층,10층",
+  "business": "컴퓨터학원/시스템 소프트웨어 개발,공급/경영컨설팅/광고 대행/온라인 교육서비스",
+  "ceo": "고태곤",
+  "checked": "2026-12-11",
+  "csn": "MEo3ZktMK1Z6REtBWFJLZ1Q3SzBJdz09",
+  "desc": "고용노동부 인증 AI캠퍼스 교육센터로 첨단설계 카티아 자동차 모빌리티 / 반도체장비로봇 피지컬AI/ UXUI웹기획 프론트엔드 바이브코딩/ 실내건축인테리어 3D공간디자인 K디지털트레이닝 내일배움카드로 취업연계하여 배우는 부트캠프 포트폴리오 학원",
+  "employees": "33명",
+  "form": "중소기업, 주식회사",
+  "founded": "2016년 3월 30일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.ezenac.co.kr",
+  "industry": "기타 기술 및 직업훈련학원",
+  "revenue": "89억 1,690만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEo3ZktMK1Z6REtBWFJLZ1Q3SzBJdz09"
+ },
  "j-135dd4dca6": {
   "checked": "2026-12-10"
  },
@@ -2561,6 +2578,21 @@
   "homepage": "http://www.lead-eng.co.kr",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NllyNFVyalJPOTNTbm5RcnRtOXdVQT09"
  },
+ "s-18267c35c1": {
+  "address": "경기 수원시 영통구 광교로 109, 8층 (이의동,한국나노기술원)",
+  "business": "반도체부품,항법센서 제조/부동산 임대/응용소프트웨어 개발,공급",
+  "ceo": "정학영",
+  "checked": "2026-12-11",
+  "csn": "eDgvSE90amsySFZFcW9vNkVjOVY4UT09",
+  "employees": "246명",
+  "form": "스타트업, 중소기업, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2001년 3월 24일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.minfinity.com",
+  "industry": "레이더, 항행용 무선기기 및 측량기구 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eDgvSE90amsySFZFcW9vNkVjOVY4UT09"
+ },
  "s-1879bc4dd3": {
   "address": "경기 안양시 동안구 엘에스로116번길 118, 620호 (호계동,안양2차에스케이브이1센터)",
   "business": "산업용 로봇 및 자동화 장비 제조,산업용 로봇 및 자동화장비",
@@ -2858,6 +2890,22 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.asatsc.com",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWwwdlhiSXJQK2Rvb044d0hLWkI2QT09"
+ },
+ "s-2313298bec": {
+  "address": "경기 화성시 동탄구 동탄첨단산업1로 27, 비동 31층 비3126,3127호 (영천동,금강펜테리움아이엑스타워)",
+  "business": "자동차,생산소프트웨어툴 서비스/반도체장비,기자재 도소매/부동산 매매/제약,생명공학,의료기술 분야 마케팅,투자조달",
+  "ceo": "임재일/안드레아스피셔",
+  "checked": "2026-12-11",
+  "csn": "VjJ0NzEzU0ttSGxLNGZRTlk1YUNZdz09",
+  "employees": "13명",
+  "form": "중소기업, 외국인 투자기업, 유한회사, 수출입 기업",
+  "founded": "2022년 1월 18일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "https://www.pvatepla.com/en/",
+  "industry": "응용 소프트웨어 개발 및 공급업",
+  "revenue": "25억 6,218만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VjJ0NzEzU0ttSGxLNGZRTlk1YUNZdz09"
  },
  "s-232b4bff9a": {
   "address": "경기 화성시 동탄구 동탄순환대로 830, 504,505호 (영천동,에스케이브이원)",
@@ -3429,6 +3477,18 @@
   "homepage": "http://www.apact.co.kr",
   "industry": "기타 반도체소자 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXZ1aGp2MzFvRUN1blhva3RNVnRMZz09"
+ },
+ "s-41d7c00a08": {
+  "address": "서울 강서구 양천로 583, B동 1608호,1609호 (염창동,우림블루나인비즈니스센터)",
+  "ceo": "김성빈",
+  "checked": "2026-12-11",
+  "csn": "WkxhS1BoMEMzNFA2RUJmbTVLK2JYdz09",
+  "employees": "22명",
+  "form": "중소기업, 주식회사, 외부감사법인, 수출입 기업",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.anycasting.com",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WkxhS1BoMEMzNFA2RUJmbTVLK2JYdz09"
  },
  "s-4226afdbd7": {
   "address": "경기 시흥시 공단1대로131번길 32, 211-1호 (정왕동,시화공단2나)",
@@ -4772,6 +4832,23 @@
   "industry": "시설관리·경비·용역",
   "revenue": "5억원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zkc5dWtSYXhYSURDVTd0c0tEMStVQT09"
+ },
+ "s-91ffe9f27d": {
+  "address": "충남 아산시 염치읍 만전당길97번길 10",
+  "business": "산소발생기,수소생산설비,의료기기,건물용 기계ㆍ장비 설치 공사업,의료기기,산업기계,기타 공학 연구개발업",
+  "ceo": "홍승훈",
+  "checked": "2026-12-11",
+  "csn": "ZGw0bllwRGdEWWxIYmlCRVgwSTZyUT09",
+  "desc": "기술력을 바탕으로 한 정직하고 투명한 회사 \"퓨리텍\"입니다.",
+  "employees": "14명",
+  "form": "중소기업, 주식회사, 연구소, 수출입 기업",
+  "founded": "2021년 6월 17일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "https://www.puritech.asia/",
+  "industry": "그 외 기타 특수목적용 기계 제조업",
+  "revenue": "43억 8,621만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZGw0bllwRGdEWWxIYmlCRVgwSTZyUT09"
  },
  "s-93e59b075e": {
   "address": "경기 화성시 정남산단로 100",
@@ -6728,6 +6805,20 @@
   "industry": "반도체 제조용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0g1Q21vWVFHZVhYencwc3pmYXZiUT09"
  },
+ "s-ef91030852": {
+  "address": "충남 당진시 송산면 가곡로 100",
+  "business": "반도체,디스플레이용주변 부재,원재료 도매,수입/반도체소재 제조",
+  "ceo": "토리이히로시",
+  "checked": "2026-12-11",
+  "csn": "QnpuTFRqcGwzbGFGMjZUWjZhVXFRQT09",
+  "employees": "32명",
+  "form": "1000대기업, 외국 법인기업, 주식회사, 외부감사법인, 수출입 기업",
+  "founded": "2021년 1월 21일",
+  "group": "대기업",
+  "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "revenue": "95억 2,517만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QnpuTFRqcGwzbGFGMjZUWjZhVXFRQT09"
+ },
  "s-f1316000ab": {
   "address": "부산 강서구 녹산화전로 23, B동 8호",
   "business": "산업기계,철구조물제작,발전자재 제조",
@@ -7143,6 +7234,9 @@
   "employees": "3명",
   "industry": "기계·설비·자동차",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YmEzdnBlaTBYWnRrTUwxYTluZWhDUT09"
+ },
+ "w-160ced76a2": {
+  "checked": "2026-12-11"
  },
  "w-163dc7983a": {
   "address": "경기 오산시 독산성로232번길 14-32",
