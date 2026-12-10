@@ -974,6 +974,16 @@
   "industry": "기계·설비·자동차",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z053emllYWxvNWNRTWkvN0lhWXRkZz09"
  },
+ "j-69407e8c47": {
+  "address": "충남 천안시 서북구 충무로 167 이진소아청소년과, 성모약국",
+  "ceo": "이규연",
+  "checked": "2026-12-10",
+  "csn": "dlY4aEtxSzNHUTlUd3htNzF6dFVjZz09",
+  "employees": "6명",
+  "founded": "2023년 3월 31일",
+  "industry": "기타제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlY4aEtxSzNHUTlUd3htNzF6dFVjZz09"
+ },
  "j-6a84f95204": {
   "address": "경기 광주시 곤지암읍 광여로 694-16",
   "business": "산업용오븐,노및오븐",
@@ -1524,6 +1534,21 @@
   "industry": "인쇄 및 제책용 기계 제조업",
   "revenue": "101억 5,242만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MkJ0ZHpTQklwMlZDL25zcHBUOHJLQT09"
+ },
+ "j-ea11c474bb": {
+  "address": "충북 청주시 흥덕구 공단로98번길 77",
+  "business": "반도체제조용기계,반도체PCB장비 제조",
+  "ceo": "황선오",
+  "checked": "2026-12-10",
+  "csn": "MVVIWis0MUhWVmdkUmoxd0FBZ1I0UT09",
+  "employees": "114명",
+  "form": "중소기업, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2006년 8월 24일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.co-ms.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MVVIWis0MUhWVmdkUmoxd0FBZ1I0UT09"
  },
  "j-ede60d82e5": {
   "address": "인천 연수구 갯벌로 53",
@@ -5853,6 +5878,17 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "64억 1,809만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UWYweHRtMjZvQVNIY1pLUlJGMkt4UT09"
+ },
+ "s-dd9ce086ed": {
+  "address": "인천 연수구 송도과학로 70, 1401호 (송도동,송도에이티센터 오피스)",
+  "business": "그 외 기타 전기장비 제조업",
+  "ceo": "임한솔",
+  "checked": "2026-12-10",
+  "csn": "SHlzd0J3Rk0reWpwVGZpdzRGcFlOdz09",
+  "founded": "2022년 4월 20일",
+  "industry": "그 외 기타 전기장비 제조업",
+  "revenue": "2억 4,988만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SHlzd0J3Rk0reWpwVGZpdzRGcFlOdz09"
  },
  "s-df08d88efa": {
   "address": "경기 평택시 서탄면 내천길 204-2",
