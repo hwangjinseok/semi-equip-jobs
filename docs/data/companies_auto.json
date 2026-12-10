@@ -435,6 +435,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-1b0f20b5c3",
+  "name": "다우텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "동력식 수지공구 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OTlybFF3MEVsa1NvcjBQOGZ0Rkh5QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d270596c88",
   "name": "다코",
   "group": "기타",
@@ -2068,6 +2083,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-8f666bace3",
+  "name": "솔리드메카",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Z2hLYmNxMStlb0ZpTzVIcjdaZXpRQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-9bd2e61e59",
@@ -4470,6 +4500,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-685712dc33",
+  "name": "우리기연",
+  "group": "중소기업",
+  "type": "",
+  "business": "공기 조화장치 제조업",
+  "site": "서울 서초구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TEN1cmNvNExMbnlpd0ZSYlBic2djUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-2867555e7d",
   "name": "우리에어텍코리아",
   "group": "",
@@ -5245,6 +5290,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-aa9be5b1aa",
+  "name": "인세미텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U0VMdVBqd25GazNSTEZ4R21EY0kvUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -6340,6 +6400,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=clRMQWVaSm5qNXY4blI4S05zWnNHQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-c2bd90f8f3",
+  "name": "탑솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZmJ4VGxBR0IxdEdMVHdUWnBUUXoxUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true

@@ -2135,6 +2135,22 @@
  "s-0b5146c8f9": {
   "checked": "2026-12-10"
  },
+ "s-0bd13235ad": {
+  "address": "서울 구로구 디지털로26길 110, 503호 (구로동,동일1차테크노타운)",
+  "business": "반도체메모리 테스트장비기계,휴대폰모즐 제조/아파트형공장 임대/소프트웨어 개발,공급",
+  "ceo": "이재훈",
+  "checked": "2026-12-10",
+  "csn": "K0hhY0FkQTdmQkFuT05FdmxvMVVWUT09",
+  "employees": "119명",
+  "form": "중소기업, 병역특례 인증업체",
+  "founded": "2001년 1월 2일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.yjsys.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "666억 2,231만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K0hhY0FkQTdmQkFuT05FdmxvMVVWUT09"
+ },
  "s-0bde17a2f6": {
   "address": "서울 강남구 테헤란로 147, 1007호",
   "ceo": "송수인",
@@ -2974,6 +2990,23 @@
   "revenue": "40억 3,017만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UU5BNldHak9zRG5hWXZmSFFMSmFXUT09"
  },
+ "s-446abb4a2c": {
+  "address": "경기 안산시 단원구 엠티브이4로16번길 13",
+  "business": "반도체장비,전기및전자부품,시스템통합및관리사업",
+  "ceo": "김선태",
+  "checked": "2026-12-10",
+  "csn": "d1NUcXBJK0Iwc2ZnYWc5Nk0rUG5Pdz09",
+  "desc": "(주)제타는 디지털 강국 대한민국을 이끄는 꿈, 대한민국 전장 산업의 내일을 디자인 합니다.",
+  "employees": "83명",
+  "form": "스타트업, 중소기업, 주식회사",
+  "founded": "2004년 12월 22일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.zetta-inc.com",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "157억 6,396만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1NUcXBJK0Iwc2ZnYWc5Nk0rUG5Pdz09"
+ },
  "s-44797d02d6": {
   "address": "대전 유성구 가정북로 167",
   "ceo": "최승호",
@@ -3113,6 +3146,22 @@
   "industry": "디스플레이 제조용 기계 제조업",
   "revenue": "114억 9,254만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K0Z3RytkUElJUDhRb2lwakQ0NEpjZz09"
+ },
+ "s-5090176798": {
+  "address": "경기 평택시 포승읍 포승장안로 260",
+  "business": "비젼스크린프린터,반도체장비 제조/부동산 임대",
+  "ceo": "고형래/고혜영",
+  "checked": "2026-12-10",
+  "csn": "cStudWlYajZBZDRvNzJuTGxnODhTUT09",
+  "employees": "68명",
+  "form": "중소기업, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2005년 11월 29일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://ese-smt.com",
+  "industry": "인쇄 및 제책용 기계 제조업",
+  "revenue": "213억 7,266만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cStudWlYajZBZDRvNzJuTGxnODhTUT09"
  },
  "s-54a88f052d": {
   "address": "경기 양주시 백석읍 부흥로 1020",
@@ -3940,6 +3989,23 @@
   "industry": "기타 산업용 기계 및 장비 도매업",
   "revenue": "278억 207만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TG1lSHFXMGhmb0tySWlmN1VQTHlLQT09"
+ },
+ "s-a34103fd09": {
+  "address": "경기 안성시 대덕면 능말길 100",
+  "business": "반도체제조장비,반도체부품,금속부품 제조/부동산 임대/인력 공급",
+  "ceo": "이현주",
+  "checked": "2026-12-10",
+  "csn": "NWlaUDhJL0ZhajNyZ2xFeDRjeUMvZz09",
+  "employees": "134명",
+  "form": "중소기업, 주식회사, 외부감사법인, 병역특례 인증업체",
+  "founded": "2005년 3월 23일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "URLError",
+  "homepage": "http://www.sw-ant.co.kr",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "445억 1,767만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NWlaUDhJL0ZhajNyZ2xFeDRjeUMvZz09"
  },
  "s-a5a74aba0a": {
   "address": "충남 천안시 서북구 직산읍 직산로 136, 313호 (삼은리,정보영상융합센터)",
