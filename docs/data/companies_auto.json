@@ -360,6 +360,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d270596c88",
+  "name": "다코",
+  "group": "기타",
+  "type": "",
+  "business": "상품 종합 도매업",
+  "site": "경기 의왕시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cmZwZ1BFWkhxSm5HZ2dJdXpkYkRNUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-09eb55746b",
   "name": "대동정밀세라믹",
   "group": "",
@@ -523,6 +538,21 @@
   "agency": true,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-40222eb3ec",
+  "name": "도명이엔씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "보안시스템 서비스업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SlBHUFUyenZwVnZyN1A4dWgxUTJudz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-812b8fd959",
@@ -778,6 +808,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-02cca94965",
+  "name": "레인테크",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-cf52925221",
@@ -2155,6 +2200,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-72d4f1b096",
+  "name": "아메스산업",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 의왕시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NE9yVlNndlo4SHpHUERHOVhCQWdDdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -3975,6 +4035,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-07f9d69118",
+  "name": "윌인스트루먼트",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NWdjWFBMYmhoTGJhdUNLSDJnZ0NoQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-acdff8d70c",
   "name": "유니램",
   "group": "기타",
@@ -4135,6 +4210,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-fc27a6278c",
+  "name": "이레세미텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zm12ckNOWnFRR2hjU3dCYTBObHZVdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -5998,6 +6088,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-995385c2cf",
+  "name": "포틱스노바테크닉스",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-1b5f608cf2",
