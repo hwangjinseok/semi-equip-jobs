@@ -7500,6 +7500,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-31e1b56cb0",
+  "name": "테라텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SWRGTHhzRHlOcVlxTEdWdk9WZi82Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-7a41f42611",
   "name": "테론",
   "group": "중소기업",
