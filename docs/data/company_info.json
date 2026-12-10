@@ -2583,6 +2583,21 @@
   "revenue": "1,158억 8,435만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WjcrQTduQUpIL0crZW9VR3NLTUFDZz09"
  },
+ "s-1b5f608cf2": {
+  "address": "경기 안산시 상록구 안산테콤1길 19",
+  "ceo": "정윤수",
+  "checked": "2026-12-10",
+  "csn": "czBJc3E1d3lBUFF3ZkU5S0tnN0svUT09",
+  "employees": "365명",
+  "form": "중견기업, 병역특례 인증업체, 수출입 기업",
+  "founded": "2000년 3월 16일",
+  "group": "중견기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.poongsan.net",
+  "industry": "그 외 자동차용 신품 부품 제조업",
+  "revenue": "1,216억 8,625만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=czBJc3E1d3lBUFF3ZkU5S0tnN0svUT09"
+ },
  "s-1c9480d084": {
   "address": "충북 청주시 흥덕구 옥산면 과학산업4로 79-20",
   "business": "반도체 제조,도소매,개발",
@@ -3190,6 +3205,23 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "154억 1,591만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WnpZV3dxVVFXOWZ1aWZBQlRQelYvQT09"
+ },
+ "s-3a01a30cb3": {
+  "address": "충북 청주시 청원구 오창읍 양청송대길 10, 303호 (청주미래누리터, 지식산업센터)",
+  "business": "소프트웨어 개발 ,컴퓨터 주변기기,전기용기계장비및관련부품,전자상거래 소매업,비주거용 건물 임대업(점포, 자기땅),LED조명개발,품질기술서비스,연구개발",
+  "ceo": "최영웅",
+  "checked": "2026-12-10",
+  "csn": "VlN2b0I3ZUVQRmN6bEcwMVQ3aXBUZz09",
+  "employees": "25명",
+  "form": "스타트업, 중소기업, 주식회사",
+  "founded": "2010년 5월 18일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "home_error": "HTTPError",
+  "homepage": "http://raonsolution.com",
+  "industry": "응용 소프트웨어 개발 및 공급업",
+  "revenue": "42억 4,455만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VlN2b0I3ZUVQRmN6bEcwMVQ3aXBUZz09"
  },
  "s-3a1d539dfb": {
   "address": "경기 화성시 장지안길 6",
@@ -4738,6 +4770,9 @@
   "revenue": "39억 6,034만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUJlK2FPZWR6R1J4RjhKZVFRaGVqQT09"
  },
+ "s-995385c2cf": {
+  "checked": "2026-12-10"
+ },
  "s-9a5d6edc71": {
   "address": "경기 용인시 기흥구 중부대로 184, 에이동 비204호, 102호, 103호, 104호, 105호, 2405호, 2406호",
   "business": "반도체메모리검사장비 제조,판매/소프트웨어 개발,전자관련설비 연구개발,전자 엔지니어링",
@@ -6129,6 +6164,22 @@
   "revenue": "84억 338만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SmthODlPUVZBc3RDQ2ZMUVVGQlljQT09"
  },
+ "s-da99e402ae": {
+  "address": "인천 남동구 남동서로269번길 15",
+  "business": "금형， 자동화장비,무역및 무역알선,임대",
+  "ceo": "이노훈",
+  "checked": "2026-12-10",
+  "csn": "TGtCMTZncWJBaE5uZUh2emNJYk1RQT09",
+  "employees": "25명",
+  "form": "중소기업, 주식회사, 사단법인, 연구소, 수출입 기업",
+  "founded": "2004년 6월 16일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "http://www.fosys.co.kr",
+  "industry": "주형 및 금형 제조업",
+  "revenue": "59억 6,085만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TGtCMTZncWJBaE5uZUh2emNJYk1RQT09"
+ },
  "s-db67400378": {
   "address": "경기 오산시 외삼미로5번길 16, 101호",
   "business": "반도체,디스플레이 제조,기기,장비 설치,유지보수",
@@ -7094,6 +7145,9 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "49억 1,132만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TXpUU1J2QXFwYXRpN0tORS9teUd5dz09"
+ },
+ "w-377c1aa213": {
+  "checked": "2026-12-10"
  },
  "w-3ba1012d09": {
   "checked": "2026-12-09"
