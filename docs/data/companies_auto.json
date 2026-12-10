@@ -810,6 +810,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-e0722f524c",
+  "name": "동원파츠",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEdSUDBYZkg4WDZHUERnUkpOLyt4dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-812b8fd959",
   "name": "동탄이엔지",
   "group": "중소기업",
@@ -3360,6 +3375,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-4aa4425c91",
+  "name": "앰코테크놀로지코리아",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-5707d9ce22",
   "name": "양원",
   "group": "중소기업",
@@ -4588,6 +4618,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-eed93f59bc",
+  "name": "엔젯",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0g1Q21vWVFHZVhYencwc3pmYXZiUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "w-2a7127d198",
@@ -6840,6 +6885,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-7a97b12dc6",
+  "name": "케이씨파츠텍",
+  "group": "중견기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bVBhUHhJZXhSRExldVVRU2QwSXAyQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-f219a210db",
   "name": "케이에스맥",
   "group": "",
@@ -6973,6 +7033,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-606cd07148",
+  "name": "켐트로닉스",
+  "group": "대기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 화학제품 제조업",
+  "site": "세종 전동면",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dEdDREFJQmF3Q0s0YWZjd1FhNUdlZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-7482b4f3ed",
@@ -7377,7 +7452,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZEdDQmlxYk5OWEplb1AvUUJXeTFDUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-9cf8626592",
@@ -7437,7 +7512,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TTZuQXNMOW9pUDRSVmprYUNFU2lhQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-0512666ab9",
@@ -7495,9 +7570,9 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cHZ5NHMwUmphZFdtUVZ4RHZkWDlOdz09",
-  "agency": false,
+  "agency": true,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-51e56b7759",
@@ -7512,7 +7587,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-04cb4c6516",
@@ -7570,9 +7645,9 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
-  "agency": false,
+  "agency": true,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "w-21fe6e8aa1",
@@ -7903,6 +7978,36 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-d71a45903a",
+  "name": "티이엠씨씨엔에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충북 보은군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YUZhTXpJODFHSE00elNGeEhtMFNBQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-4ade8e42f9",
+  "name": "티케이지솔믹스",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K09TVHl2Y0tQQVhqcmZtRTErc2I1Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-fd76f87506",
@@ -8428,6 +8533,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-346301c9f4",
+  "name": "피플케어코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N1RwdnBkdTVSZGpReHJnNlV3eUlwUT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-90fde36f00",
