@@ -6822,7 +6822,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WXBKUm1mM2dpVUt4MmtFeXZtMHl1dz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-f219a210db",
@@ -6867,7 +6867,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NzFJUmoxeU5nYWxLVlZzclViN1Q5dz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-cfd770875f",
