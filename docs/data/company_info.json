@@ -2445,6 +2445,20 @@
   "revenue": "7억 3,622만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UEZMY0dwOWdZWWNqQWoybkNOdmNidz09"
  },
+ "s-1e8c2082e0": {
+  "address": "경기 오산시 가장산업서북1로 47",
+  "business": "반도체부품 및 전자부품 제조업,반도체부품 및 전자부품 도소매업, 무역",
+  "ceo": "김문선",
+  "checked": "2026-12-10",
+  "csn": "YUFPTFhLODdDd3E0TzFwUVhuZE9wdz09",
+  "employees": "28명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2023년 3월 30일",
+  "group": "중소기업",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "91억 6,766만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YUFPTFhLODdDd3E0TzFwUVhuZE9wdz09"
+ },
  "s-1efbcef4c6": {
   "address": "충남 천안시 서북구 백석공단1로 10, M동 409호",
   "ceo": "문용권",
@@ -3315,6 +3329,21 @@
   "industry": "반도체·광학·LCD",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Vnd0dVpwN3YyYnZ3MkdYMkVHb1dQQT09"
  },
+ "s-4d5d68dbe0": {
+  "address": "경기 파주시 산업단지길 76",
+  "business": "반도체부품 제조,도매",
+  "ceo": "이기철",
+  "checked": "2026-12-10",
+  "csn": "dGtrZ1NOcUN6L3FqbXN5R3pSSXc4Zz09",
+  "employees": "2,071명",
+  "founded": "1967년 3월 7일",
+  "home_checked": "2026-12-10",
+  "home_error": "URLError",
+  "homepage": "http://www.asekr.com",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "7,048억 521만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGtrZ1NOcUN6L3FqbXN5R3pSSXc4Zz09"
+ },
  "s-4f0fd10ec7": {
   "address": "경기 화성시 효행구 정남면 덕절제기길 45",
   "business": "반도체,디스플레이제조용 부품,장비 제조/부동산 임대",
@@ -3417,6 +3446,15 @@
   "group": "중소기업",
   "industry": "산업설비, 운송장비 및 공공장소 청소업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUowOGtsSjNvQ0hKeUQ1SU9sR1dzZz09"
+ },
+ "s-57a74fbf4e": {
+  "address": "경기 평택시 청북읍 현곡산단로93번길 60",
+  "ceo": "신규진",
+  "checked": "2026-12-10",
+  "csn": "blJOQ2ZXa3pwSmlnS0N0aFQ2eGNlZz09",
+  "employees": "12명",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=blJOQ2ZXa3pwSmlnS0N0aFQ2eGNlZz09"
  },
  "s-5909758301": {
   "address": "인천 계양구 서운산단로6길 5",
@@ -3762,6 +3800,22 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "571억 1,196만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEdxYnkrRFlPMit0S1hxRkFjZldHQT09"
+ },
+ "s-7399223323": {
+  "address": "경기 화성시 동탄구 동탄대로23길 93, 4층 (영천동,아너스카이)",
+  "business": "측정장치 도소매,유지,기술지원/엔지니어링",
+  "ceo": "김병희",
+  "checked": "2026-12-10",
+  "csn": "QzN6cFFyaUpLRnAvQk0ya25ncWtCUT09",
+  "employees": "110명",
+  "form": "중소기업, 외국 법인기업, 주식회사, 외부감사법인",
+  "founded": "2011년 1월 11일",
+  "group": "중소기업",
+  "home_checked": "2026-12-10",
+  "homepage": "https://www.novami.com/",
+  "industry": "정밀기기 및 과학기기 도매업",
+  "revenue": "404억 9,474만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QzN6cFFyaUpLRnAvQk0ya25ncWtCUT09"
  },
  "s-740b6fa163": {
   "address": "경기 화성시 병점구 세자로396번길 27, 2층",
@@ -6264,6 +6318,18 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "175억 2,875만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UFo0YzRZTEF6L2lMclV6em5zVjE4QT09"
+ },
+ "w-2bd8ff0784": {
+  "address": "경기 평택시 안중읍 안중북로 183",
+  "business": "반도체 제조용 기계 제조",
+  "ceo": "김제훈",
+  "checked": "2026-12-10",
+  "csn": "TXpUU1J2QXFwYXRpN0tORS9teUd5dz09",
+  "employees": "11명",
+  "founded": "2022년 3월 16일",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "49억 1,132만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TXpUU1J2QXFwYXRpN0tORS9teUd5dz09"
  },
  "w-3ba1012d09": {
   "checked": "2026-12-09"

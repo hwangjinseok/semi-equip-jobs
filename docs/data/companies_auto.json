@@ -405,6 +405,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-7399223323",
+  "name": "노바메저링인스트루먼트코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "정밀기기 및 과학기기 도매업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QzN6cFFyaUpLRnAvQk0ya25ncWtCUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-a2d51af843",
   "name": "노불방재",
   "group": "중소기업",
@@ -718,6 +733,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-1e8c2082e0",
+  "name": "더썬",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YUFPTFhLODdDd3E0TzFwUVhuZE9wdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-0da7c56f69",
@@ -1590,6 +1620,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-7aa0e5d964",
+  "name": "벤처피플",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Rmd6bWNsOHhRK0czeWF3aUE3bUNpZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-49ebb111a7",
   "name": "볼타오토메이션",
   "group": "",
@@ -2368,6 +2413,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-d065dafaf0",
+  "name": "스카우트",
+  "group": "기타",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U2F5TXIzNlhZMzN6bFZmb2kybTEwZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-7cb94c5b52",
@@ -4005,6 +4065,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-4d5d68dbe0",
+  "name": "에이에스이코리아",
+  "group": "기타",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 파주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGtrZ1NOcUN6L3FqbXN5R3pSSXc4Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-7a681b0960",
   "name": "에이에스텍",
   "group": "중소기업",
@@ -5085,12 +5160,42 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-9f2a68f3a8",
+  "name": "우리에어텍코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "기체 여과기 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T2cwTlhwWmhRUFJ0dFA2OGYrUU1YUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-dd910784f8",
   "name": "우림테크",
   "group": "",
   "type": "",
   "business": "",
   "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-2bd8ff0784",
+  "name": "우성이엔지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
   "hiring": "",
   "process": "",
   "career_url": "",
@@ -5532,7 +5637,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TUhmcVIrcVd2WFczNFVJRkVKTHVsQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-13099f9f05",
@@ -6267,7 +6372,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-446abb4a2c",
@@ -8171,6 +8276,21 @@
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ejJ2TlVkQldYMEVQdGRhM045dThYQT09",
   "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-dae976a7b7",
+  "name": "피플렙",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bGVYeU5YbVBJWmsza2RiQ3U1WkhJUT09",
+  "agency": true,
   "auto": true,
   "not_cosmetic": false
  },
