@@ -1395,6 +1395,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-812c71724e",
+  "name": "매니코어소프트",
+  "group": "중소기업",
+  "type": "",
+  "business": "응용 소프트웨어 개발 및 공급업",
+  "site": "서울 관악구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=THJ0RXVkVFdGQjBFbnFSMGRkR1BMZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-df08d88efa",
   "name": "매봉엔지니어링",
   "group": "중소기업",
@@ -1422,7 +1437,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WFBMV2tvNGdwZllPTGFObVhoMmJyQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-8f7a3ce171",
@@ -4515,6 +4530,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f5541454b4",
+  "name": "에이치엔에스하이텍",
+  "group": "기타",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ejNBTDBpVjZoWEEwNU1yQ29SeHlmZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-096f87d79a",
   "name": "에이치커넥트",
   "group": "",
@@ -5637,7 +5667,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b0hQNHVKWmJtbW5idTlacWtyRWlZdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "w-41a6436509",

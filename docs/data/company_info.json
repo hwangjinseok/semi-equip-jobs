@@ -822,6 +822,9 @@
   "industry": "기타 가공 공작기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eW5Kd1ltRHY3WUl5SjI0S1VMOTYrZz09"
  },
+ "j-3843bbf8d5": {
+  "checked": "2026-12-11"
+ },
  "j-3a7766556f": {
   "address": "충남 천안시 서북구 2공단5로 52 룩소르 비즈타워 850호",
   "business": "반도체 후 공정 설비 Prober / Tester / Bonder Setup 및 이설 Wafer Test / Prober Test 모든 기업이 고객",
@@ -2260,6 +2263,21 @@
   "revenue": "245억 8,651만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OHJWd1Y1aUN1REYxSy9PUUQ1V1l3Zz09"
  },
+ "s-0742c7e2b9": {
+  "address": "경기 용인시 처인구 유림로 165-22",
+  "business": "기계관련엔지니어링용역,전시,광고용기타 조명장치,냉음극네오관 및 인쇄회로기판,정밀기기,반도체장치부품,전자상거래업",
+  "ceo": "박윤택/박정용/박혜리",
+  "checked": "2026-12-11",
+  "csn": "NURpWFJjRzFyNUFjVWtYQXlMSTdiUT09",
+  "desc": "반도체서비스엔지니어링,반도체물류지원",
+  "form": "중소기업, 주식회사",
+  "founded": "2011년 8월 26일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.pspkorea.com",
+  "industry": "기타 엔지니어링 서비스업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NURpWFJjRzFyNUFjVWtYQXlMSTdiUT09"
+ },
  "s-078c2224b7": {
   "address": "경기 용인시 기흥구 서천로201번길 14, 701호",
   "business": "반도체설비 설치,유지보수/반도체제조용기계 제조",
@@ -2863,6 +2881,21 @@
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "40억 3,748만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YkNkYlhjQVVIY3pDOFAwZUJzMW9rdz09"
+ },
+ "s-220a1dd872": {
+  "address": "경기 안성시 양성면 만세로 712",
+  "business": "반도체,LCD장비,2차전지설비,FPCB를투를설비 제조,도소매",
+  "ceo": "윤형규",
+  "checked": "2026-12-11",
+  "csn": "SVRhNkE5SkNGUE1lSk9aZHZyOGZFQT09",
+  "employees": "44명",
+  "form": "중소기업, 주식회사, 병역특례 인증업체, 수출입 기업",
+  "founded": "2010년 7월 21일",
+  "group": "중소기업",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.pierobotics.co.kr",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SVRhNkE5SkNGUE1lSk9aZHZyOGZFQT09"
  },
  "s-2280230e10": {
   "address": "경기 광명시 일직로 43, 씨동 902호,903호,904호 (일직동,지아이디씨)",
@@ -6023,6 +6056,18 @@
   "industry": "기타 엔지니어링 서비스업",
   "revenue": "29억 4,104만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YlUwL2k1SkpTbVlsT0RYUmpmcG5Ldz09"
+ },
+ "s-ce06d2e305": {
+  "address": "경기 화성시 동탄구 동탄기흥로257번나길 14-1, 401호",
+  "business": "전자부품,전기부품,기계부품 판매유통,도소매",
+  "ceo": "강대한",
+  "checked": "2026-12-11",
+  "csn": "NDVKQ0hQeUtrL3EvWVJNYzZZU2FIZz09",
+  "employees": "3명",
+  "founded": "2017년 10월 24일",
+  "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "revenue": "3억 3,100만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NDVKQ0hQeUtrL3EvWVJNYzZZU2FIZz09"
  },
  "s-ce08fe2cfc": {
   "address": "경기 시흥시 마유로238번길 15, 108호 (정왕동,시화공단3나)",
