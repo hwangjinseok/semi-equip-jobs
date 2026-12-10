@@ -7050,6 +7050,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-cb271c53c4",
+  "name": "지오엘리먼트",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q0FxSnJZcjc5MkRnTWlEUTVMR00ydz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4544e3576a",
   "name": "지티",
   "group": "중소기업",
@@ -8682,7 +8697,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SVRhNkE5SkNGUE1lSk9aZHZyOGZFQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-3843bbf8d5",

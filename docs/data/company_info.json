@@ -4659,6 +4659,18 @@
   "revenue": "357억 9,973만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N3N3QjNpSjgrNTZSeU55a2IreFdTQT09"
  },
+ "s-812c71724e": {
+  "address": "서울 관악구 관악로 1, 138동 308호 (신림동,서울대학교)",
+  "business": "소프트웨어 개발,판매/컴퓨터시스템 설계,제작,구축,판매,정보통신시스템 컨설팅,교육/컴퓨터,특수목적컴퓨터 제조",
+  "ceo": "박정호",
+  "checked": "2026-12-11",
+  "csn": "THJ0RXVkVFdGQjBFbnFSMGRkR1BMZz09",
+  "employees": "24명",
+  "founded": "2012년 6월 21일",
+  "industry": "응용 소프트웨어 개발 및 공급업",
+  "revenue": "55억 7,743만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=THJ0RXVkVFdGQjBFbnFSMGRkR1BMZz09"
+ },
  "s-81b3ddc1b9": {
   "address": "경기 수원시 권선구 산업로155번길 139",
   "business": "AMOLED(디스플레이) 등 제조장비 제조,도매",
@@ -7045,6 +7057,23 @@
   "csn": "SmJYWVBWemFDWGxENDdBR0lyT3dtQT09",
   "industry": "전기·전자·제어",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SmJYWVBWemFDWGxENDdBR0lyT3dtQT09"
+ },
+ "s-f5541454b4": {
+  "address": "대전 유성구 테크노1로 62-7",
+  "business": "ACF(이방성전도필름),수정진동자,수정발진기 제조",
+  "ceo": "김정희",
+  "certs": [
+   "ISO 9001"
+  ],
+  "checked": "2026-12-11",
+  "csn": "ejNBTDBpVjZoWEEwNU1yQ29SeHlmZz09",
+  "employees": "175명",
+  "founded": "1995년 12월 6일",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.hnshightech.com",
+  "industry": "그 외 기타 전자부품 제조업",
+  "revenue": "818억 8,678만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ejNBTDBpVjZoWEEwNU1yQ29SeHlmZz09"
  },
  "s-f5bda3b4fd": {
   "address": "경기 평택시 진위면 마산6로 57",
