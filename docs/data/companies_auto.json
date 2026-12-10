@@ -360,6 +360,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-34abcb5006",
+  "name": "뉴런엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 엔지니어링 서비스업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGxVWEloVEJRSm9jTW1kWEV1OFBZQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-bbdd0da5af",
   "name": "뉴진",
   "group": "중소기업",
@@ -1065,6 +1080,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-8f7a3ce171",
+  "name": "맨토스파워",
+  "group": "중소기업",
+  "type": "",
+  "business": "임시 및 일용 인력 공급업",
+  "site": "서울 마포구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WW5hU1o4NEUrZGtoWTdsN0JLelBsQT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-0812057f86",
   "name": "멀텍",
   "group": "중소기업",
@@ -1123,6 +1153,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-c10597fc2f",
+  "name": "명진기업",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 송풍기 및 배기장치 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YkR0dFd5Yks0WUxKdGhXQVJxc3A2Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-bd2955ead8",
@@ -1468,6 +1513,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-579010e977",
+  "name": "비에이블컨설팅그룹",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmtYK0N4UzZqODRLY09HYUpnVDAwdz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-fb48b1311b",
@@ -1980,6 +2040,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-849c868dc3",
+  "name": "스파크엑스",
+  "group": "중소기업",
+  "type": "",
+  "business": "응용 소프트웨어 개발 및 공급업",
+  "site": "서울 송파구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dk9tZ1h6clFqQnk4RUUvZG9EQklWQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-0058509bf8",
   "name": "시냅스이미징",
   "group": "중소기업",
@@ -2157,7 +2232,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-93ec719bad",
@@ -2487,7 +2562,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Vmx4VndaYzhxN0xlelR5YkpuY0FHUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-f187bcb30f",
@@ -4275,6 +4350,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-57a74fbf4e",
+  "name": "웰컴코리아",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=blJOQ2ZXa3pwSmlnS0N0aFQ2eGNlZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d93c710f53",
   "name": "위드텍",
   "group": "중소기업",
@@ -4558,6 +4648,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-3273d5db7e",
+  "name": "이노에이팩코리아(Ino-APACkorea)",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dDdJUzVlK09PQnlOMUkybmJybkcwQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-cf17eb1c84",
@@ -6681,6 +6786,21 @@
   "type": "",
   "business": "",
   "site": "인천 남동구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-86bd8f0c9d",
+  "name": "피앤에스인터내셔날",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
   "hiring": "",
   "process": "",
   "career_url": "",
