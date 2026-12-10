@@ -4935,6 +4935,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-a5111f8ce9",
+  "name": "엠케이프로",
+  "group": "기타",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b1dPMmhtb2U3VGl1TnVrWllHOC92UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-9a70031ded",
   "name": "엠투에스",
   "group": "중소기업",
@@ -7152,7 +7167,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-dd9ce086ed",
