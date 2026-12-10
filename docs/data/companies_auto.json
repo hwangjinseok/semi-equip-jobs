@@ -840,6 +840,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d3da13675f",
+  "name": "디에이치천안공장",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QmlpQTNZL3FrcmNPK0lqODBUUGMvUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-2af337749b",
   "name": "디엠에스",
   "group": "대기업",
@@ -1305,6 +1320,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-276cb0afe3",
+  "name": "발카코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 그 외 비경화 고무제품 제조업",
+  "site": "서울 영등포구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cUI3VkE4ek1pMlk5ZXc4Q01FM3hTZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-5d53efadb8",
   "name": "백그라운드",
   "group": "중소기업",
@@ -1755,6 +1785,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-a5a74aba0a",
+  "name": "선진테크윈",
+  "group": "중소기업",
+  "type": "",
+  "business": "절삭가공 및 유사처리업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2RaZmlIcXdVNHIwMWYwUy9xMUtrdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cdb0c9b95e",
   "name": "선후솔루션",
   "group": "중소기업",
@@ -1810,6 +1855,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-61c7766bd7",
+  "name": "성화테크",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MGZ6RC85NU5nK0xLdEhSMnZKNnpsdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2143,6 +2203,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-a34103fd09",
+  "name": "신우에이엔티",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NWlaUDhJL0ZhajNyZ2xFeDRjeUMvZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "w-e3a049e140",
@@ -4260,6 +4335,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-cab9357ffb",
+  "name": "오엘테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "인천 남동구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wi8vMVc4cUh5dFEwY2UxOHJTbExJdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9b319e65d2",
   "name": "오코스",
   "group": "중소기업",
@@ -4440,6 +4530,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-4f09b4f1ee",
+  "name": "웰머",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cXVPZVlmdnpjTUt5S2wrRElpSFBWQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-57a74fbf4e",
   "name": "웰컴코리아",
   "group": "기타",
@@ -4498,6 +4603,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-8c1cb930d5",
+  "name": "위키에이드",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ek8xWXlUWSs5V1VyaGNySnNoR0JLZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-b6b470d4da",
@@ -4888,6 +5008,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-5090176798",
+  "name": "이에스이",
+  "group": "중소기업",
+  "type": "",
+  "business": "인쇄 및 제책용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cStudWlYajZBZDRvNzJuTGxnODhTUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-7d2b0262e8",
@@ -5395,6 +5530,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bkpaK1piMTZHM2JOcm42d091TjdWdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-446abb4a2c",
+  "name": "제타",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1NUcXBJK0Iwc2ZnYWc5Nk0rUG5Pdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
