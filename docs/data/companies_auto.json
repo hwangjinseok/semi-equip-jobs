@@ -240,6 +240,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-254bf94a25",
+  "name": "나래나노텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SiswWTdFMDNhS1dyRHMyWWcrc29DUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cb13475442",
   "name": "나린그룹",
   "group": "중소기업",
@@ -250,6 +265,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SEZtR0lYbklyWmdNT25IOVZDaVhUdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-d7d636695c",
+  "name": "나우이엔지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cVJJelZIODJqamJPdWxtTU4rOWExdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -310,6 +340,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1ZjTDNuRmtFdzA2VFVyZjh1Q09BUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-bbdd0da5af",
+  "name": "뉴진",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TnJRazgyd09TdzdFbm9KNGJaK09nZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -855,6 +900,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-cdccbec338",
+  "name": "루켄테크놀러지스",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전기장비 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T1c2bHNydTY1Z09QUUt1YlNnbms0dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-651400df5a",
   "name": "리더스원코리아",
   "group": "",
@@ -970,6 +1030,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MkliSmU0SVdZaUozcDIwRjVoRG5LUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-0812057f86",
+  "name": "멀텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전기장비 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b2Z3VmVJSjNOd0FvNVZnZHo4STRBZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -2157,7 +2232,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TTdKam1LRUJkTkoyQUljaDY5TEZ0Zz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-2e4f8c2f32",
@@ -2215,6 +2290,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-ebe9a180f9",
+  "name": "아론",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eGF5S2Ryb0ltQzJFMHRYamQ2ZE1Pdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -3087,7 +3177,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UHpwTXVrNXFVNHdZc2lvS3NtS0xNdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-affe2d99c2",
@@ -4155,6 +4245,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-c02a454675",
+  "name": "유닉스엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 로봇 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YkxoOVJ4NTlMamN4a093R0RHTXdpZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9b2138fa3a",
   "name": "유앤아이",
   "group": "기타",
@@ -4242,7 +4347,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MUw1cWxTcGw5dnhRRGZkSUdxWitJdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-3293b52cf6",
@@ -4830,6 +4935,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-7680098bde",
+  "name": "제이이티(J.E.T.Co.,Ltd.)(영업소)",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U3dFY3BGV0tZRE1PRk54a1dpdjJCZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-29446a7ed1",
   "name": "제이케이테크",
   "group": "중소기업",
@@ -4945,6 +5065,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-71b2f65ab1",
+  "name": "지더블유시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "액정 표시장치 제조업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QzhSY3hMOW1Sc2VwcHZQUjkzZm9iQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -5893,6 +6028,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-2f58cbe7b6",
+  "name": "티아이에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 물품 취급장비 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VmpOQWZ4V1ZncWIxbUFQZ2Y5T1Vzdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-7396862f4e",
