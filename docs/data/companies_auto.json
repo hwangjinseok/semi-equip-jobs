@@ -4395,6 +4395,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f36079331e",
+  "name": "에이비알",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZWxHRUc0VHJGZ1J2R2FZR0dMa0VEZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-aa7d1ee480",
   "name": "에이셋",
   "group": "중소기업",
