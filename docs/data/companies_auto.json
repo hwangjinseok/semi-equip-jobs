@@ -8760,6 +8760,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-c06364bc2a",
+  "name": "티케이씨 청주사업장",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cjJGUHNTZnhIZ3pueFZRSTQ0RWFoZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4ade8e42f9",
   "name": "티케이지솔믹스",
   "group": "중소기업",

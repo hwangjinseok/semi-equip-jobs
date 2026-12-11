@@ -6146,6 +6146,18 @@
   "revenue": "94억 5,401만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YkxoOVJ4NTlMamN4a093R0RHTXdpZz09"
  },
+ "s-c06364bc2a": {
+  "address": "충북 청주시 흥덕구 직지대로435번길 88",
+  "business": "표면처리자동화장치 조립외",
+  "checked": "2026-12-11",
+  "csn": "cjJGUHNTZnhIZ3pueFZRSTQ0RWFoZz09",
+  "employees": "62명",
+  "founded": "1996년 9월 5일",
+  "home_checked": "2026-12-11",
+  "homepage": "http://www.tkc21.com/",
+  "industry": "반도체·광학·LCD",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cjJGUHNTZnhIZ3pueFZRSTQ0RWFoZz09"
+ },
  "s-c0a1ad8362": {
   "address": "충남 아산시 음봉면 산동로 246-61",
   "business": "반도체제조용장비,기계,무선통신,신재생에너지시스템부품 제조",
@@ -7577,6 +7589,21 @@
   "industry": "구조용 금속 판제품 및 공작물 제조업",
   "revenue": "98억 7,807만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d1ZpV1pIS0hSd0dGcU9FcFhHVkRCdz09"
+ },
+ "s-f48d3fe3e9": {
+  "address": "경기 평택시 청북읍 청북산단로 138",
+  "business": "반도체칩 제조",
+  "ceo": "이대교",
+  "checked": "2026-12-11",
+  "csn": "THl2U0xvVEtac3ozZzBZVkhyQnFtdz09",
+  "form": "중견기업, 코스닥, 주식회사",
+  "founded": "2000년 2월 10일",
+  "group": "중견기업",
+  "home_checked": "2026-12-11",
+  "home_error": "URLError",
+  "homepage": "http://www.lbsemicon.com",
+  "industry": "발광 다이오드 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=THl2U0xvVEtac3ozZzBZVkhyQnFtdz09"
  },
  "s-f5541454b4": {
   "address": "대전 유성구 테크노1로 62-7",
