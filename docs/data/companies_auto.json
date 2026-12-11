@@ -4110,6 +4110,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-b80e0990b1",
+  "name": "에스이앤에스",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 엔지니어링 서비스업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UldHY0VCZnNIMktTWThaUFhsOWFHdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-2412f1b048",
   "name": "에스이엠",
   "group": "기타",
