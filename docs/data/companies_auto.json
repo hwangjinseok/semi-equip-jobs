@@ -555,6 +555,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-ca267be9d7",
+  "name": "다온코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zzl2SStmUVVGUXVLblA4SCt6RU43UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-17c3c75031",
   "name": "다올FA",
   "group": "",
@@ -4686,6 +4701,21 @@
   "type": "",
   "business": "",
   "site": "세종 외",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-b2dec626ad",
+  "name": "에이치큐에스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 용인시",
   "hiring": "",
   "process": "",
   "career_url": "",

@@ -6273,6 +6273,20 @@
   "revenue": "236억 4,631만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=STRTekNKSHJ0dGRscmhzbEZxazdJUT09"
  },
+ "s-ca267be9d7": {
+  "address": "충남 아산시 둔포면 아산밸리로388번길 17, 2층",
+  "business": "반도체 제조업",
+  "ceo": "장신",
+  "checked": "2026-12-11",
+  "csn": "Zzl2SStmUVVGUXVLblA4SCt6RU43UT09",
+  "employees": "10명",
+  "form": "중소기업, 주식회사",
+  "founded": "2023년 1월 2일",
+  "group": "중소기업",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "44억 5,136만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zzl2SStmUVVGUXVLblA4SCt6RU43UT09"
+ },
  "s-ca7ea0977d": {
   "checked": "2026-12-11"
  },
@@ -8048,6 +8062,9 @@
  },
  "w-b0094778d8": {
   "checked": "2026-12-10"
+ },
+ "w-b2dec626ad": {
+  "checked": "2026-12-11"
  },
  "w-b35376b29a": {
   "checked": "2026-12-09"
