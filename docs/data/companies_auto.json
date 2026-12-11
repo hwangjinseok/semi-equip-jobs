@@ -5160,6 +5160,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f48d3fe3e9",
+  "name": "엘비세미콘",
+  "group": "중견기업",
+  "type": "",
+  "business": "발광 다이오드 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=THl2U0xvVEtac3ozZzBZVkhyQnFtdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-5e8f86c2b8",
   "name": "엘에스테크",
   "group": "중소기업",
