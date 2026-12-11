@@ -735,6 +735,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ccebc64d1a",
+  "name": "대일시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eGpRQ1hPa1hGZit2OWJVcCtrb1JUdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-f9edc4164d",
   "name": "대흥ENG",
   "group": "",
