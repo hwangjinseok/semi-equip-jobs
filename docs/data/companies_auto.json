@@ -5235,6 +5235,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-2d3fdcb29a",
+  "name": "엠에스케이",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "서울",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-0bb15b1049",
   "name": "엠에스티엔지니어링",
   "group": "",
