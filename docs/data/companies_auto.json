@@ -4407,7 +4407,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZWxHRUc0VHJGZ1J2R2FZR0dMa0VEZz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-aa7d1ee480",
