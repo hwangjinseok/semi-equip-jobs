@@ -1035,6 +1035,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-771d149a9b",
+  "name": "디알반도체장비",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlgyVzdFTEozQ051RHhKaTdpN1pkdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-ba4fb7c4b0",
   "name": "디앤씨",
   "group": "",
