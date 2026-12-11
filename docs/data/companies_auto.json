@@ -7080,6 +7080,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-aed2266249",
+  "name": "주원하이텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-670fee56cd",
   "name": "주한솔루션",
   "group": "",
