@@ -5445,6 +5445,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ac7dffc108",
+  "name": "엠피닉스",
+  "group": "중소기업",
+  "type": "",
+  "business": "광학렌즈 및 광학요소 제조업",
+  "site": "광주 북구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dnRTdVZVQ1VCRGhWeGtmMmJiVGJPUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b69bb687b4",
   "name": "엠피티솔루션",
   "group": "기타",
@@ -7810,6 +7825,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-5a3db97318",
+  "name": "코어인텍",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=blRBNWt1U3o3WjBOSm16bENpL3owUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
