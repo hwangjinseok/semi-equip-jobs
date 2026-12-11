@@ -615,6 +615,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-c57b5e4b7b",
+  "name": "다원파워트론",
+  "group": "중견기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S0hYNnpVRFhxZ09abEpKTjRhbjJXdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-d0255e001a",
   "name": "다이이치코리아",
   "group": "중소기업",
@@ -9553,6 +9568,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-b862d4931f",
+  "name": "휴템",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a0t2em9Jb3pLMXNNckhlc252NFlwQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-6a0d829ca5",
