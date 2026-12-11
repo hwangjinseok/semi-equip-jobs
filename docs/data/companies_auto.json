@@ -465,6 +465,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f359a8769e",
+  "name": "노바쎄미",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "인천 부평구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wnhnc0VqSDRld0RYT3l4bDIyTnFSUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-a2d51af843",
   "name": "노불방재",
   "group": "중소기업",
@@ -4812,7 +4827,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-f133bac03a",
@@ -8487,7 +8502,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-8e79056255",
