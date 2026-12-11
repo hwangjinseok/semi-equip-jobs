@@ -5895,6 +5895,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-16ca415a91",
+  "name": "우신이앤에스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-3a7766556f",
   "name": "우아프로",
   "group": "",
