@@ -3225,6 +3225,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-80853376d8",
+  "name": "씽크소프트",
+  "group": "중소기업",
+  "type": "",
+  "business": "시스템 소프트웨어 개발 및 공급업",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eTl6anFRNDg1TzNmaWdmcnJoZURKZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b3a1068dcc",
   "name": "아드반테스트코리아",
   "group": "중견기업",
@@ -3643,6 +3658,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-c77a811c22",
+  "name": "알피에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T21GVHFsRzFNdWI2aTl2MVJjeHpEQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-41d7c00a08",
