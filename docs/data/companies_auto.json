@@ -7800,6 +7800,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-51061606aa",
+  "name": "코멕스",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "서울 송파구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V052TzNhc3JnQTBOUS9UWW5qM1IvUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-632237d213",
   "name": "코비스테크놀로지",
   "group": "",
