@@ -1875,6 +1875,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-505c61ef5e",
+  "name": "브릿지파트너스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4ce209dbf7",
   "name": "브이비젼",
   "group": "중소기업",
@@ -7870,6 +7885,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=blRBNWt1U3o3WjBOSm16bENpL3owUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-96c1e76b92",
+  "name": "코어텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
