@@ -4122,7 +4122,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UldHY0VCZnNIMktTWThaUFhsOWFHdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-2412f1b048",
@@ -4450,6 +4450,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YWwwdlhiSXJQK2Rvb044d0hLWkI2QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-e29208cbb2",
+  "name": "에이에스엠",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QlIzNTl3OS9MQ0NLa0RxL29TUS9mQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
