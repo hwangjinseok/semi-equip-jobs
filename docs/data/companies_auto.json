@@ -4800,6 +4800,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-1aa785cbbd",
+  "name": "에이피텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f133bac03a",
   "name": "에임즈인터내셔널코리아",
   "group": "중소기업",
@@ -5995,6 +6010,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M3Rtd2JZd3dyZmRSUWFRcUlHYlRYZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-9b538e9ee4",
+  "name": "유니퓨전",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 측정, 시험, 항해, 제어 및 정밀기기 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a0tQT3BsUnBVenBNWi8yK3ptQ21adz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -8443,6 +8473,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "j-bb8c9f3713",
+  "name": "티에프테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-8e79056255",
