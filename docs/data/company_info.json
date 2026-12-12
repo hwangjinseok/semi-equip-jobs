@@ -453,14 +453,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.hanamts.com",
   "industry": "기타 반도체소자 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZEZoTTV2Z0JaQTU2RTlGZ0hoN0l0dz09",
   "pay": {
-   "year": 2025,
    "avg": "7,680",
+   "max": "8,441",
    "min": "3,957",
-   "max": "8,441"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZEZoTTV2Z0JaQTU2RTlGZ0hoN0l0dz09"
  },
  "hanmi": {
   "address": "인천 서해구 가좌로30번길 14",
@@ -476,14 +476,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.hanmisemi.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZHJra3hoeHJUd3l4TS9adVk5MnhsQT09",
   "pay": {
-   "year": 2025,
    "avg": "6,530",
+   "max": "8,334",
    "min": "3,456",
-   "max": "8,334"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZHJra3hoeHJUd3l4TS9adVk5MnhsQT09"
  },
  "hansoliones": {
   "address": "경기 안성시 고삼면 안성대로 2061",
@@ -498,14 +498,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.hansoliones.co.kr",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QjZ5T2VQbmZsWjh0bDNLcXVYN1NxQT09",
   "pay": {
-   "year": 2025,
    "avg": "6,461",
+   "max": "7,814",
    "min": "3,527",
-   "max": "7,814"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QjZ5T2VQbmZsWjh0bDNLcXVYN1NxQT09"
  },
  "hanwhasemitech": {
   "address": "경남 창원시 성산구 정동로 84",
