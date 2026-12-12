@@ -4260,6 +4260,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-028a68f59f",
+  "name": "에스제이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M1ZCRWRWSXBZc2tZZkZMM01vWHJ5UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-ec0e312d55",
   "name": "에스케이에코플랜트",
   "group": "대기업",
