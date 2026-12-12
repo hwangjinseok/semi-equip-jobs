@@ -8835,6 +8835,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-601c0bd836",
+  "name": "티에스테크놀로지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 외",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-2b70cbc9db",
   "name": "티에프씨랩",
   "group": "중소기업",
