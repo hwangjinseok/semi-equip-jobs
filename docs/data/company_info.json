@@ -59,7 +59,9 @@
   "home_checked": "2026-12-08",
   "homepage": "http://apsystems.co.kr",
   "industry": "디스플레이 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmJWSUF0R3JEbVZPczZmTXl1MklFQT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmJWSUF0R3JEbVZPczZmTXl1MklFQT09",
+  "pay": null,
+  "pay_checked": "2026-12-12"
  },
  "asmk": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 63-11",
@@ -73,7 +75,14 @@
   "homepage": "http://www.asm.com",
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "4,724억 3,480만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QTFubWVwbDMrYXFwQUZLSmJ0M0NSdz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QTFubWVwbDMrYXFwQUZLSmJ0M0NSdz09",
+  "pay": {
+   "year": 2025,
+   "avg": "9,912",
+   "min": "4,326",
+   "max": "12,096"
+  },
+  "pay_checked": "2026-12-12"
  },
  "asml": {
   "address": "경기 화성시 동탄구 동탄대로9가길 47",
@@ -90,7 +99,14 @@
   "homepage": "http://www.asml.com",
   "industry": "기타 엔지니어링 서비스업",
   "revenue": "14조 6,573억 6,515만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MXpxd2JBTytaUDZNZmY3amRtMWNnUT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MXpxd2JBTytaUDZNZmY3amRtMWNnUT09",
+  "pay": {
+   "year": 2025,
+   "avg": "10,388",
+   "min": "5,378",
+   "max": "13,342"
+  },
+  "pay_checked": "2026-12-12"
  },
  "auros": {
   "address": "경기 화성시 동탄구 삼성1로5길 25",
@@ -106,7 +122,9 @@
   "homepage": "http://www.aurostech.com",
   "industry": "그 외 기타 특수목적용 기계 제조업",
   "revenue": "508억 1,420만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T3k3OC9GRmpTa2JCRTRpdEtudXZoZz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T3k3OC9GRmpTa2JCRTRpdEtudXZoZz09",
+  "pay": null,
+  "pay_checked": "2026-12-12"
  },
  "brooks": {
   "checked": "2026-12-08"
@@ -125,7 +143,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.cnghitech.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUdDZ1pLTzFmVzRwWVNHb1luL1B3Zz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUdDZ1pLTzFmVzRwWVNHb1luL1B3Zz09",
+  "pay": {
+   "year": 2025,
+   "avg": "7,880",
+   "min": "3,982",
+   "max": "9,052"
+  },
+  "pay_checked": "2026-12-12"
  },
  "cymechs": {
   "address": "경기 화성시 동탄구 동탄산단2길 47",
@@ -141,7 +166,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.cymechs.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VkhEem0wVTAwakltSW43aVFwZ1Rzdz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VkhEem0wVTAwakltSW43aVFwZ1Rzdz09",
+  "pay": {
+   "year": 2025,
+   "avg": "6,755",
+   "min": "3,599",
+   "max": "8,106"
+  },
+  "pay_checked": "2026-12-12"
  },
  "deviceeng": {
   "checked": "2026-12-08"
@@ -158,7 +190,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.di.co.kr",
   "industry": "전자기 측정, 시험 및 분석기구 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OWZpeUluWGQwTXJzaGkwZE9UWHcwdz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OWZpeUluWGQwTXJzaGkwZE9UWHcwdz09",
+  "pay": {
+   "year": 2025,
+   "avg": "9,500",
+   "min": "4,241",
+   "max": "10,478"
+  },
+  "pay_checked": "2026-12-12"
  },
  "disco": {
   "address": "경기 성남시 분당구 판교로255번길 28",
