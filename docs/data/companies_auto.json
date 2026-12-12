@@ -9585,6 +9585,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-701c39ee79",
+  "name": "하나베스트",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VmNjdzZYU2pEVFZzWEJwSS80M2Rrdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-17bb6469f7",
   "name": "하이퍼그램",
   "group": "중소기업",
