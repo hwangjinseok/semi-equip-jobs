@@ -5757,7 +5757,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUZNTXhJY3dSVkgzMVRtSDZKaENRUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-ab4c3f4227",
@@ -9610,6 +9610,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NW54WTZWTmtyVnpydlh2NkY4RllYUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-bde5337b1d",
+  "name": "한국시바우라메카트로닉스",
+  "group": "기타",
+  "type": "",
+  "business": "상품 종합 중개업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Wk0zZWErbTRad3FiaEpOTnJxVy9oZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
