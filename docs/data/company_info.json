@@ -59,9 +59,9 @@
   "home_checked": "2026-12-08",
   "homepage": "http://apsystems.co.kr",
   "industry": "디스플레이 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmJWSUF0R3JEbVZPczZmTXl1MklFQT09",
   "pay": null,
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TmJWSUF0R3JEbVZPczZmTXl1MklFQT09"
  },
  "asmk": {
   "address": "경기 화성시 동탄구 동탄첨단산업1로 63-11",
@@ -74,15 +74,15 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.asm.com",
   "industry": "반도체 제조용 기계 제조업",
-  "revenue": "4,724억 3,480만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QTFubWVwbDMrYXFwQUZLSmJ0M0NSdz09",
   "pay": {
-   "year": 2025,
    "avg": "9,912",
+   "max": "12,096",
    "min": "4,326",
-   "max": "12,096"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "revenue": "4,724억 3,480만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QTFubWVwbDMrYXFwQUZLSmJ0M0NSdz09"
  },
  "asml": {
   "address": "경기 화성시 동탄구 동탄대로9가길 47",
@@ -98,15 +98,15 @@
   "home_error": "HTTPError",
   "homepage": "http://www.asml.com",
   "industry": "기타 엔지니어링 서비스업",
-  "revenue": "14조 6,573억 6,515만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MXpxd2JBTytaUDZNZmY3amRtMWNnUT09",
   "pay": {
-   "year": 2025,
    "avg": "10,388",
+   "max": "13,342",
    "min": "5,378",
-   "max": "13,342"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "revenue": "14조 6,573억 6,515만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MXpxd2JBTytaUDZNZmY3amRtMWNnUT09"
  },
  "auros": {
   "address": "경기 화성시 동탄구 삼성1로5길 25",
@@ -121,10 +121,10 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.aurostech.com",
   "industry": "그 외 기타 특수목적용 기계 제조업",
-  "revenue": "508억 1,420만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T3k3OC9GRmpTa2JCRTRpdEtudXZoZz09",
   "pay": null,
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "revenue": "508억 1,420만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=T3k3OC9GRmpTa2JCRTRpdEtudXZoZz09"
  },
  "brooks": {
   "checked": "2026-12-08"
@@ -143,14 +143,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.cnghitech.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUdDZ1pLTzFmVzRwWVNHb1luL1B3Zz09",
   "pay": {
-   "year": 2025,
    "avg": "7,880",
+   "max": "9,052",
    "min": "3,982",
-   "max": "9,052"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VUdDZ1pLTzFmVzRwWVNHb1luL1B3Zz09"
  },
  "cymechs": {
   "address": "경기 화성시 동탄구 동탄산단2길 47",
@@ -166,14 +166,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.cymechs.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VkhEem0wVTAwakltSW43aVFwZ1Rzdz09",
   "pay": {
-   "year": 2025,
    "avg": "6,755",
+   "max": "8,106",
    "min": "3,599",
-   "max": "8,106"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VkhEem0wVTAwakltSW43aVFwZ1Rzdz09"
  },
  "deviceeng": {
   "checked": "2026-12-08"
@@ -190,14 +190,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.di.co.kr",
   "industry": "전자기 측정, 시험 및 분석기구 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OWZpeUluWGQwTXJzaGkwZE9UWHcwdz09",
   "pay": {
-   "year": 2025,
    "avg": "9,500",
+   "max": "10,478",
    "min": "4,241",
-   "max": "10,478"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OWZpeUluWGQwTXJzaGkwZE9UWHcwdz09"
  },
  "disco": {
   "address": "경기 성남시 분당구 판교로255번길 28",
@@ -213,7 +213,14 @@
   "homepage": "http://www.disco.co.jp",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "revenue": "767억 4,608만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RE56dHlodUVJMEhYR0RONmNxK2JKdz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RE56dHlodUVJMEhYR0RONmNxK2JKdz09",
+  "pay": {
+   "year": 2025,
+   "avg": "8,923",
+   "min": "4,436",
+   "max": "9,470"
+  },
+  "pay_checked": "2026-12-12"
  },
  "dit": {
   "business": "반도체 제조 장비,반도체 자동광학검사장비 제조",
