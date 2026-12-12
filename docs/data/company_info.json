@@ -518,15 +518,15 @@
   "home_checked": "2026-12-08",
   "homepage": "https://www.hanwhasemitech.com/ko/",
   "industry": "반도체 제조용 기계 제조업",
-  "revenue": "4,312억 1,599만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bVdwSU5NY1JFdGc2ZGl0NU10cEVHZz09",
   "pay": {
-   "year": 2025,
    "avg": "10,278",
+   "max": "11,236",
    "min": "4,695",
-   "max": "11,236"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "revenue": "4,312억 1,599만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bVdwSU5NY1JFdGc2ZGl0NU10cEVHZz09"
  },
  "hanyangeng": {
   "checked": "2026-12-08"
