@@ -212,15 +212,15 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.disco.co.jp",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
-  "revenue": "767억 4,608만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RE56dHlodUVJMEhYR0RONmNxK2JKdz09",
   "pay": {
-   "year": 2025,
    "avg": "8,923",
+   "max": "9,470",
    "min": "4,436",
-   "max": "9,470"
+   "year": 2025
   },
-  "pay_checked": "2026-12-12"
+  "pay_checked": "2026-12-12",
+  "revenue": "767억 4,608만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RE56dHlodUVJMEhYR0RONmNxK2JKdz09"
  },
  "dit": {
   "business": "반도체 제조 장비,반도체 자동광학검사장비 제조",
@@ -234,7 +234,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.okdit.co.kr",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U3pLNjZ0WnBxME9oa1FxYmsramY0Zz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U3pLNjZ0WnBxME9oa1FxYmsramY0Zz09",
+  "pay": {
+   "year": 2025,
+   "avg": "7,790",
+   "min": "3,688",
+   "max": "8,743"
+  },
+  "pay_checked": "2026-12-12"
  },
  "ebara": {
   "address": "경기 평택시 산단로16번길 11",
@@ -248,7 +255,14 @@
   "homepage": "http://www.ebara.co.kr",
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "2,270억 3,648만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bGNhbnZWSW5nU3hBdWxNSUZRbXBudz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bGNhbnZWSW5nU3hBdWxNSUZRbXBudz09",
+  "pay": {
+   "year": 2025,
+   "avg": "8,225",
+   "min": "3,827",
+   "max": "9,169"
+  },
+  "pay_checked": "2026-12-12"
  },
  "edwards": {
   "address": "충남 천안시 서북구 3공단6로 80",
@@ -262,7 +276,14 @@
   "homepage": "http://www.edwardsvacuum.com",
   "industry": "그 외 기타 전자부품 제조업",
   "revenue": "1조 2,061억 9,393만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RDVuVzVBVm00M1NScmkrN2dzUVFwZz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RDVuVzVBVm00M1NScmkrN2dzUVFwZz09",
+  "pay": {
+   "year": 2025,
+   "avg": "8,568",
+   "min": "3,902",
+   "max": "8,935"
+  },
+  "pay_checked": "2026-12-12"
  },
  "eotechnics": {
   "address": "경기 안양시 동안구 동편로 91",
@@ -277,7 +298,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.eotechnics.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=djkvTkNQdkZ6Nk5VMkhYU3pZM3dHZz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=djkvTkNQdkZ6Nk5VMkhYU3pZM3dHZz09",
+  "pay": {
+   "year": 2025,
+   "avg": "7,176",
+   "min": "3,521",
+   "max": "8,751"
+  },
+  "pay_checked": "2026-12-12"
  },
  "eugenetech": {
   "address": "경기 용인시 처인구 양지읍 추계로 42",
@@ -292,7 +320,14 @@
   "home_checked": "2026-12-08",
   "homepage": "https://www.eugenetech.co.kr/recruit/",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M2Irc0hycGw0U0dQSU9mejNzbE1WUT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M2Irc0hycGw0U0dQSU9mejNzbE1WUT09",
+  "pay": {
+   "year": 2025,
+   "avg": "10,051",
+   "min": "4,642",
+   "max": "11,070"
+  },
+  "pay_checked": "2026-12-12"
  },
  "exicon": {
   "address": "경기 성남시 분당구 판교로255번길 28, 7층 (삼평동,디에이치케이솔루션빌딩)",
@@ -307,7 +342,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.exicon.co.kr",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bHFEQVE3R3hBaWRXYXZWZzdNcHJqZz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bHFEQVE3R3hBaWRXYXZWZzdNcHJqZz09",
+  "pay": {
+   "year": 2025,
+   "avg": "6,172",
+   "min": "3,784",
+   "max": "8,038"
+  },
+  "pay_checked": "2026-12-12"
  },
  "fst": {
   "address": "경기 화성시 동탄구 동탄산단6길 15-23",
@@ -320,7 +362,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.fstc.co.kr",
   "industry": "전자감지장치 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YXdOZVpVUFlMbkoxVXRNdHBRSjd0QT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YXdOZVpVUFlMbkoxVXRNdHBRSjd0QT09",
+  "pay": {
+   "year": 2025,
+   "avg": "5,480",
+   "min": "3,502",
+   "max": "6,815"
+  },
+  "pay_checked": "2026-12-12"
  },
  "genesem": {
   "address": "인천 연수구 송도과학로84번길 24",
@@ -336,7 +385,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.genesem.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MUFNSjZNRzBSNkpTV3hwVGUrWE83UT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MUFNSjZNRzBSNkpTV3hwVGUrWE83UT09",
+  "pay": {
+   "year": 2025,
+   "avg": "6,210",
+   "min": "3,399",
+   "max": "8,001"
+  },
+  "pay_checked": "2026-12-12"
  },
  "gigavis": {
   "address": "경기 화성시 동탄구 동탄산단3길 20-5",
@@ -353,7 +409,14 @@
   "homepage": "http://www.gigavis.com",
   "industry": "그 외 기타 특수목적용 기계 제조업",
   "revenue": "523억 539만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NHV2U29qQmI3Z0Qyak1XbFpZc1JSQT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NHV2U29qQmI3Z0Qyak1XbFpZc1JSQT09",
+  "pay": {
+   "year": 2025,
+   "avg": "6,886",
+   "min": "3,596",
+   "max": "7,847"
+  },
+  "pay_checked": "2026-12-12"
  },
  "gst": {
   "address": "경기 화성시 동탄구 동탄산단6길 15-13",
@@ -368,7 +431,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.gst-in.com",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=amhGcjJWb3o3c0ZXSkVtM1l5eHM1UT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=amhGcjJWb3o3c0ZXSkVtM1l5eHM1UT09",
+  "pay": {
+   "year": 2025,
+   "avg": "6,204",
+   "min": "3,400",
+   "max": "8,021"
+  },
+  "pay_checked": "2026-12-12"
  },
  "hanamaterials": {
   "address": "충남 천안시 서북구 3공단3로 42",
