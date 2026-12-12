@@ -420,6 +420,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-7fd49f1aa9",
+  "name": "나인테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bFU4UUlQK2RzTUV1a2hYYlVVVXJEUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4723553a30",
   "name": "네오탑",
   "group": "중소기업",
@@ -7030,6 +7045,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=elc5UElyKzJKM2xqd2VTSXk5SHRvUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "j-0d0dfdba4f",
+  "name": "제이씨텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
