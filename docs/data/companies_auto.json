@@ -5745,6 +5745,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d3f3aa43d1",
+  "name": "영컴퍼니",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 플라스틱 제품 제조업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eUZNTXhJY3dSVkgzMVRtSDZKaENRUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-ab4c3f4227",
   "name": "영테크",
   "group": "중소기업",
