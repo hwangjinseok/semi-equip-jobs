@@ -1605,6 +1605,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-fa9216e679",
+  "name": "메타솔",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dTBocERrbk5uTEVnZ0tvTFBWdnM0QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9ee040242b",
   "name": "메티스",
   "group": "대기업",
@@ -2290,6 +2305,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZlR1UmhYeUNEUGc5elo1czY0NzByQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-5f730c1d53",
+  "name": "서우테크놀로지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R0FvZFVFdlFWVFF2Ti9zSGpUQ2laQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
