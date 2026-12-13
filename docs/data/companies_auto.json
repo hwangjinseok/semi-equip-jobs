@@ -3165,6 +3165,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-14a0a5f4e1",
+  "name": "씨앤에이코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXBSNUVjb0tnSlJqNFZ2MWxyVEVkQT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-7d57a32e96",
   "name": "씨앤테크",
   "group": "",
@@ -9190,6 +9205,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-b9581b8e7d",
+  "name": "티큐텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MnlibmdjV1NjRTlvOGsxTFNHVXBJZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
