@@ -1890,6 +1890,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-db18d384f1",
+  "name": "베스트네트워크",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZmQ1SjQ3dzZUUVR0RTJUbUpkakgvQT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-7aa0e5d964",
   "name": "벤처피플",
   "group": "중소기업",
