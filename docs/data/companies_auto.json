@@ -2760,6 +2760,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-b488d5601e",
+  "name": "수니온",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Mkp4d0VkTUtTV0ZjUmFGMDJNK1VWZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-e6bc9d5a2c",
   "name": "수스마이크로텍코리아 유한회사",
   "group": "중소기업",
