@@ -945,6 +945,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-41154f0bd7",
+  "name": "덕산홀딩스",
+  "group": "중소기업",
+  "type": "",
+  "business": "지주회사",
+  "site": "울산 북구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aEhycnpmWHF6SkUwNFRMVmsyZWROUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-40222eb3ec",
   "name": "도명이엔씨",
   "group": "중소기업",
