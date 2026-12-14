@@ -3360,6 +3360,36 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-791db51aac",
+  "name": "아도테크플라즈마테크놀로지코리아",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-d6d1a1f400",
+  "name": "아도테크플라즈마테크놀로지코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bXE2RlhScUVDTXY2OTFYY0c5bmpvUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b3a1068dcc",
   "name": "아드반테스트코리아",
   "group": "중견기업",
@@ -6040,6 +6070,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RjNtSkhVQkdadDlCQ01sYi92L1p5Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-9c7e2bb8be",
+  "name": "와이에스엠텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
