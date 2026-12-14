@@ -5040,6 +5040,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-0075571d7a",
+  "name": "에이치에스티",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-93e59b075e",
   "name": "에이치에스하이테크",
   "group": "중소기업",
