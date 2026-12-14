@@ -3180,6 +3180,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-22dbf2f342",
+  "name": "쓰리앤비시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TFlRdGxnd1gwZUIrMDg4bXNtUVd2Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-d526389e07",
   "name": "씨씨에스",
   "group": "",
@@ -6250,6 +6265,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-f6a7b44288",
+  "name": "와이투라인",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 측정, 시험, 항해, 제어 및 정밀기기 제조업",
+  "site": "대전 대덕구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RXc4a1RORWpZbVhwVXdGYnBVaWc0UT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
