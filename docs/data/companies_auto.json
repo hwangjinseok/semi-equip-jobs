@@ -5805,6 +5805,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-786a2ba3a0",
+  "name": "엠엔텍",
+  "group": "중견기업",
+  "type": "",
+  "business": "",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YmtuYndXYjZFbFFnbHJZUHdxRmhSdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d6185cf6ec",
   "name": "엠엠티",
   "group": "중소기업",

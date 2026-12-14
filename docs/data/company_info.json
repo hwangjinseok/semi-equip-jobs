@@ -5051,6 +5051,17 @@
   "revenue": "42억 7,958만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cGRxZ05RajBTbjdMcDRhUlhqNVMwdz09"
  },
+ "s-786a2ba3a0": {
+  "address": "경기 수원시 영통구 광교로 145, 809호",
+  "checked": "2026-12-14",
+  "csn": "YmtuYndXYjZFbFFnbHJZUHdxRmhSdz09",
+  "employees": "39명",
+  "form": "중견기업, 주식회사, 연구소",
+  "group": "중견기업",
+  "home_checked": "2026-12-14",
+  "homepage": "http://www.mntek.net",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YmtuYndXYjZFbFFnbHJZUHdxRmhSdz09"
+ },
  "s-7904114c26": {
   "address": "서울 강남구 역삼로25길 3",
   "business": "수출업",
@@ -5213,6 +5224,15 @@
   "homepage": "http://www.naintec.co.kr",
   "industry": "그 외 기타 특수목적용 기계 제조업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bFU4UUlQK2RzTUV1a2hYYlVVVXJEUT09"
+ },
+ "s-807e116302": {
+  "address": "충남 천안시 서북구 오성로 95-10, 5층 504호",
+  "business": "반도체 설비 제조",
+  "ceo": "곽태영",
+  "checked": "2026-12-14",
+  "csn": "VjFYTUpnRysyYnZScE9LZllSNU1DQT09",
+  "industry": "반도체 제조용 기계 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VjFYTUpnRysyYnZScE9LZllSNU1DQT09"
  },
  "s-80853376d8": {
   "ceo": "박주현",
@@ -8718,6 +8738,9 @@
   "industry": "액정 표시장치 제조업",
   "revenue": "86억 4,382만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SzBFYzlFLzR1WVFzNUNWdnpxb2F5dz09"
+ },
+ "w-9c583e24ab": {
+  "checked": "2026-12-14"
  },
  "w-9c7e2bb8be": {
   "checked": "2026-12-14"
