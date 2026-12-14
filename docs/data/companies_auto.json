@@ -5052,7 +5052,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-93e59b075e",
@@ -5605,6 +5605,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZTdaV1FtejIrNWJlRm5uT010MUxRQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-a5364c18ec",
+  "name": "엠베스트 (MBEST Co., Ltd)",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
