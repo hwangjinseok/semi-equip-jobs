@@ -4725,6 +4725,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-4569de8c7b",
+  "name": "에이쓰리",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MFRnMlRPbmJBWjBHbit6VzdqVUdVdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-0cc665a425",
   "name": "에이씨엠리서치코리아",
   "group": "중소기업",
@@ -5652,7 +5667,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-d1d9c705bd",
