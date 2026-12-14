@@ -5880,6 +5880,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-9489b7c413",
+  "name": "엠제이코리아",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-a5111f8ce9",
   "name": "엠케이프로",
   "group": "기타",
@@ -9312,7 +9327,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UkliOEJoVjFQODhObmUyKzRVQUVyQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-2b70cbc9db",
