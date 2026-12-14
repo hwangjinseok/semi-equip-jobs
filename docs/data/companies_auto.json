@@ -4065,6 +4065,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-b4b196ad0b",
+  "name": "에스씨솔루션",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QVVXK0FrMnNsV25uMUtKVzY2T3c1UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-99f15d1010",
   "name": "에스씨지",
   "group": "",
@@ -6223,6 +6238,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-5819839195",
+  "name": "우아프로",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q2orMy8zbmZLeWFCbmJ4TTlVcUNWQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-640b6b0251",
