@@ -5670,6 +5670,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-9c583e24ab",
+  "name": "엠에스(M.S) TECH",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8a07514e94",
   "name": "엠에스솔루션",
   "group": "기타",
@@ -5698,6 +5713,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-807e116302",
+  "name": "엠에스테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VjFYTUpnRysyYnZScE9LZllSNU1DQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-0bb15b1049",
@@ -9250,6 +9280,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-0961826c7d",
+  "name": "티에스텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 산업용 기계 및 장비 도매업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UkliOEJoVjFQODhObmUyKzRVQUVyQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
