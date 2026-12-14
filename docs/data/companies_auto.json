@@ -1500,6 +1500,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-e6c766a697",
+  "name": "리하온",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 자동차용 신품 부품 제조업",
+  "site": "울산 울주군",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dXZZSXZkTFNudDFqb0JKWnFXdTVvZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-c4672491b3",
   "name": "링크온",
   "group": "중소기업",
@@ -6118,6 +6133,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-61176241a4",
+  "name": "와코",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZWtUSWprRm9VdDRIcmF3dHYwL08ydz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-0468850104",
