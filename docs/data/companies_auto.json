@@ -780,6 +780,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-c5ff02db79",
+  "name": "대진세미텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-f9edc4164d",
   "name": "대흥ENG",
   "group": "",
@@ -3145,6 +3160,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dzhYeCtqRFFRMW9jOHBDV2NYbXFwZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-ddb96b9be8",
+  "name": "쓰리앤비시스템",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "서울 금천구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
