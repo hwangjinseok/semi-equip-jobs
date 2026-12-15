@@ -8790,6 +8790,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-75c0620e3e",
+  "name": "크렌비스",
+  "group": "중소기업",
+  "type": "",
+  "business": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+  "site": "경기 광주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M0cvTDc3R0JBRkoyMjBocmVlK0VGdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-0a6855ce7b",
   "name": "크린팩토메이션",
   "group": "중견기업",
