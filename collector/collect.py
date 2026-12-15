@@ -985,32 +985,41 @@ def main():
         quiet = [r for r in quiet if r["source"] != "사람인"]
     quiet.sort(key=lambda r: r.get("live_at") or "")
     if quiet and args.live:
-        shut = 0
+        shut, done, fails, first_err = 0, 0, 0, ""
+        refused = set()   # 접근을 거절한 곳은 이번에는 더 두드리지 않는다
         with sync_playwright() as p:
             browser = launch(p)
             page = open_page(browser)
             for rec in quiet[: args.live]:
+                if rec["source"] in refused:
+                    continue
+                rec["live_at"] = stamp   # 실패한 공고도 다음에는 뒤로 보내 다른 공고부터 확인한다
                 try:
                     idx = rec["id"].split("-", 1)[1]
                     url = rec["url"] if rec["source"] == "고용24" else (JK_VIEW_URL if rec["source"] == "잡코리아" else DETAIL_URL).format(idx=idx)
-                    resp = fetch(page, url)
-                    if resp.status != 200:
-                        raise RuntimeError(f"HTTP {resp.status}")
+                    resp = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+                    status = resp.status if resp is not None else 0
+                    if status in (403, 429):
+                        refused.add(rec["source"])
+                    if status not in (200, 404, 410):
+                        raise RuntimeError(f"HTTP {status or '응답 없음'}")
                     text = plain(page.content())
-                    # 고용24는 내린 공고에 빈 화면을 준다. 잠깐의 오류일 수 있으니 두 번 이어서 비어 있을 때 닫는다
-                    gone = len(text) < 200 if rec["source"] == "고용24" else bool(CLOSED_MARK.search(text))
+                    marked = status == 200 and rec["source"] != "고용24" and bool(CLOSED_MARK.search(text))
+                    # 마감 안내가 뜨면 바로 닫는다. 화면이 없어졌거나(404) 고용24가 빈 화면을 주면 잠깐의 오류일 수 있으니 두 번 이어질 때 닫는다
+                    gone = marked or status != 200 or (rec["source"] == "고용24" and len(text) < 200)
                     rec["gone"] = rec.get("gone", 0) + 1 if gone else 0
-                    rec["live_at"] = stamp
-                    if gone and (rec["source"] != "고용24" or rec["gone"] >= 2):
+                    done += 1
+                    if marked or rec["gone"] >= 2:
                         rec["status"], rec["closed_at"] = "closed", stamp
                         shut += 1
                 except Exception as e:
+                    fails += 1
+                    first_err = first_err or (rec["id"] + " " + str(e).splitlines()[0][:100])
                     print("FAIL 접수 확인", rec["id"], str(e).splitlines()[0][:100], flush=True)
-                    if rec["source"] == "사람인":
-                        break
                 time.sleep(DELAY_SEC)
             browser.close()
-        print("접수 확인", min(len(quiet), args.live), "/", len(quiet), "| 마감", shut, flush=True)
+        sources.append({"company_id": None, "name": "검색에서 사라진 공고 확인", "ok": fails == 0, "found": done, "error": first_err, "at": stamp})
+        print("접수 확인", done, "/", len(quiet), "| 마감", shut, "| 실패", fails, flush=True)
 
     # 5. 공고 상세 화면에서 마감 시각, 급여, 본문 낱말을 한 번 확인해 둔다. 마감이 가까운 것부터
     need = [r for r in result.values() if r["status"] == "open" and r.get("source") in ("사람인", "잡코리아")
