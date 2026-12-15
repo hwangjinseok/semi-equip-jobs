@@ -8715,6 +8715,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-47cd0e708c",
+  "name": "쿠온솔루션",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 파주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-dd9ce086ed",
   "name": "퀀텀",
   "group": "기타",
