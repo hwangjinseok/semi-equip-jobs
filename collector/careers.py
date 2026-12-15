@@ -536,6 +536,20 @@ def lg(browser, site, pick, memo, checked, stamp, today):
         ctx.close()
 
 
+# 묶음 공고 후보: 제목에서 회사 이름과 "2026년 하반기 신입 및 경력사원 채용" 같은 말을 빼면 남는 것이 없는 공고.
+# 직무나 부서가 적힌 공고("RA 인허가 경력사원 모집")는 그 직무만 뽑는 공고다
+FILLER = re.compile(r"\d+|년도?|월|차|분기|상반기|하반기|신입|경력|인턴|사원|직원|인재|수시|상시|공개|공채|대졸|채용|모집|영입|각|전|부문별?|직무별?|분야별?"
+                    r"|및|무관|정규직|계약직|전환형|체험형|연계형|그룹|대규모|[\W_]")
+
+
+def bare_title(title, names=()):
+    t = title
+    for n in sorted((n for n in names if n), key=len, reverse=True):
+        t = re.sub(re.escape(n), "", t, flags=re.I)
+        t = re.sub(re.escape(re.sub(r"\(주\)|㈜|주식회사", "", n).strip()) or "$^", "", t, flags=re.I)
+    return len(FILLER.sub("", t)) <= 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
@@ -587,7 +601,7 @@ def main():
                     return None
                 if QUALITY_TITLE.search(title):
                     return company, False
-                if BUNDLE and UMBRELLA.search(title) and not NAMED.search(title):
+                if BUNDLE and UMBRELLA.search(title) and bare_title(title, [company["name"]] + list(company.get("aliases") or [])):
                     return company, True
                 return None
 

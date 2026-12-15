@@ -456,6 +456,20 @@ def same_company(a, b):
     return x == y or (min(len(x), len(y)) >= 4 and (x.startswith(y) or y.startswith(x)))
 
 
+# 묶음 공고 후보: 제목에서 회사 이름과 "2026년 하반기 신입 및 경력사원 채용" 같은 말을 빼면 남는 것이 없는 공고.
+# 직무나 부서가 적힌 공고("RA 인허가 경력사원 모집")는 그 직무만 뽑는 공고다
+FILLER = re.compile(r"\d+|년도?|월|차|분기|상반기|하반기|신입|경력|인턴|사원|직원|인재|수시|상시|공개|공채|대졸|채용|모집|영입|각|전|부문별?|직무별?|분야별?"
+                    r"|및|무관|정규직|계약직|전환형|체험형|연계형|그룹|대규모|[\W_]")
+
+
+def bare_title(title, names=()):
+    t = title
+    for n in sorted((n for n in names if n), key=len, reverse=True):
+        t = re.sub(re.escape(n), "", t, flags=re.I)
+        t = re.sub(re.escape(re.sub(r"\(주\)|㈜|주식회사", "", n).strip()) or "$^", "", t, flags=re.I)
+    return len(FILLER.sub("", t)) <= 1
+
+
 def same_job_key(rec):
     return norm(rec["company"]) + "|" + re.sub(r"[\W_]", "", rec["title"]).lower()
 
@@ -986,7 +1000,8 @@ def main():
     quiet.sort(key=lambda r: r.get("live_at") or "")
     if quiet and args.live:
         shut, done, fails, first_err = 0, 0, 0, ""
-        refused = set()   # 접근을 거절한 곳은 이번에는 더 두드리지 않는다
+        refused = set()   # 접근을 거절했거나 연달아 응답이 없는 곳은 이번에는 더 두드리지 않는다
+        streak = {}
         with sync_playwright() as p:
             browser = launch(p)
             page = open_page(browser)
@@ -1009,16 +1024,20 @@ def main():
                     gone = marked or status != 200 or (rec["source"] == "고용24" and len(text) < 200)
                     rec["gone"] = rec.get("gone", 0) + 1 if gone else 0
                     done += 1
+                    streak[rec["source"]] = 0
                     if marked or rec["gone"] >= 2:
                         rec["status"], rec["closed_at"] = "closed", stamp
                         shut += 1
                 except Exception as e:
                     fails += 1
+                    streak[rec["source"]] = streak.get(rec["source"], 0) + 1
+                    if streak[rec["source"]] >= 2:
+                        refused.add(rec["source"])
                     first_err = first_err or (rec["id"] + " " + str(e).splitlines()[0][:100])
                     print("FAIL 접수 확인", rec["id"], str(e).splitlines()[0][:100], flush=True)
                 time.sleep(DELAY_SEC)
             browser.close()
-        sources.append({"company_id": None, "name": "검색에서 사라진 공고 확인", "ok": fails == 0, "found": done, "error": first_err, "at": stamp})
+        sources.append({"company_id": None, "name": "검색에서 사라진 공고 확인", "ok": done > 0 or fails == 0, "found": done, "error": first_err, "at": stamp})
         print("접수 확인", done, "/", len(quiet), "| 마감", shut, "| 실패", fails, flush=True)
 
     # 5. 공고 상세 화면에서 마감 시각, 급여, 본문 낱말을 한 번 확인해 둔다. 마감이 가까운 것부터
