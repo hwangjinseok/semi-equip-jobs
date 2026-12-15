@@ -585,6 +585,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-352880cda2",
+  "name": "니덱인스트루먼츠코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VWt0ckJSemVxRVpKRmV3WUtZV2pLZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8a38bbed88",
   "name": "니어아이티",
   "group": "중소기업",
@@ -5385,6 +5400,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-3caf434e6d",
+  "name": "에프에스2",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "서울 강서구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZmZDczJzd0c4OUVOaG5yZS9vSEIrQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-3bca88851f",
   "name": "에프에스엠케이",
   "group": "중소기업",
@@ -5622,7 +5652,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-5e8f86c2b8",
