@@ -8400,6 +8400,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-b9e4c62e07",
+  "name": "케이지시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RjJxb0xkbmNtS0E5NGxLWSs5aU9oZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-69d032b87e",
   "name": "케이테스트",
   "group": "중소기업",
