@@ -37,7 +37,10 @@ BUNDLE = bool(CONFIG.get("bundle"))
 UMBRELLA = re.compile(r"수시|공개\s*채용|공채|신입\s*사원|경력\s*사원|신입.{0,8}경력|각\s*부문|전\s*부문|부문별|직무별|인재\s*(?:모집|채용)|사원\s*(?:모집|채용)")
 # 제목에 직무가 적힌 공고는 묶음 공고로 보지 않는다
 NAMED = re.compile(r"영업|마케팅|디자인|연구|개발|생산|제조|물류|구매|자재|회계|재무|인사|총무|상담|판매|매장|기획|홍보|법무|포장|설비|공무|매니저|담당자|엔지니어|R&D|(?<![A-Za-z])(?:MD|CS|SCM|IT)(?![A-Za-z])")
-ROLE = re.compile(r"품질\s*(?:보증|관리|경영|검사|팀|본부|부문|파트|담당)|(?<![A-Za-z])Q[AC](?![A-Za-z])")
+# 모집 직무로 적힌 품질만 본다. "서비스 품질 관리", "일정·원가·품질 관리"처럼 다른 직무의 업무로 적힌 것은 뺀다
+ROLE = re.compile(r"(?<!서비스\s)품질\s*(?:보증|경영|검사|팀|본부|부문|파트|담당)"
+                  r"|(?<!서비스\s)품질\s*관리\s*(?:팀|부(?!서)|파트|담당|직|사원|원(?!가)|자(?!료)|책임|\(|Q[AC]|[:：]|신입|경력|모집|채용|[0-9○Oo]\s*명)"
+                  r"|(?<![A-Za-z])Q[AC](?![A-Za-z])")
 BUNDLE_MAX = 10      # 한 번에 본문을 열어 보는 묶음 공고 수 상한
 EXTRA_MAX = 15       # 목록 첫 쪽에 없는 공고를 한 사이트에서 한 번에 열어 보는 수 상한
 SOFT_SEC = 8 * 60    # 이 시간이 지나면 목록만 읽고, 공고를 하나씩 여는 일은 다음 번으로 미룬다
@@ -557,7 +560,7 @@ def main():
     for p in prev.get("postings", []):
         prev_posts.setdefault(p["site"], []).append(p)
     prev_sites = {s["key"]: s for s in prev.get("sites", [])}
-    checked = dict(prev.get("checked", {}))   # 본문을 열어 본 묶음 공고: 공고 id -> 모집 직무가 맞는지
+    checked = {k: v for k, v in prev.get("checked", {}).items() if v is False or prev.get("role_v") == 2}   # 본문을 열어 본 묶음 공고: 공고 id -> 모집 직무가 맞는지
     memo = dict(prev.get("memo", {}))         # 목록 첫 쪽 밖의 공고: 사이트 -> 공고 -> 제목과 닫힘 여부
 
     robots = Robots()
@@ -646,7 +649,7 @@ def main():
 
     open_ids = {p["id"] for p in postings}
     checked = {k: v for k, v in checked.items() if v is False or k in open_ids}   # 닫힌 공고의 기록은 지운다(아닌 것으로 본 기록은 남긴다)
-    save("careers.json", {"at": stamp, "sites": sites, "postings": postings, "checked": checked, "memo": memo})
+    save("careers.json", {"at": stamp, "sites": sites, "postings": postings, "checked": checked, "role_v": 2, "memo": memo})
     print(f"자사 채용 사이트 {sum(1 for s in sites if s['ok'])}/{len(sites)}곳, 공고 {len(postings)}건")
 
 
