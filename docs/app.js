@@ -32,6 +32,13 @@
   }
   // 직접 넣은 회사, 공고에서 찾은 회사, GMP 적합업소를 합친다. 같은 이름은 앞의 것 하나로 모으고 회사 정보를 붙인다
   var idmap = {};
+  // 다른 곳에도 같이 올라와 한 건으로 합친 공고는 뺀다. 같은 곳에 다시 올린 앞 공고는 지난 공고로 남긴다
+  function getPostings() {
+    return getJSON("postings.json").then(function (all) {
+      return all.filter(function (p) { return !p.dup || p.dup.split("-")[0] === p.id.split("-")[0]; });
+    });
+  }
+
   function getCompanies() {
     return Promise.all([getJSON("companies.json"), opt("companies_auto.json", []), opt("company_info.json", {})]).then(function (r) {
       var seen = {}, out = [];
@@ -258,7 +265,7 @@
 
   // 공고 목록
   function initPostings() {
-    Promise.all([getJSON("postings.json"), getCompanies()]).then(function (res) {
+    Promise.all([getPostings(), getCompanies()]).then(function (res) {
       var posts = res[0].map(expire).map(ownerOf), types = {}, groups = {}, foreign = {};
       res[1].forEach(function (c) { types[c.id] = c.kind; groups[c.id] = c.group; known[c.id] = 1; if (c.foreign) foreign[c.id] = 1; });
       var state = { job: "", entry: false, exp: false, foreign: false, closed: false, pay: false, dorm: false, bus: false, meal: false, noshift: false, type: "", group: "", sido: "", emp: "", sort: "deadline", q: "", fresh: false };
@@ -360,7 +367,7 @@
 
   // 회사 목록
   function initCompanies() {
-    Promise.all([getCompanies(), getJSON("postings.json")]).then(function (res) {
+    Promise.all([getCompanies(), getPostings()]).then(function (res) {
       var all = res[0], open = {};
       res[1].map(expire).map(ownerOf).forEach(function (p) { if (p.status === "open" && p.company_id) open[p.company_id] = (open[p.company_id] || 0) + 1; });
       var state = { group: "", kind: "", sido: "", foreign: false, open: false, q: "" };
@@ -453,7 +460,7 @@
   // 회사 상세
   function initCompany() {
     var id = new URLSearchParams(location.search).get("id");
-    Promise.all([getCompanies(), getJSON("postings.json"), null, null]).then(function (res) {
+    Promise.all([getCompanies(), getPostings(), null, null]).then(function (res) {
       id = idmap[id] || id;
       var c = res[0].filter(function (x) { return x.id === id; })[0];
       var box = document.getElementById("company");
@@ -597,7 +604,7 @@
   // 즐겨찾기
   var STATES = ["지원 전", "지원함", "서류 합격", "면접", "최종 합격", "불합격"];
   function initSaved() {
-    Promise.all([getJSON("postings.json"), getCompanies()]).then(function (res) {
+    Promise.all([getPostings(), getCompanies()]).then(function (res) {
       var byId = {}, cos = {}, open = {};
       res[1].forEach(function (c) { cos[c.id] = c; known[c.id] = 1; });
       res[0].map(expire).map(ownerOf).forEach(function (p) {
@@ -698,7 +705,7 @@
 
   // 공고 본문에 나오는 조건
   function initKeywords() {
-    getJSON("postings.json").then(function (all) {
+    getPostings().then(function (all) {
       var posts = all.map(expire).filter(function (p) { return p.tags; });
       var state = { job: "", sec: "", entry: false, closed: false, tag: "" }, KSEL = [["f-job", "job"]];
       var mem = memory("keywords", state, ["tag"]);

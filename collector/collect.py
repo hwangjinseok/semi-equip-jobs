@@ -48,6 +48,11 @@ COSMETIC_COMPANY = re.compile(r"화장품|코스메틱|뷰티|cosmetic|비누", 
 DELAY_SEC = 2.5
 DISCOVERY_PAGES = 3   # 사람인 검색어마다 읽는 쪽수(한 쪽에 40건)
 W24_KEYWORDS = ["반도체 장비", "반도체 설비"]   # 고용24 검색어
+CLOSED_MARK = re.compile(r"채용정보는\s*마감\s*되었습니다|마감되었습니다")   # 사람인, 잡코리아 공고 상세에 뜨는 마감 안내
+LIVE_AFTER_HOURS = 20   # 검색에서 이만큼 안 보인 공고는 상세 화면에서 접수 중인지 확인한다
+W24_AGENCY = re.compile(r"파트너스|컨설팅|스카우트|핸즈인핸즈|채용대행")   # 고용24에 다른 회사 공고를 대신 올리는 곳
+# 제목에 직무가 적힌 공고는 묶음 공고로 보지 않는다
+NAMED = re.compile(r"영업|마케팅|디자인|연구|개발|생산|제조|물류|구매|자재|회계|재무|인사|총무|상담|판매|매장|기획|홍보|법무|포장|설비|공무|매니저|담당자|엔지니어|R&D|(?<![A-Za-z])(?:MD|CS|SCM|IT)(?![A-Za-z])")
 W24_BY_NAME = False   # 제목에 업종이 없어도 회사 이름이 회사 목록에 있으면 받는지
 BUDGET_SEC = 60 * 60   # 회사별 검색에 쓰는 시간 상한. 넘으면 남은 회사는 다음 실행으로 넘긴다
 
@@ -436,6 +441,21 @@ def jk_record(item, owner):
     }
 
 
+def company_key(rec):
+    """회사 이름 표기가 출처마다 조금씩 다른 것을 맞춘다: 괄호 안 영문 이름, 가운뎃점·마침표."""
+    return re.sub(r"[\W_]", "", norm(re.sub(r"\(.*?\)|（.*?）", "", rec["company"]))).lower()
+
+
+def same_company(a, b):
+    if a.get("company_id") and a.get("company_id") == b.get("company_id"):
+        return True
+    x, y = company_key(a), company_key(b)
+    if not x or not y:
+        return False
+    # 잡코리아는 긴 회사 이름을 잘라서 보여 준다
+    return x == y or (min(len(x), len(y)) >= 4 and (x.startswith(y) or y.startswith(x)))
+
+
 def same_job_key(rec):
     return norm(rec["company"]) + "|" + re.sub(r"[\W_]", "", rec["title"]).lower()
 
@@ -567,6 +587,7 @@ def main():
     ap.add_argument("--no-discovery", action="store_true")
     ap.add_argument("--discovery-only", action="store_true")
     ap.add_argument("--times", type=int, default=15, help="이번에 마감 시간을 확인할 공고 수 상한")
+    ap.add_argument("--live", type=int, default=15, help="이번에 접수 중인지 확인할 공고 수 상한")
     ap.add_argument("--retry-only", action="store_true", help="지난번에 실패한 회사만 다시 확인")
     ap.add_argument("--no-jobkorea", action="store_true")
     args = ap.parse_args()
@@ -768,7 +789,7 @@ def main():
                         # 이 검색은 본문까지 넓게 걸리므로 제목이나 회사 이름으로 한 번 더 거른다
                         if not (COSMETIC.search(item["title"] + " " + item["corp"]) or (W24_BY_NAME and norm(item["corp"]) in owners)):
                             continue
-                        if AGENCY.search(item["corp"]) or AGENCY_NAME.search(item["corp"]):
+                        if AGENCY.search(item["corp"]) or AGENCY_NAME.search(item["corp"]) or W24_AGENCY.search(item["corp"]):
                             continue
                         if norm(item["corp"]) not in owners:
                             name = re.sub(r"\(주\)|㈜|주식회사|\(유\)", "", item["corp"]).strip()
@@ -860,7 +881,7 @@ def main():
                 rec["company_id"], rec["company"], rec["registered"] = prev["company_id"], prev["company"], True
             if rec["deadline"] and prev.get("deadline_time_for") == rec["deadline"]:
                 rec["deadline_time"], rec["deadline_time_for"] = prev.get("deadline_time"), prev["deadline_time_for"]
-            for f in ("salary", "tags", "tags_work", "tags_must", "tags_plus", "cond", "detail_v"):   # 상세에서 읽어 둔 값
+            for f in ("salary", "tags", "tags_work", "tags_must", "tags_plus", "cond", "detail_v", "live_at", "gone"):   # 상세에서 읽어 둔 값
                 if f in prev:
                     rec[f] = prev[f]
             rec.update({"status": "open", "first_seen": prev["first_seen"], "last_seen": stamp, "closed_at": None,
@@ -924,6 +945,72 @@ def main():
     for rec in result.values():
         if rec["status"] == "open" and rec.get("deadline") and rec["deadline"] < today.isoformat():
             rec["status"], rec["closed_at"] = "closed", rec["deadline"]
+
+    # 같은 공고가 여러 곳에 올라온 것은 한 건만 남긴다. 사람인, 잡코리아, 고용24, 자사 채용 사이트 순으로, 같은 곳이면 나중에 올라온 것을 남긴다
+    rank = {"사람인": 0, "잡코리아": 1, "고용24": 2}
+    titles = {}
+    for rec in result.values():
+        if rec["status"] != "open" or rec["id"].startswith("manual-"):
+            continue
+        if rec.get("source") == "고용24" and W24_AGENCY.search(rec["company"]):
+            rec["status"], rec["closed_at"] = "closed", stamp
+            continue
+        rec.pop("dup", None)
+        titles.setdefault(re.sub(r"[\W_]", "", rec["title"]).lower(), []).append(rec)
+    merged = 0
+    for same in titles.values():
+        if len(same) < 2:
+            continue
+        same.sort(key=lambda r: r.get("posted") or r["first_seen"][:10], reverse=True)
+        same.sort(key=lambda r: rank.get(r.get("source"), 3))
+        kept = []
+        for rec in same:
+            twin = next((k for k in kept if same_company(k, rec)), None)
+            # 같은 곳에 근무지만 달리해 나눠 올린 공고는 따로 둔다
+            if twin is None or (twin.get("source") == rec.get("source") and twin.get("region") != rec.get("region")):
+                kept.append(rec)
+                continue
+            was = old.get(rec["id"], {})
+            rec["status"], rec["closed_at"], rec["dup"] = "closed", was.get("closed_at") if was.get("dup") else stamp, twin["id"]
+            merged += 1
+    if merged:
+        print("겹친 공고", merged, flush=True)
+
+    # 검색에서 사라진 공고가 아직 접수 중인지 상세 화면에서 확인한다. 회사가 일찍 마감한 공고는 마감일 전이라도 닫는다.
+    # 직접 넣은 회사의 사람인 공고는 회사별 검색으로 이미 확인하므로 뺀다. 확인한 지 오래된 것부터
+    quiet = [r for r in result.values() if r["status"] == "open" and r.get("source") in ("사람인", "잡코리아", "고용24")
+             and not (r["source"] == "사람인" and r["registered"])
+             and now - datetime.fromisoformat(r["last_seen"]) > timedelta(hours=LIVE_AFTER_HOURS)]
+    if blocked:
+        quiet = [r for r in quiet if r["source"] != "사람인"]
+    quiet.sort(key=lambda r: r.get("live_at") or "")
+    if quiet and args.live:
+        shut = 0
+        with sync_playwright() as p:
+            browser = launch(p)
+            page = open_page(browser)
+            for rec in quiet[: args.live]:
+                try:
+                    idx = rec["id"].split("-", 1)[1]
+                    url = rec["url"] if rec["source"] == "고용24" else (JK_VIEW_URL if rec["source"] == "잡코리아" else DETAIL_URL).format(idx=idx)
+                    resp = fetch(page, url)
+                    if resp.status != 200:
+                        raise RuntimeError(f"HTTP {resp.status}")
+                    text = plain(page.content())
+                    # 고용24는 내린 공고에 빈 화면을 준다. 잠깐의 오류일 수 있으니 두 번 이어서 비어 있을 때 닫는다
+                    gone = len(text) < 200 if rec["source"] == "고용24" else bool(CLOSED_MARK.search(text))
+                    rec["gone"] = rec.get("gone", 0) + 1 if gone else 0
+                    rec["live_at"] = stamp
+                    if gone and (rec["source"] != "고용24" or rec["gone"] >= 2):
+                        rec["status"], rec["closed_at"] = "closed", stamp
+                        shut += 1
+                except Exception as e:
+                    print("FAIL 접수 확인", rec["id"], str(e).splitlines()[0][:100], flush=True)
+                    if rec["source"] == "사람인":
+                        break
+                time.sleep(DELAY_SEC)
+            browser.close()
+        print("접수 확인", min(len(quiet), args.live), "/", len(quiet), "| 마감", shut, flush=True)
 
     # 5. 공고 상세 화면에서 마감 시각, 급여, 본문 낱말을 한 번 확인해 둔다. 마감이 가까운 것부터
     need = [r for r in result.values() if r["status"] == "open" and r.get("source") in ("사람인", "잡코리아")

@@ -35,6 +35,8 @@ SKIP = re.compile(CONFIG["skip"], re.I) if CONFIG.get("skip") else None
 # 여러 직무를 한 공고로 묶어 올린 제목. 제목 기준에 안 맞아도 본문의 모집 직무가 맞으면 받는다
 BUNDLE = bool(CONFIG.get("bundle"))
 UMBRELLA = re.compile(r"수시|공개\s*채용|공채|신입\s*사원|경력\s*사원|신입.{0,8}경력|각\s*부문|전\s*부문|부문별|직무별|인재\s*(?:모집|채용)|사원\s*(?:모집|채용)")
+# 제목에 직무가 적힌 공고는 묶음 공고로 보지 않는다
+NAMED = re.compile(r"영업|마케팅|디자인|연구|개발|생산|제조|물류|구매|자재|회계|재무|인사|총무|상담|판매|매장|기획|홍보|법무|포장|설비|공무|매니저|담당자|엔지니어|R&D|(?<![A-Za-z])(?:MD|CS|SCM|IT)(?![A-Za-z])")
 ROLE = re.compile(r"품질\s*(?:보증|관리|경영|검사|팀|본부|부문|파트|담당)|(?<![A-Za-z])Q[AC](?![A-Za-z])")
 BUNDLE_MAX = 10      # 한 번에 본문을 열어 보는 묶음 공고 수 상한
 EXTRA_MAX = 15       # 목록 첫 쪽에 없는 공고를 한 사이트에서 한 번에 열어 보는 수 상한
@@ -582,7 +584,7 @@ def main():
                     return None
                 if QUALITY_TITLE.search(title):
                     return company, False
-                if BUNDLE and UMBRELLA.search(title):
+                if BUNDLE and UMBRELLA.search(title) and not NAMED.search(title):
                     return company, True
                 return None
 
