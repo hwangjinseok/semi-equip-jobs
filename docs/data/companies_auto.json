@@ -570,6 +570,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-ebaef1920b",
+  "name": "니덱인스트루먼츠코리아",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8a38bbed88",
   "name": "니어아이티",
   "group": "중소기업",
@@ -5590,6 +5605,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=THl2U0xvVEtac3ozZzBZVkhyQnFtdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-6b6e128c77",
+  "name": "엘앤지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경남 김해시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
