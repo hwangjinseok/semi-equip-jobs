@@ -6810,6 +6810,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-33280b6660",
+  "name": "유닉",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Rnp6eVFCbzdGSHhDQTZhUy8rR3FDQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-c02a454675",
   "name": "유닉스엔지니어링",
   "group": "중소기업",
