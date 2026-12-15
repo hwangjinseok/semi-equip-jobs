@@ -3855,6 +3855,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-94a863b509",
+  "name": "아큐레이저",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b0ce0811c2",
   "name": "아크리비스시스템즈코리아",
   "group": "중소기업",
@@ -7483,6 +7498,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "j-d85f5c4475",
+  "name": "인스케이프",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-66e8c8027c",

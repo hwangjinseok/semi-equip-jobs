@@ -1447,6 +1447,17 @@
   "industry": "전자상거래 소매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SUozWnVWYW0zUnRxTm5KbTJaV0lwUT09"
  },
+ "j-94a863b509": {
+  "address": "대전 유성구 테크노4로 17, 제7층 제비704호",
+  "business": "반도체장비,반도체장비,무역업",
+  "ceo": "최지훈",
+  "checked": "2026-12-16",
+  "csn": "VTBqQUN6Wk9NbXVqZ0pCWXg1UVBjQT09",
+  "employees": "25명",
+  "founded": "2016년 8월 16일",
+  "industry": "주형 및 금형 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VTBqQUN6Wk9NbXVqZ0pCWXg1UVBjQT09"
+ },
  "j-995b7946ec": {
   "address": "경기 화성시 동탄구 동탄대로 677-12, 621호 (영천동,효성아이씨티타워)",
   "business": "종합무역업,후처리가공업 및 기타 가공물업,전자상거래업,해외직구대행업",
@@ -1792,6 +1803,18 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "63억 9,962만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEpJcEZEUUpqbEltcTZuVkk3TVRXUT09"
+ },
+ "j-d85f5c4475": {
+  "address": "경기 용인시 기흥구 지삼로201번길 26",
+  "checked": "2026-12-16",
+  "csn": "M3ZWbzdKUzY2QllYM09ob0tlSW9SZz09",
+  "desc": "AI 알고리즘을 활용한 Smart Factory Solution 개발. 인스케이프는 이차전지(배터리), 카메라모듈, 디스플레이, 스마트폰 관련 제조현장에 검사 Solution을 제공합니다.",
+  "form": "중소기업, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "group": "중소기업",
+  "home_checked": "2026-12-16",
+  "homepage": "http://www.enscape.co.kr",
+  "revenue": "258억 7,068만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=M3ZWbzdKUzY2QllYM09ob0tlSW9SZz09"
  },
  "j-dd8c3c068b": {
   "checked": "2026-12-08"
