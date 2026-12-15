@@ -8727,6 +8727,21 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-4311f4b202",
+  "name": "쿠온솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 파주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aTdnL3lCSEYwRlVIUG94UCtWM0Nldz09",
+  "agency": false,
+  "auto": true,
   "not_cosmetic": true
  },
  {
