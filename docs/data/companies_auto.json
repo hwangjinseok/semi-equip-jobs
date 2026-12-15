@@ -3867,7 +3867,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-b0ce0811c2",
@@ -10360,6 +10360,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VmNjdzZYU2pEVFZzWEJwSS80M2Rrdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-faaab00140",
+  "name": "하이어스이엔지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UTk4MlpOTStkRU8yQnR5eXNTaE8xdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
