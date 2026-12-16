@@ -4365,6 +4365,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-48aac11920",
+  "name": "에스비해양",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b4b196ad0b",
   "name": "에스씨솔루션",
   "group": "기타",
