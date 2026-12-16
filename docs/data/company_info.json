@@ -546,7 +546,9 @@
   "homepage": "https://www.hitachi-hightech.com/kr/?version=",
   "industry": "상품 종합 도매업",
   "revenue": "1,995억 7,873만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S0U3cmE3anYzUkRwd2x2Y25ic1grZz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S0U3cmE3anYzUkRwd2x2Y25ic1grZz09",
+  "pay": null,
+  "pay_checked": "2026-12-16"
  },
  "hpsp": {
   "address": "경기 화성시 동탄구 삼성1로1길 26",
@@ -560,7 +562,14 @@
   "group": "중소기업",
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "1,729억 6,457만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aHpLZ29MajJaTU1adjhvSDJvbGdQdz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aHpLZ29MajJaTU1adjhvSDJvbGdQdz09",
+  "pay": {
+   "year": 2025,
+   "avg": "14,270",
+   "min": "6,111",
+   "max": "12,407"
+  },
+  "pay_checked": "2026-12-16"
  },
  "imt": {
   "address": "경기 수원시 영통구 신원로 306, 1동 8층",
@@ -575,7 +584,14 @@
   "homepage": "http://www.imt-c.co.kr",
   "industry": "그 외 기타 특수목적용 기계 제조업",
   "revenue": "115억 3,393만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WS95bU8xS1RkTTlSaE9VQTkvbTk2UT09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WS95bU8xS1RkTTlSaE9VQTkvbTk2UT09",
+  "pay": {
+   "year": 2025,
+   "avg": "7,280",
+   "min": "3,775",
+   "max": "8,349"
+  },
+  "pay_checked": "2026-12-16"
  },
  "intekplus": {
   "address": "대전 유성구 테크노2로 263",
