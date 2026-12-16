@@ -2025,6 +2025,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-99a13db007",
+  "name": "밸류엔지니어링",
+  "group": "대기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UFo0YzRZTEF6L2lMclV6em5zVjE4QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-cfadef3be7",
   "name": "버그",
   "group": "",
