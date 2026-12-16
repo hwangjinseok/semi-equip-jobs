@@ -5547,7 +5547,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-fa0c20fe7a",
@@ -10390,6 +10390,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MmRzUWNUTEF4R0JoT3ppTkc4R3QzZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-34a622f661",
+  "name": "피디에프솔루션세미컨덕터테크놀로지코리아(유)",
+  "group": "중소기업",
+  "type": "",
+  "business": "응용 소프트웨어 개발 및 공급업",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q0lpUlhPZ0ZtUnBoNlNjUVdVQmt3QT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true

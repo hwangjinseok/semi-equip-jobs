@@ -3629,6 +3629,23 @@
   "revenue": "295억 3,166만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MDZVTlZaSjh0SmExRnJ1dExzU3hqQT09"
  },
+ "s-2df7970401": {
+  "address": "경기 오산시 독산성로232번길 14-22",
+  "business": "자동화장비, 반도체장비",
+  "ceo": "윤상기",
+  "checked": "2026-12-16",
+  "csn": "VU5zMk5nVW1TQU0wTCs3S0Rqdm5wdz09",
+  "employees": "13명",
+  "form": "중소기업, 수출입 기업",
+  "founded": "2016년 10월 24일",
+  "group": "중소기업",
+  "home_checked": "2026-12-16",
+  "home_error": "URLError",
+  "homepage": "http://www.huvics.com",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "30억 1,926만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VU5zMk5nVW1TQU0wTCs3S0Rqdm5wdz09"
+ },
  "s-2e8c96f968": {
   "checked": "2026-12-10"
  },
@@ -3808,6 +3825,20 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "16억 88만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZjlrTExmb0E4L3FzUUJFMndNY1crQT09"
+ },
+ "s-34a622f661": {
+  "address": "경기 성남시 분당구 판교로255번길 9-22, 7층 703호",
+  "business": "소프트웨어 개발,컨설팅",
+  "ceo": "존키바리안/김광현",
+  "checked": "2026-12-16",
+  "csn": "Q0lpUlhPZ0ZtUnBoNlNjUVdVQmt3QT09",
+  "employees": "22명",
+  "form": "중소기업, 외국 법인기업, 유한회사",
+  "group": "중소기업",
+  "home_checked": "2026-12-16",
+  "homepage": "https://www.pdf.com/",
+  "industry": "응용 소프트웨어 개발 및 공급업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q0lpUlhPZ0ZtUnBoNlNjUVdVQmt3QT09"
  },
  "s-34abcb5006": {
   "address": "경기 부천시 원미구 수도로 90",
