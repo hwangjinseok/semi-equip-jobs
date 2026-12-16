@@ -465,6 +465,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-e84c34f020",
+  "name": "네젠아이티",
+  "group": "중소기업",
+  "type": "",
+  "business": "인쇄회로기판용 적층판 제조업",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=djRZQnNLalNLNmphRlNWaHhTTDQ1Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d526819915",
   "name": "넥썸",
   "group": "중소기업",
