@@ -5205,6 +5205,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-9da3588908",
+  "name": "에이엘솔루션",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-84cf269305",
   "name": "에이엘티",
   "group": "기타",
