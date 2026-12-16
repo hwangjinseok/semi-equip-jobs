@@ -10830,6 +10830,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-055cf4d237",
+  "name": "한양시스템",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-5856e40007",
   "name": "한양티에스",
   "group": "",
@@ -10990,6 +11005,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VGZ0TjFRU01iUEJvK1JEZk5uTTZ3Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-2df7970401",
+  "name": "휴빅스",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VU5zMk5nVW1TQU0wTCs3S0Rqdm5wdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
