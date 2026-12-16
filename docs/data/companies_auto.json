@@ -4920,6 +4920,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-487619ca27",
+  "name": "에이디시스템즈",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-135dd4dca6",
   "name": "에이딘시스템(ADIN SYSTEM)",
   "group": "",
@@ -9655,6 +9670,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OC9Wam1DRE5PanJ6TUxobmFCbmc4QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "j-7e5751b5fc",
+  "name": "트라이비스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 안양시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
