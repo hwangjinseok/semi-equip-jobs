@@ -5535,6 +5535,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-36d340b9cb",
+  "name": "에이투",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-fa0c20fe7a",
   "name": "에이티에스",
   "group": "기타",
@@ -6610,6 +6625,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RjNtSkhVQkdadDlCQ01sYi92L1p5Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-bc80cbbd8f",
+  "name": "와우텍",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -8803,6 +8833,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "w-dab50a36c8",
+  "name": "케이티아이시스템 (KTI SYSTEM CO.,Ltd.)",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "인천 계양구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-606cd07148",
