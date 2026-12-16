@@ -5835,6 +5835,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-155ef921e7",
+  "name": "엔투텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VkNZUWVuWml0N1RwQTBVTUxxTm95UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-e2383287b7",
   "name": "엔티앤에스",
   "group": "중소기업",
@@ -10555,6 +10570,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWYxZ3hkc00rNWQxZ044bXQ5ZDk2QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-9a86192df8",
+  "name": "피에스테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WlVCODd0WjViMHNxNHBKbGRnYnNWUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
