@@ -4575,6 +4575,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-2be0cdb170",
+  "name": "에스에이치엘",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MDZVTlZaSjh0SmExRnJ1dExzU3hqQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-9e19df137d",
   "name": "에스에프솔루션",
   "group": "",
