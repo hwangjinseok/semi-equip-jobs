@@ -545,10 +545,10 @@
   "home_error": "HTTPError",
   "homepage": "https://www.hitachi-hightech.com/kr/?version=",
   "industry": "상품 종합 도매업",
-  "revenue": "1,995억 7,873만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S0U3cmE3anYzUkRwd2x2Y25ic1grZz09",
   "pay": null,
-  "pay_checked": "2026-12-16"
+  "pay_checked": "2026-12-16",
+  "revenue": "1,995억 7,873만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=S0U3cmE3anYzUkRwd2x2Y25ic1grZz09"
  },
  "hpsp": {
   "address": "경기 화성시 동탄구 삼성1로1길 26",
@@ -561,15 +561,15 @@
   "founded": "2017년 3월 14일",
   "group": "중소기업",
   "industry": "반도체 제조용 기계 제조업",
-  "revenue": "1,729억 6,457만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aHpLZ29MajJaTU1adjhvSDJvbGdQdz09",
   "pay": {
-   "year": 2025,
    "avg": "14,270",
+   "max": "12,407",
    "min": "6,111",
-   "max": "12,407"
+   "year": 2025
   },
-  "pay_checked": "2026-12-16"
+  "pay_checked": "2026-12-16",
+  "revenue": "1,729억 6,457만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aHpLZ29MajJaTU1adjhvSDJvbGdQdz09"
  },
  "imt": {
   "address": "경기 수원시 영통구 신원로 306, 1동 8층",
@@ -583,15 +583,15 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.imt-c.co.kr",
   "industry": "그 외 기타 특수목적용 기계 제조업",
-  "revenue": "115억 3,393만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WS95bU8xS1RkTTlSaE9VQTkvbTk2UT09",
   "pay": {
-   "year": 2025,
    "avg": "7,280",
+   "max": "8,349",
    "min": "3,775",
-   "max": "8,349"
+   "year": 2025
   },
-  "pay_checked": "2026-12-16"
+  "pay_checked": "2026-12-16",
+  "revenue": "115억 3,393만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WS95bU8xS1RkTTlSaE9VQTkvbTk2UT09"
  },
  "intekplus": {
   "address": "대전 유성구 테크노2로 263",
@@ -605,7 +605,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.intekplus.com",
   "industry": "그 외 기타 특수목적용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a1h4dXJUaWxOK2g3eUpsazAwYTB0Zz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a1h4dXJUaWxOK2g3eUpsazAwYTB0Zz09",
+  "pay": {
+   "year": 2025,
+   "avg": "5,740",
+   "min": "3,337",
+   "max": "7,461"
+  },
+  "pay_checked": "2026-12-16"
  },
  "isc": {
   "address": "경기 성남시 수정구 금토로40번길 26",
@@ -621,7 +628,14 @@
   "homepage": "https://kor.isc21.kr/",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
   "revenue": "1,822억 36만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V2dnU3BlWlcyQnh2MXNZaU4zYnZHdz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V2dnU3BlWlcyQnh2MXNZaU4zYnZHdz09",
+  "pay": {
+   "year": 2025,
+   "avg": "6,331",
+   "min": "3,895",
+   "max": "7,934"
+  },
+  "pay_checked": "2026-12-16"
  },
  "j-00e6c805ea": {
   "address": "경기 안양시 동안구 부림로170번길 41-4",
@@ -638,7 +652,14 @@
   "homepage": "http://www.dssemicon.com",
   "industry": "반도체 제조용 기계 제조업",
   "revenue": "108억 6,344만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UG1GNnUwaEs1WGI3NGlXUEowc3d6Zz09"
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UG1GNnUwaEs1WGI3NGlXUEowc3d6Zz09",
+  "pay": {
+   "year": 2025,
+   "avg": "5,364",
+   "min": "3,333",
+   "max": "6,847"
+  },
+  "pay_checked": "2026-12-16"
  },
  "j-03e7c16da7": {
   "address": "경기 용인시 처인구 이동읍 경기동로 933",
@@ -9061,6 +9082,19 @@
   "founded": "2023년 7월 13일",
   "industry": "일반 통신 공사업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N2NCZWE0ekFUWFVKTWhBWlVFRHlMdz09"
+ },
+ "w-90c6c338bb": {
+  "address": "경남 김해시 인제로 197",
+  "business": "산학협력단,소프트웨어사업",
+  "ceo": "손근용",
+  "checked": "2026-12-16",
+  "csn": "UGo3c0xnQUxrVGRKRk10SXdjYW5GZz09",
+  "employees": "208명",
+  "form": "기타, 연구소",
+  "founded": "2004년 2월 26일",
+  "industry": "기타 공학 연구개발업",
+  "revenue": "491억 253만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UGo3c0xnQUxrVGRKRk10SXdjYW5GZz09"
  },
  "w-9418057f9d": {
   "address": "경기 화성시 만세구 양감면 사릅재길 138-82",

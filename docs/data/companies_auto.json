@@ -7695,6 +7695,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-90c6c338bb",
+  "name": "인제대학교산학협력단",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경남 김해시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-23f9db906f",
   "name": "인텍코포레이션",
   "group": "중소기업",
