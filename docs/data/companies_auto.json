@@ -10410,6 +10410,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-27d9672a6a",
+  "name": "피아이이",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 특수목적용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2VHR0p4eThOTWliMUtFaFlpSFdXZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-220a1dd872",
   "name": "피아이이로보틱스",
   "group": "중소기업",
@@ -11037,7 +11052,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VU5zMk5nVW1TQU0wTCs3S0Rqdm5wdz09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-b862d4931f",
