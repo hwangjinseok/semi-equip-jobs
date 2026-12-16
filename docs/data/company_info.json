@@ -605,14 +605,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.intekplus.com",
   "industry": "그 외 기타 특수목적용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a1h4dXJUaWxOK2g3eUpsazAwYTB0Zz09",
   "pay": {
-   "year": 2025,
    "avg": "5,740",
+   "max": "7,461",
    "min": "3,337",
-   "max": "7,461"
+   "year": 2025
   },
-  "pay_checked": "2026-12-16"
+  "pay_checked": "2026-12-16",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a1h4dXJUaWxOK2g3eUpsazAwYTB0Zz09"
  },
  "isc": {
   "address": "경기 성남시 수정구 금토로40번길 26",
@@ -627,15 +627,15 @@
   "home_checked": "2026-12-08",
   "homepage": "https://kor.isc21.kr/",
   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
-  "revenue": "1,822억 36만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V2dnU3BlWlcyQnh2MXNZaU4zYnZHdz09",
   "pay": {
-   "year": 2025,
    "avg": "6,331",
+   "max": "7,934",
    "min": "3,895",
-   "max": "7,934"
+   "year": 2025
   },
-  "pay_checked": "2026-12-16"
+  "pay_checked": "2026-12-16",
+  "revenue": "1,822억 36만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V2dnU3BlWlcyQnh2MXNZaU4zYnZHdz09"
  },
  "j-00e6c805ea": {
   "address": "경기 안양시 동안구 부림로170번길 41-4",
@@ -651,15 +651,15 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.dssemicon.com",
   "industry": "반도체 제조용 기계 제조업",
-  "revenue": "108억 6,344만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UG1GNnUwaEs1WGI3NGlXUEowc3d6Zz09",
   "pay": {
-   "year": 2025,
    "avg": "5,364",
+   "max": "6,847",
    "min": "3,333",
-   "max": "6,847"
+   "year": 2025
   },
-  "pay_checked": "2026-12-16"
+  "pay_checked": "2026-12-16",
+  "revenue": "108억 6,344만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UG1GNnUwaEs1WGI3NGlXUEowc3d6Zz09"
  },
  "j-03e7c16da7": {
   "address": "경기 용인시 처인구 이동읍 경기동로 933",
