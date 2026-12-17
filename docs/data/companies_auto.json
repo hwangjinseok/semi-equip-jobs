@@ -5655,6 +5655,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-b9bcb8f25a",
+  "name": "에이티아이",
+  "group": "중소기업",
+  "type": "",
+  "business": "물질 검사, 측정 및 분석기구 제조업",
+  "site": "인천 연수구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RjY0YXg2TE5QeExQQTlSNDhnQWVVUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-fa0c20fe7a",
   "name": "에이티에스",
   "group": "기타",
@@ -5713,6 +5728,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-5b95192c2d",
+  "name": "에이프로세미콘",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UmM1WW5aTys1TWtKWGUyKytaVFJJQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-1aa785cbbd",
