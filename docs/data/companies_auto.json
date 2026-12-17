@@ -2820,6 +2820,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ecd45fa4f3",
+  "name": "세미즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OHZkZ2E0TkNyc3FkMkxhMDdBQlE5Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-43b3bb5ced",
   "name": "세미테크",
   "group": "중소기업",
