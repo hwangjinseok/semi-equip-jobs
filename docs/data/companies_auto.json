@@ -1470,6 +1470,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-2928e10f18",
+  "name": "랩코",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 측정, 시험, 항해, 제어 및 정밀기기 제조업",
+  "site": "광주 북구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zi9CdWpYRHgwUUdlaW9IRUloaUZwQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f033e8cb00",
   "name": "레드애로우",
   "group": "중소기업",
@@ -10630,6 +10645,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MmRzUWNUTEF4R0JoT3ppTkc4R3QzZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-3a2f67ffa3",
+  "name": "플루토솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경기 안양시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=STBFMzBwTkFlT2FiWGFYU2RvdjRJZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
