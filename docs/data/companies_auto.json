@@ -4230,6 +4230,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-7cda135294",
+  "name": "어니언테크놀러지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-6c1fe29ce2",
   "name": "어펙션",
   "group": "기타",
