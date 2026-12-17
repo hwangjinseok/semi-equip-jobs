@@ -4011,6 +4011,22 @@
   "revenue": "154억 1,591만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WnpZV3dxVVFXOWZ1aWZBQlRQelYvQT09"
  },
+ "s-39f9e375b2": {
+  "address": "경기 부천시 오정구 산업로 23",
+  "business": "반도체,디스플레이 제조장비 부품,주형,금형 제조",
+  "ceo": "윤지한",
+  "checked": "2026-12-17",
+  "csn": "amRPU2VwdGRpaGdoclRwVWdSUVlDQT09",
+  "employees": "59명",
+  "form": "중소기업, 주식회사, 수출입 기업",
+  "founded": "2023년 12월 14일",
+  "group": "중소기업",
+  "home_checked": "2026-12-17",
+  "homepage": "http://taejinsemi.com/",
+  "industry": "반도체 제조용 기계 제조업",
+  "revenue": "174억 402만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=amRPU2VwdGRpaGdoclRwVWdSUVlDQT09"
+ },
  "s-3a01a30cb3": {
   "address": "충북 청주시 청원구 오창읍 양청송대길 10, 303호 (청주미래누리터, 지식산업센터)",
   "business": "소프트웨어 개발 ,컴퓨터 주변기기,전기용기계장비및관련부품,전자상거래 소매업,비주거용 건물 임대업(점포, 자기땅),LED조명개발,품질기술서비스,연구개발",
@@ -4043,6 +4059,18 @@
   "homepage": "http://akcco.com",
   "industry": "상품 종합 도매업",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OW9odE5BMTlYSWZaZXNZZGxHaW1zZz09"
+ },
+ "s-3a2f67ffa3": {
+  "address": "경기 안양시 동안구 학의로 282, B동 1122호 (관양동,금강펜테리움아이티타워)",
+  "ceo": "박현수",
+  "checked": "2026-12-17",
+  "csn": "STBFMzBwTkFlT2FiWGFYU2RvdjRJZz09",
+  "employees": "25명",
+  "form": "중소기업, 주식회사",
+  "group": "중소기업",
+  "home_checked": "2026-12-17",
+  "homepage": "http://www.plutosolution.com",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=STBFMzBwTkFlT2FiWGFYU2RvdjRJZz09"
  },
  "s-3a3718e14b": {
   "address": "경기 화성시 동탄구 동탄영천로 150, C동 501호 (영천동,현대실리콘앨리)",
@@ -7886,6 +7914,22 @@
   "revenue": "2억 4,988만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SHlzd0J3Rk0reWpwVGZpdzRGcFlOdz09"
  },
+ "s-deae59e68c": {
+  "address": "충남 천안시 서북구 백석공단5길 21",
+  "business": "반도체장비,디스플레이장비",
+  "ceo": "안기철",
+  "checked": "2026-12-17",
+  "csn": "YzVWREhiQVZkVUhaN3R0c2U5bEY1UT09",
+  "employees": "23명",
+  "form": "중소기업, 병역특례 인증업체",
+  "founded": "2015년 5월 19일",
+  "group": "중소기업",
+  "home_checked": "2026-12-17",
+  "homepage": "http://www.anh21.com",
+  "industry": "기타 반도체소자 제조업",
+  "revenue": "51억 5,210만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YzVWREhiQVZkVUhaN3R0c2U5bEY1UT09"
+ },
  "s-df08d88efa": {
   "address": "경기 평택시 서탄면 내천길 204-2",
   "business": "자동화기계,기계부품,기계,장비 제조/부동산 임대",
@@ -9114,6 +9158,23 @@
   "revenue": "23억 2,879만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UkpxM3lXTGpwNmFuVk40aGZwYm9OQT09"
  },
+ "w-1d44c05677": {
+  "address": "광주 북구 첨단과기로208번길 43-10, 비동 923호,924호 (오룡동,마루힐아이비씨지식산업센터)",
+  "business": "입자측정센서,파티클카운터,미세먼지측정기 제조/측정기 검교정",
+  "ceo": "류준호",
+  "checked": "2026-12-17",
+  "csn": "Zi9CdWpYRHgwUUdlaW9IRUloaUZwQT09",
+  "employees": "12명",
+  "form": "중소기업, 주식회사, 연구소",
+  "founded": "2006년 7월 3일",
+  "group": "중소기업",
+  "home_checked": "2026-12-17",
+  "home_error": "URLError",
+  "homepage": "http://www.labco.co.kr",
+  "industry": "기타 측정, 시험, 항해, 제어 및 정밀기기 제조업",
+  "revenue": "16억 7,035만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Zi9CdWpYRHgwUUdlaW9IRUloaUZwQT09"
+ },
  "w-2114538b4f": {
   "address": "서울 서초구 효령로 97, 2층",
   "business": "유료직업소개,경영컨설팅",
@@ -9276,6 +9337,18 @@
   "industry": "기타 반도체소자 제조업",
   "revenue": "157억 617만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Sm00U3ZJakJ5dldvNlVQUGFDMlNPdz09"
+ },
+ "w-6ca424d47c": {
+  "address": "충북 청주시 흥덕구 서현중로 60-1, 205호 (강서동,미소랑2차아파트)",
+  "business": "기타도급,청소관리용품, 공조기필터,무역업,건축물 위생관리업,주차관리, 시설관리,냉난방기유지보수관리(에어컨청소대행업)",
+  "ceo": "채효리",
+  "checked": "2026-12-17",
+  "csn": "QXc1UmZMYzJCV0dEd3IvcFdYb05MQT09",
+  "employees": "50명",
+  "founded": "2020년 6월 24일",
+  "industry": "그 외 기타 분류 안된 사업지원 서비스업",
+  "revenue": "70억 8,815만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXc1UmZMYzJCV0dEd3IvcFdYb05MQT09"
  },
  "w-6e68717fdb": {
   "checked": "2026-12-10"

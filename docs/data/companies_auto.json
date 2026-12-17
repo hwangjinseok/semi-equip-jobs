@@ -5325,6 +5325,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-deae59e68c",
+  "name": "에이엔에이치",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YzVWREhiQVZkVUhaN3R0c2U5bEY1UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-9da3588908",
   "name": "에이엘솔루션",
   "group": "",
@@ -9640,6 +9655,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZEdDQmlxYk5OWEplb1AvUUJXeTFDUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-39f9e375b2",
+  "name": "태진세미텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 부천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=amRPU2VwdGRpaGdoclRwVWdSUVlDQT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
