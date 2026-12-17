@@ -6540,6 +6540,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-7682e2f271",
+  "name": "영진아이엔디",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d3f3aa43d1",
   "name": "영컴퍼니",
   "group": "중소기업",
