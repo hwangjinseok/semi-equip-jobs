@@ -5382,7 +5382,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-e745e69556",
@@ -8020,6 +8020,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-0bb9f9e27d",
+  "name": "제논코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dHlCdWN6Yk1pdGpOcEZORkhaZzU3dz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
