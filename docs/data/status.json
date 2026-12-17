@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-18T01:31:43+09:00",
- "ci_run": "2026-12-18T01:31:43+09:00",
+ "last_run": "2026-12-18T02:02:00+09:00",
+ "ci_run": "2026-12-18T02:02:00+09:00",
  "cursor": 30,
  "checked_now": [
   "펨트론",
@@ -8,9 +8,9 @@
   "쎄크"
  ],
  "ok": true,
- "open": 1194,
- "closed": 391,
- "new": 0,
+ "open": 1197,
+ "closed": 392,
+ "new": 4,
  "sources": [
   {
    "company_id": "semes",
@@ -287,9 +287,9 @@
    "name": "펨트론",
    "ok": false,
    "found": 0,
-   "error": "Page.goto: net::ERR_CONNECTION_RESET at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8E%A8%ED%8A%B8%E",
-   "at": "2026-12-18T01:31:43+09:00",
-   "fails": 4
+   "error": "HTTP 404",
+   "at": "2026-12-18T02:02:00+09:00",
+   "fails": 5
   },
   {
    "company_id": "gigavis",
@@ -297,8 +297,8 @@
    "ok": false,
    "found": 0,
    "error": "Page.goto: Timeout 30000ms exceeded.",
-   "at": "2026-12-18T01:31:43+09:00",
-   "fails": 4
+   "at": "2026-12-18T02:02:00+09:00",
+   "fails": 5
   },
   {
    "company_id": "sec",
@@ -306,8 +306,8 @@
    "ok": false,
    "found": 0,
    "error": "HTTP 404",
-   "at": "2026-12-18T01:31:43+09:00",
-   "fails": 4
+   "at": "2026-12-18T02:02:00+09:00",
+   "fails": 5
   },
   {
    "company_id": "xavis",
@@ -799,9 +799,9 @@
    "company_id": null,
    "name": "잡코리아 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
    "ok": true,
-   "found": 133,
+   "found": 131,
    "error": "",
-   "at": "2026-12-18T01:31:43+09:00"
+   "at": "2026-12-18T02:02:00+09:00"
   },
   {
    "company_id": null,
@@ -809,7 +809,7 @@
    "ok": true,
    "found": 33,
    "error": "",
-   "at": "2026-12-18T01:31:43+09:00"
+   "at": "2026-12-18T02:02:00+09:00"
   },
   {
    "company_id": null,
@@ -889,7 +889,7 @@
    "ok": true,
    "found": 15,
    "error": "",
-   "at": "2026-12-18T01:31:43+09:00"
+   "at": "2026-12-18T02:02:00+09:00"
   }
  ],
  "failures": 3
