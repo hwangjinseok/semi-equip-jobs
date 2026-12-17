@@ -2280,6 +2280,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-c566dc4da4",
+  "name": "비에스알",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-2a69b45a5b",
   "name": "비에스티",
   "group": "",
@@ -7693,6 +7708,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-16c9ae9519",
+  "name": "이지터치",
+  "group": "중소기업",
+  "type": "",
+  "business": "물질 검사, 측정 및 분석기구 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dUw5RGFIUFdudUFqR2N2Ull0dFFRdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-715aa19939",
