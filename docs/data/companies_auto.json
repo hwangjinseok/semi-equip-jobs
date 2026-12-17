@@ -1455,6 +1455,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-1d44c05677",
+  "name": "랩코",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 광명시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f033e8cb00",
   "name": "레드애로우",
   "group": "중소기업",
@@ -1840,6 +1855,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QWIreG1mRHpUM0xsSzVyNUpwZ1hCQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-6ca424d47c",
+  "name": "명성종합관리",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -5667,7 +5697,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RjY0YXg2TE5QeExQQTlSNDhnQWVVUT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-fa0c20fe7a",
