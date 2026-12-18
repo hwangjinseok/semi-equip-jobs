@@ -3510,6 +3510,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-dfbf50e793",
+  "name": "씨앤에이시스템",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-14a0a5f4e1",
   "name": "씨앤에이코리아",
   "group": "중소기업",
