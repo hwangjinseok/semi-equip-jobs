@@ -9882,7 +9882,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dG9sWUlSMTg1aEV6bzN0dWJTcVVGQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-2cea10fab8",
