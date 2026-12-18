@@ -8970,6 +8970,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-6a632d6729",
+  "name": "케이씨이노베이션",
+  "group": "중견기업",
+  "type": "",
+  "business": "기체 여과기 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eGxOQmI1eERiK254MGpYSWpOcURqZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-7a97b12dc6",
   "name": "케이씨파츠텍",
   "group": "중견기업",
