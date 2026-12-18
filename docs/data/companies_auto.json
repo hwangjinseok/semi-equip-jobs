@@ -8655,6 +8655,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-ddb3f82d18",
+  "name": "지성코리아",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=THFvQURhcjdSK2pQMG9mMzhhanlVdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-65e56eca44",
   "name": "지에스아이오토메이션",
   "group": "대기업",
