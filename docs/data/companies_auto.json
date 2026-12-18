@@ -915,6 +915,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-481390c1e9",
+  "name": "더라이징스타",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "인천",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-292fb23f63",
   "name": "더라이징스타헤딩",
   "group": "중소기업",
