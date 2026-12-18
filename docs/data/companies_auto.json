@@ -1140,6 +1140,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-83aa6dd2a5",
+  "name": "두성기술",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=L3VHRVJMUVhTZEU5cGExK0labzlBQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-d898ab7844",
   "name": "듀폰스페셜티프로덕츠코리아(유)",
   "group": "중소기업",
@@ -6550,6 +6565,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b1dPMmhtb2U3VGl1TnVrWllHOC92UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-fba7d2a83c",
+  "name": "엠케이피",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bWNxeGxITVlPclFFVHFlcjVrUUkrZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
