@@ -3285,6 +3285,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b1427b049d",
+  "name": "스타피플",
+  "group": "중소기업",
+  "type": "",
+  "business": "상용 인력 공급 및 인사관리 서비스업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NFdHb0lqSFlUVlBLQnRnbkwwQk5xZz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-849c868dc3",
   "name": "스파크엑스",
   "group": "중소기업",
@@ -4215,6 +4230,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-69f0bff185",
+  "name": "아큐레이저",
+  "group": "중소기업",
+  "type": "",
+  "business": "주형 및 금형 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VTBqQUN6Wk9NbXVqZ0pCWXg1UVBjQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b0ce0811c2",
   "name": "아크리비스시스템즈코리아",
   "group": "중소기업",
@@ -4513,6 +4543,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-2540a35b74",
+  "name": "에스디시",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MEpJcEZEUUpqbEltcTZuVkk3TVRXUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-0f409b6cca",
@@ -5385,6 +5430,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-4977d29bbc",
+  "name": "에이에스이천안",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TTRDdHlTYmhqL0NtTUJWa20yN3ZzQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4d5d68dbe0",
   "name": "에이에스이코리아",
   "group": "기타",
@@ -6240,6 +6300,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-13b811ac36",
+  "name": "엘에스이",
+  "group": "중견기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bHpXU0R2NWtpRllxU2N6bnAyVlV2dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-5e8f86c2b8",
   "name": "엘에스테크",
   "group": "중소기업",
@@ -6790,6 +6865,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-66e1f9e1eb",
+  "name": "영창로보테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 로봇 제조업",
+  "site": "경남 김해시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b3JiNCs2Tzlwd3RwN3JvMVo5TGk3dz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -8475,6 +8565,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-578524b646",
+  "name": "제이에스티",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a0pycUFENkw5V1B5TEl0Q255Wm1uQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-03e7c16da7",
   "name": "제이에스피(JSP)",
   "group": "",
@@ -9105,6 +9210,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-baa5f79ff8",
+  "name": "케이앤씨",
+  "group": "기타",
+  "type": "",
+  "business": "시설관리·경비·용역",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K0szR3RYTWNIeVVPTW1Gd2FETzE0QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-f219a210db",
   "name": "케이에스맥",
   "group": "",
@@ -9325,6 +9445,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SzgzR0U0WlFXMnc4ZVk0Mm1scFIvZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-2f149a11c7",
+  "name": "코닝나노프로텍",
+  "group": "기타",
+  "type": "",
+  "business": "산업처리공정 제어장비 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=em9WUDJaRElKV1NJaVJDWWxibHZkdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
