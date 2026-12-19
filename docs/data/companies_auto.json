@@ -10650,6 +10650,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-a502f6d503",
+  "name": "티케이",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UmJ1UC9JcTlxSThKcXFRRWhpYXMxZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-c06364bc2a",
   "name": "티케이씨 청주사업장",
   "group": "기타",
