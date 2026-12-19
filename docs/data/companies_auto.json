@@ -1935,6 +1935,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-cfd5d8af04",
+  "name": "명성종합관리",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 사업지원 서비스업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXc1UmZMYzJCV0dEd3IvcFdYb05MQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-c10597fc2f",
   "name": "명진기업",
   "group": "중소기업",
