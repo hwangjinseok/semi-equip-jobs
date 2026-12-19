@@ -6945,6 +6945,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-d642cc9891",
+  "name": "온오프시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NVFYZzFlNjdrQlVXa1N5Y2VoUUhvZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d307ec1cb0",
   "name": "온테스트",
   "group": "중소기업",
