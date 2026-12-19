@@ -6210,6 +6210,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-1f9f59a585",
+  "name": "엘앤지",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경남 김해시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Sm00U3ZJakJ5dldvNlVQUGFDMlNPdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-5e8f86c2b8",
   "name": "엘에스테크",
   "group": "중소기업",
