@@ -7440,6 +7440,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-6205f3a53d",
+  "name": "위드잡",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 분류 안된 사업지원 서비스업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eWtJcG0zRmdwU2ErQTkrU0ZKZ0grQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d93c710f53",
   "name": "위드텍",
   "group": "중소기업",
