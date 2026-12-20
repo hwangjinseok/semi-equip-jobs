@@ -7125,6 +7125,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-27d1fe1dc6",
+  "name": "와이지엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "건물용 기계ㆍ장비 설치 공사업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MDB2RE9RTC9iTy9oQUNyb1BJQytaZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f6a7b44288",
   "name": "와이투라인",
   "group": "중소기업",
