@@ -8010,6 +8010,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-bb7d0ebe04",
+  "name": "이에스피엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "건물용 기계ㆍ장비 설치 공사업",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=alhJZkNYZllXRkF2ZFBmbllnK2dOdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-7d2b0262e8",
   "name": "이엔지코리아",
   "group": "중소기업",
