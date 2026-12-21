@@ -3525,6 +3525,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-8b8db27db8",
+  "name": "쎄미엠(SEMIM Co.Ltd.)",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4b30a87ed8",
   "name": "쎄믹스",
   "group": "중견기업",
@@ -11503,6 +11518,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "w-e1dcd03293",
+  "name": "하이텍솔루션",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-17bb6469f7",
