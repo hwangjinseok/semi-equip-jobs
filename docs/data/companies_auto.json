@@ -8715,6 +8715,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-b0339cf19c",
+  "name": "제이에이치피솔루션",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-584239ac9a",
   "name": "제이엔에스",
   "group": "",
@@ -9171,6 +9186,21 @@
   "type": "",
   "business": "",
   "site": "경기",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-337f5954ee",
+  "name": "진영테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
   "hiring": "",
   "process": "",
   "career_url": "",
@@ -11113,6 +11143,21 @@
   "agency": true,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "w-ff551e87fb",
+  "name": "프로미스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-bd08026609",
