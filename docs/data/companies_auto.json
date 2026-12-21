@@ -3015,6 +3015,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-413b2a8d39",
+  "name": "세미켓코리아",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-43b3bb5ced",
   "name": "세미테크",
   "group": "중소기업",
