@@ -9855,6 +9855,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-463273fd9f",
+  "name": "코썸사이언스",
+  "group": "중소기업",
+  "type": "",
+  "business": "전자 응용 절삭기계 제조업",
+  "site": "인천 부평구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TE9nM2VtOWpva0VtMWFwME1TcWNEQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-69407e8c47",
   "name": "코아테크프로",
   "group": "",
@@ -11291,6 +11306,21 @@
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bGMrbnZwV2x1T09JR2FLUkpWYnowdz09",
   "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-6a82293f66",
+  "name": "플라즈마텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R29ZcmE1VVJCOUNJb25QU2ZaVkd6dz09",
+  "agency": false,
   "auto": true,
   "not_cosmetic": false
  },
