@@ -225,6 +225,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-cabdf120d2",
+  "name": "고산테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "메모리용 전자집적회로 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aEd4eDhWVmVmYTllbzlJS2dZZXVBUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-85e9faa6c5",
   "name": "광전자",
   "group": "대기업",
@@ -8848,6 +8863,21 @@
   "agency": true,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-40169c1bad",
+  "name": "제이엠엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업처리공정 제어장비 제조업",
+  "site": "대구 북구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dU9hV1hWWWFaSGtQNm5nV0I4c3RtUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-7680098bde",
