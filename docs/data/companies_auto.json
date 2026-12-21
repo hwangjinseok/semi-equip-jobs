@@ -1395,6 +1395,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-70d8634235",
+  "name": "디텍글로벌",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QzFFVk9NMitNZGhNVFJmZlNvdWU0QT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-3a01a30cb3",
   "name": "라온솔루션",
   "group": "중소기업",
@@ -2548,6 +2563,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-b3a8757c6f",
+  "name": "비오비테크놀러지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 김포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=N0hnVUo0Y0FxQXhEM2RPbFFuQTNUdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-59b79ca12c",
@@ -9220,6 +9250,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c2pQckN1MldyNk53VUwvMmlmamtzdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-57616b073c",
+  "name": "케이디에스",
+  "group": "중소기업",
+  "type": "",
+  "business": "",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QkFEM0JvdUY2MUJFU0U0dno3N09uUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
