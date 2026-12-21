@@ -1170,6 +1170,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-8e4b3d0b7e",
+  "name": "동주에이피",
+  "group": "중소기업",
+  "type": "",
+  "business": "탭, 밸브 및 유사장치 제조업",
+  "site": "인천 서해구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=UHpsbmNiMWwrRUNxWVYwSlhxb3VUZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-812b8fd959",
   "name": "동탄이엔지",
   "group": "중소기업",
