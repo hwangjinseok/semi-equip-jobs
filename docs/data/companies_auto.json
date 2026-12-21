@@ -9207,7 +9207,7 @@
   "saramin_url": "",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-1d88af2de0",
@@ -10575,6 +10575,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-fe5566c91c",
+  "name": "티앤에스엔지니어링 (T&S Engineering Co.,Ltd)",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-940bfeec89",
   "name": "티에스시스템",
   "group": "기타",
@@ -11155,9 +11170,9 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
-  "agency": false,
+  "agency": true,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "j-bd08026609",
