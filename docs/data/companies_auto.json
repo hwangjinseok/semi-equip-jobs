@@ -4830,6 +4830,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-961bd278a2",
+  "name": "에스에이치에프",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-2be0cdb170",
   "name": "에스에이치엘",
   "group": "중소기업",
