@@ -5025,6 +5025,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-577fad6dce",
+  "name": "에스에프인촌",
+  "group": "중소기업",
+  "type": "",
+  "business": "경영 컨설팅업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=c0pYY1pDMUR1QXVoWjNBMHhvdGpVUT09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-c9585084fb",
   "name": "에스엔씨솔루션",
   "group": "중소기업",
