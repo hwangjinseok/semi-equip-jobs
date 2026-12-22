@@ -7607,6 +7607,17 @@
   "revenue": "106억 2,149만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=U282eG1GdVllejFEZTFaYXNxRUl5UT09"
  },
+ "s-c96d0c45f8": {
+  "address": "충남 천안시 서북구 성환읍 성환1로 385",
+  "business": "디스플레이, 반도체, 진공부품, 전기전자,장비수리 및 자문,소프트웨어개발 및 공급",
+  "ceo": "권영철",
+  "checked": "2026-12-22",
+  "csn": "Skp3Y3k3OXArQ096eVJqWmxjLzRRdz09",
+  "employees": "0명",
+  "founded": "2016년 12월 28일",
+  "industry": "기타 반도체소자 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Skp3Y3k3OXArQ096eVJqWmxjLzRRdz09"
+ },
  "s-ca049eb07e": {
   "address": "경기 평택시 진위면 진위2산단로 69-27, 에이동 1층, 2층, 3층",
   "business": "반도체장비 제조",
@@ -9579,6 +9590,9 @@
   "revenue": "72억 9,884만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dGxMcHNzUjVIZVVZZUZPMldWRmF0dz09"
  },
+ "w-17e7b4579e": {
+  "checked": "2026-12-22"
+ },
  "w-18d7de45c4": {
   "address": "경기 화성시 만세구 향남읍 발안공단로 92-45, 2동",
   "business": "반도체장비",
@@ -9870,6 +9884,9 @@
  },
  "w-8b8db27db8": {
   "checked": "2026-12-21"
+ },
+ "w-8bdc0849d7": {
+  "checked": "2026-12-22"
  },
  "w-90868cf5b1": {
   "address": "경기 평택시 지제2길 17-4, 나동",

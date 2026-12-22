@@ -705,6 +705,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-17e7b4579e",
+  "name": "다다(DADACo.,Ltd.)",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-ca267be9d7",
   "name": "다온코리아",
   "group": "중소기업",
@@ -1288,6 +1303,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "w-8bdc0849d7",
+  "name": "디스테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 이천시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-bd05a1cce0",
@@ -7221,6 +7251,21 @@
   "type": "",
   "business": "",
   "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-c96d0c45f8",
+  "name": "오에스케어",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
   "hiring": "",
   "process": "",
   "career_url": "",
