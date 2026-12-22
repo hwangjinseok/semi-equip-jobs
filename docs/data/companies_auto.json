@@ -10785,6 +10785,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-f59893132b",
+  "name": "트리플코어스테크놀러지",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VElEU2luY3JScXZ4ZUQyWDk5ZHZpQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d091181d9c",
   "name": "티더블유세미콘",
   "group": "중견기업",
