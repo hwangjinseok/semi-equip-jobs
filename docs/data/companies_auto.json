@@ -540,6 +540,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-6179fc01fe",
+  "name": "넥서스원",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조업",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VTFoWWVYeDNaSjBCOHhyRlZNOWpCdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8f3d18f37b",
   "name": "넥센서",
   "group": "중소기업",
