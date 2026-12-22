@@ -1950,6 +1950,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-e434c45d52",
+  "name": "마이크로투나노",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Yk5RMEZleDFBeU5tTG9FSmIyN2d6Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-812c71724e",
   "name": "매니코어소프트",
   "group": "중소기업",
@@ -2335,6 +2350,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-f0779a5a27",
+  "name": "버그",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZEtyWmFCNE5NYmQ3VkFyMlFsLzFsUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -4213,6 +4243,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-c6c28c0035",
+  "name": "아이쓰리엔지니어링",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "인천 검단구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TWE0dnBzZWF5bktOWjFDOUZUREk0Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "s-387f5c581a",
@@ -8580,6 +8625,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b74a6b94ae",
+  "name": "이티에스이엔지",
+  "group": "중소기업",
+  "type": "",
+  "business": "산업용 난방보일러 및 방열기 제조업",
+  "site": "경기 오산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Q0ZrRThXL3NGSnlpckdoeGlTbnVXUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-6e68717fdb",
   "name": "이화컴퍼니",
   "group": "",
@@ -8805,6 +8865,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3066cfb9d6",
+  "name": "정수이앤씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a1BveVVQc2hsbWo5NE5vUXNobkgvQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-553a0e6157",
   "name": "제논코리아",
   "group": "",
@@ -8848,6 +8923,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": true
+ },
+ {
+  "id": "s-ee4bcfc497",
+  "name": "제이솔루션",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bUpVWXVPNXNraU5PRmFobS9tbXhFQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
  },
  {
   "id": "j-0d0dfdba4f",
@@ -11995,6 +12085,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=NW54WTZWTmtyVnpydlh2NkY4RllYUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-c4be0e3aed",
+  "name": "한국브룩스오토메이션",
+  "group": "중견기업",
+  "type": "",
+  "business": "기타 산업용 기계 및 장비 도매업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WU0vMW1MNG9lemNtd1VsbEQ5bENIdz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
