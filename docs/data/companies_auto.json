@@ -10110,6 +10110,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-37e7d8ab84",
+  "name": "코아시스템즈",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aTFDbFdYWE9EMmF1dnhLZk42OFR6Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "j-69407e8c47",
   "name": "코아테크프로",
   "group": "",
