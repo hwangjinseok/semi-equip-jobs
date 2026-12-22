@@ -1320,6 +1320,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-c135e9382d",
+  "name": "디스테크",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-bd05a1cce0",
   "name": "디알반도체장비",
   "group": "",
