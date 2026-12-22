@@ -6285,6 +6285,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-b4a053bf6e",
+  "name": "엑셀시오",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a3VHZG5VWFNVbE5tMjdTVGVBbnZDZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-14af92053e",
   "name": "엑스티",
   "group": "중소기업",
@@ -7480,6 +7495,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-11df6eea4a",
+  "name": "우신기연",
+  "group": "기타",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZndWeFRUVUJUSnhXajRGR2xqYVlyZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
