@@ -3375,6 +3375,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-b65618f159",
+  "name": "스마트엔지니어링",
+  "group": "기타",
+  "type": "",
+  "business": "전기·전자·제어",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dXBCbDRRbEgxTEtOVG1zSmdZS3VPUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-d065dafaf0",
   "name": "스카우트",
   "group": "기타",
