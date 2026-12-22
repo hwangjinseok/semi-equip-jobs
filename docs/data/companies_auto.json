@@ -3495,6 +3495,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-5ea2dcd45e",
+  "name": "스탠튼체이스코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "고용 알선업",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=bzNpRTFlYkZ6dlgyWUxHd0hVbEJ2Zz09",
+  "agency": true,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-849c868dc3",
   "name": "스파크엑스",
   "group": "중소기업",
