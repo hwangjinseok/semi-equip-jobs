@@ -2445,6 +2445,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-40ac5a30b3",
+  "name": "베스테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TzVNUm9Xa3pIekNBbmRldGZuTUpFQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-db18d384f1",
   "name": "베스트네트워크",
   "group": "중소기업",
@@ -3795,6 +3810,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-26c374fee3",
+  "name": "싸이엔텍",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=aTI1dlFJWGM4SHc4UEYraTg3NHRCUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-140ed7a225",
   "name": "쎄미엠",
   "group": "기타",
@@ -4645,6 +4675,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dlV5TTFtK1hBQ0FWTG0yWEljUWFKQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
+  "id": "s-7c393afd8c",
+  "name": "아토몬",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cmxYMElJbUlHSk5PTDNXKzJYdFlEZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": false
@@ -8280,6 +8325,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-9d3602390b",
+  "name": "유창공조산업",
+  "group": "중소기업",
+  "type": "",
+  "business": "공기 조화장치 제조업",
+  "site": "경기 안양시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OVgvRlkzK0VjNzFFdmtFY1RDTUFSQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-836f87674f",
   "name": "유창테크",
   "group": "중소기업",
@@ -10165,6 +10225,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-6dbb5e1829",
+  "name": "케인앤클루컨설팅",
+  "group": "기타",
+  "type": "",
+  "business": "연구소·컨설팅·조사",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K0VKOGZxZ0NQZ2JiTkZLMHBqUlB5UT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
