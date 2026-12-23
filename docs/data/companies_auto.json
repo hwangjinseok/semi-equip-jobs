@@ -2925,6 +2925,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-ba83dc6c82",
+  "name": "삼화양행 오창사업장",
+  "group": "기타",
+  "type": "",
+  "business": "반도체·광학·LCD",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZXR4NFNFanBnL0w5ZFFKWDViWmg0Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-e81db9ebef",
   "name": "새너",
   "group": "중소기업",
