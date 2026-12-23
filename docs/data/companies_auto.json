@@ -12180,6 +12180,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-60318e7691",
+  "name": "한빛레이저",
+  "group": "중소기업",
+  "type": "",
+  "business": "전자 응용 절삭기계 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=czdZVGFkcXQ0d2ZuYWxRNElOdEppQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-adc0cda189",
   "name": "한성코리아",
   "group": "기타",
