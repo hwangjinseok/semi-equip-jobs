@@ -1,28 +1,16 @@
 {
- "last_run": "2026-12-23T12:01:06+09:00",
- "ci_run": "2026-12-23T12:01:06+09:00",
+ "last_run": "2026-12-23T12:31:28+09:00",
+ "ci_run": "2026-12-23T12:31:28+09:00",
  "cursor": 60,
  "checked_now": [
-  "유니셈",
-  "에프에스티",
-  "엘오티베큠",
-  "신성이엔지",
-  "한양이엔지",
-  "케이씨",
-  "씨앤지하이테크",
-  "싸이맥스",
-  "라온테크",
-  "로체시스템즈",
-  "저스템",
-  "워트",
-  "뉴파워프라즈마",
-  "원익QnC",
-  "코미코"
+  "미코",
+  "티씨케이",
+  "하나머티리얼즈"
  ],
- "ok": true,
+ "ok": false,
  "open": 1230,
  "closed": 584,
- "new": 2,
+ "new": 0,
  "sources": [
   {
    "company_id": "semes",
@@ -567,29 +555,29 @@
   {
    "company_id": "mico",
    "name": "미코",
-   "ok": true,
-   "found": 6,
-   "error": "",
-   "at": "2026-12-23T09:29:41+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-23T12:31:28+09:00",
+   "fails": 1
   },
   {
    "company_id": "tck",
    "name": "티씨케이",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "error": "",
-   "at": "2026-12-23T09:29:41+09:00",
-   "fails": 0
+   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8B%B0%EC%94%",
+   "at": "2026-12-23T12:31:28+09:00",
+   "fails": 1
   },
   {
    "company_id": "hanamaterials",
    "name": "하나머티리얼즈",
-   "ok": true,
-   "found": 1,
-   "error": "",
-   "at": "2026-12-23T09:29:41+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-23T12:31:28+09:00",
+   "fails": 1
   },
   {
    "company_id": "leeno",
@@ -809,27 +797,19 @@
   },
   {
    "company_id": null,
-   "name": "사람인 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
-   "ok": true,
-   "found": 379,
-   "error": "",
-   "at": "2026-12-23T12:01:06+09:00"
-  },
-  {
-   "company_id": null,
    "name": "잡코리아 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
-   "ok": true,
-   "found": 124,
-   "error": "",
-   "at": "2026-12-23T12:01:06+09:00"
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-23T12:31:28+09:00"
   },
   {
    "company_id": null,
    "name": "고용24 검색(반도체 장비, 반도체 설비)",
-   "ok": true,
-   "found": 25,
-   "error": "",
-   "at": "2026-12-23T12:01:06+09:00"
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-23T12:31:28+09:00"
   },
   {
    "company_id": null,
@@ -906,11 +886,11 @@
   {
    "company_id": null,
    "name": "검색에서 사라진 공고 확인",
-   "ok": true,
-   "found": 14,
-   "error": "saramin-55740377 Page.goto: Timeout 30000ms exceeded.",
-   "at": "2026-12-23T12:01:06+09:00"
+   "ok": false,
+   "found": 0,
+   "error": "jobkorea-50522077 Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-23T12:31:28+09:00"
   }
  ],
- "failures": 0
+ "failures": 6
 }
