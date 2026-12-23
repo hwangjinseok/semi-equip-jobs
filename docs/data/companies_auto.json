@@ -450,6 +450,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-efb8ea3fa0",
+  "name": "나우테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-435b6f40bc",
   "name": "나유타",
   "group": "기타",
