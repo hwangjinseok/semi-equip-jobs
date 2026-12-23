@@ -2595,6 +2595,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-0374bbfa94",
+  "name": "브이테크놀로지코리아",
+  "group": "중견기업",
+  "type": "",
+  "business": "디스플레이 제조용 기계 제조업",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=d0lNMmZqUVRIdmNzNVFFVFQ5eVFUUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8e93abeb55",
   "name": "블루스미스",
   "group": "중소기업",
@@ -9808,6 +9823,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-272c5c9725",
+  "name": "지티비아이앤씨",
+  "group": "중소기업",
+  "type": "",
+  "business": "액정 표시장치 제조업",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=V1VlNUFEbG01TXlCQlYvN2dQQ3BsQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "w-9605fc90f1",
