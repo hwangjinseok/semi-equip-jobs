@@ -2457,7 +2457,7 @@
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TzVNUm9Xa3pIekNBbmRldGZuTUpFQT09",
   "agency": false,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-db18d384f1",
@@ -10240,9 +10240,9 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K0VKOGZxZ0NQZ2JiTkZLMHBqUlB5UT09",
-  "agency": false,
+  "agency": true,
   "auto": true,
-  "not_cosmetic": true
+  "not_cosmetic": false
  },
  {
   "id": "s-606cd07148",
