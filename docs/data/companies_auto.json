@@ -8310,6 +8310,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-f081e6a2d8",
+  "name": "이노맥스",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cmtzUU5YQi84T29ZVGM4clJkUXRHQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-d4f8190615",
   "name": "이노메트리",
   "group": "중소기업",
