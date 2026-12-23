@@ -4710,6 +4710,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-0647a35fb6",
+  "name": "양전자시스템",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MGFqcWdOTTFOOW1KQU5wYXhHL2x2UT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "w-7cda135294",
   "name": "어니언테크놀러지",
   "group": "",
@@ -8796,6 +8811,21 @@
   "type": "",
   "business": "",
   "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-e7c9b6dd89",
+  "name": "인포비온",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 부천시",
   "hiring": "",
   "process": "",
   "career_url": "",
