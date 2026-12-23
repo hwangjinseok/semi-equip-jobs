@@ -8850,6 +8850,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-0e58575fd0",
+  "name": "일산하이텍(ILSAN Hi-Tec Co.,Ltd.)",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-bd1512a4db",
   "name": "임테크",
   "group": "",
@@ -9475,6 +9490,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=b25jV3NRZUYrd1VCUFMxZ2p0ZURKUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-a0a1ea9a14",
+  "name": "지엠이",
+  "group": "기타",
+  "type": "",
+  "business": "",
+  "site": "",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
