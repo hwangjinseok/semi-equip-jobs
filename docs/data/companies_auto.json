@@ -570,6 +570,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-f26c0e3314",
+  "name": "넥서스비",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "전북 전주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MVBzOUcvZ014MEtCRENXTThhZ3haZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-6179fc01fe",
   "name": "넥서스원",
   "group": "중소기업",
@@ -2020,6 +2035,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Yk5RMEZleDFBeU5tTG9FSmIyN2d6Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-e6cdd0b5b8",
+  "name": "매그나칩반도체",
+  "group": "중견기업",
+  "type": "",
+  "business": "비메모리용 및 기타 전자집적회로 제조업",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VjR2V0lqMnZkbS9hWHh3TVlUM1hkUT09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
@@ -10245,6 +10275,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-0627ff9806",
+  "name": "케이엠아이테크",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cWNHWGVGL1I1RHNTelFaMDhhck5CQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cfd770875f",
   "name": "케이엠티엘에스",
   "group": "기타",
@@ -11728,6 +11773,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "s-0f9575c4c8",
+  "name": "티케이스퀘어",
+  "group": "중소기업",
+  "type": "",
+  "business": "측정, 시험, 항해, 제어 및 기타 정밀기기 제조업; 광학기기 제외",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dWNwVUFTMDVtbGxTNXk2L0dydnBqdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "s-c06364bc2a",
