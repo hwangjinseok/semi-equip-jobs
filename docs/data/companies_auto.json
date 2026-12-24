@@ -405,6 +405,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-07f279f140",
+  "name": "나래텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-cb13475442",
   "name": "나린그룹",
   "group": "중소기업",
