@@ -1425,6 +1425,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-d62dcc3329",
+  "name": "디알젬",
+  "group": "중소기업",
+  "type": "",
+  "business": "방사선 장치 제조업",
+  "site": "경기 광명시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ti9ncXJFYWc3eWZheTJTT3g1MktoQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-ba4fb7c4b0",
   "name": "디앤씨",
   "group": "",
@@ -7675,6 +7690,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=RjNtSkhVQkdadDlCQ01sYi92L1p5Zz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "s-ec07404122",
+  "name": "옵토전자",
+  "group": "중소기업",
+  "type": "",
+  "business": "그 외 기타 전자부품 제조업",
+  "site": "경기 시흥시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TGM4aGxRTjRpYVhRUnovSmgzVGovZz09",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
