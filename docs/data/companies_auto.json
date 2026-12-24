@@ -12825,6 +12825,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-094376a3fc",
+  "name": "협성기전",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-8c7512f72f",
   "name": "홍해산업",
   "group": "중소기업",
