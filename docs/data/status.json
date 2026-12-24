@@ -1,29 +1,16 @@
 {
- "last_run": "2026-12-24T19:20:45+09:00",
- "ci_run": "2026-12-24T19:20:45+09:00",
+ "last_run": "2026-12-24T19:51:25+09:00",
+ "ci_run": "2026-12-24T19:51:25+09:00",
  "cursor": 42,
  "checked_now": [
-  "이오테크닉스",
-  "파크시스템스",
-  "인텍플러스",
-  "고영테크놀러지",
-  "펨트론",
-  "기가비스",
-  "쎄크",
-  "자비스",
-  "유니테스트",
-  "디아이",
-  "엑시콘",
-  "와이씨",
-  "테크윙",
-  "네오셈",
-  "미래산업",
-  "제이티"
+  "에스에프에이",
+  "에스티아이",
+  "지에스티"
  ],
  "ok": true,
  "open": 1257,
  "closed": 636,
- "new": 3,
+ "new": 0,
  "sources": [
   {
    "company_id": "semes",
@@ -406,29 +393,29 @@
   {
    "company_id": "sfa",
    "name": "에스에프에이",
-   "ok": true,
-   "found": 2,
-   "error": "",
-   "at": "2026-12-24T15:52:40+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-24T19:51:25+09:00",
+   "fails": 1
   },
   {
    "company_id": "sti",
    "name": "에스티아이",
-   "ok": true,
-   "found": 7,
-   "error": "",
-   "at": "2026-12-24T15:52:40+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-24T19:51:25+09:00",
+   "fails": 1
   },
   {
    "company_id": "gst",
    "name": "지에스티",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "error": "",
-   "at": "2026-12-24T15:52:40+09:00",
-   "fails": 0
+   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%A7%80%EC%97%",
+   "at": "2026-12-24T19:51:25+09:00",
+   "fails": 1
   },
   {
    "company_id": "unisem",
@@ -810,19 +797,11 @@
   },
   {
    "company_id": null,
-   "name": "사람인 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
-   "ok": true,
-   "found": 420,
-   "error": "",
-   "at": "2026-12-24T19:20:45+09:00"
-  },
-  {
-   "company_id": null,
    "name": "잡코리아 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
    "ok": true,
-   "found": 126,
+   "found": 125,
    "error": "",
-   "at": "2026-12-24T19:20:45+09:00"
+   "at": "2026-12-24T19:51:25+09:00"
   },
   {
    "company_id": null,
@@ -830,7 +809,7 @@
    "ok": true,
    "found": 25,
    "error": "",
-   "at": "2026-12-24T19:20:45+09:00"
+   "at": "2026-12-24T19:51:25+09:00"
   },
   {
    "company_id": null,
@@ -910,8 +889,8 @@
    "ok": true,
    "found": 15,
    "error": "",
-   "at": "2026-12-24T19:20:45+09:00"
+   "at": "2026-12-24T19:51:25+09:00"
   }
  ],
- "failures": 0
+ "failures": 3
 }
