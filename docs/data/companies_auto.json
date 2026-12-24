@@ -11025,6 +11025,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-3dcc318c44",
+  "name": "텀브시스템",
+  "group": "기타",
+  "type": "",
+  "business": "솔루션·SI·ERP·CRM",
+  "site": "경기 안산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=a2JjMXo0cTdydE1WM3lNb1pidEQydz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-3596db28d3",
   "name": "테라텍",
   "group": "",
