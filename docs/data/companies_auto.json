@@ -12840,6 +12840,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "s-66f6c0b1e6",
+  "name": "휴마코리아",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "경기 용인시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=MVRJMlJtR0ErZitBMVltU2tFZzVndz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-299a350b22",
   "name": "휴민로보틱스",
   "group": "중소기업",
