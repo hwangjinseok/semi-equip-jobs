@@ -8460,6 +8460,22 @@
   "revenue": "32억 6,230만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=eE1VNFpWdmVHN0F0OUxXTjVNbHIxUT09"
  },
+ "s-d62dcc3329": {
+  "address": "경기 광명시 하안로 60, E동 7층 (소하동,광명테크노파크)",
+  "business": "진단용 엑스선 촬영장치,부분품, X-ray 제너레이터,전기진단요법기기,마이크로씨티스캔너-CT장비 제조",
+  "ceo": "박정병",
+  "checked": "2026-12-24",
+  "csn": "Ti9ncXJFYWc3eWZheTJTT3g1MktoQT09",
+  "employees": "147명",
+  "form": "중소기업, 코스닥, 주식회사, 외부감사법인, 병역특례 인증업체, 수출입 기업",
+  "founded": "2003년 9월 25일",
+  "group": "중소기업",
+  "home_checked": "2026-12-24",
+  "home_error": "HTTPError",
+  "homepage": "http://www.drgemhealthcare.com",
+  "industry": "방사선 장치 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=Ti9ncXJFYWc3eWZheTJTT3g1MktoQT09"
+ },
  "s-d63330c4c0": {
   "address": "충남 천안시 서북구 3공단2로 42",
   "business": "배터리 핀,반도체 핀,ICT 핀 제조",
@@ -10280,6 +10296,16 @@
   "industry": "그 외 기타 분류 안된 사업지원 서비스업",
   "revenue": "70억 8,815만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=QXc1UmZMYzJCV0dEd3IvcFdYb05MQT09"
+ },
+ "w-6ce175395e": {
+  "address": "충남 아산시 배방읍 휴대세교길 223-36",
+  "ceo": "김남원",
+  "checked": "2026-12-24",
+  "csn": "YmFESEVFbHMzNGpreE5EWkZYTGpVUT09",
+  "employees": "5명",
+  "founded": "2017년 4월 25일",
+  "industry": "액정 표시장치 제조업",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=YmFESEVFbHMzNGpreE5EWkZYTGpVUT09"
  },
  "w-6e68717fdb": {
   "checked": "2026-12-10"
