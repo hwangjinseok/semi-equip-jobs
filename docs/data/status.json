@@ -1,23 +1,11 @@
 {
- "last_run": "2026-12-26T07:40:56+09:00",
- "ci_run": "2026-12-26T07:40:56+09:00",
+ "last_run": "2026-12-26T08:11:41+09:00",
+ "ci_run": "2026-12-26T08:11:41+09:00",
  "cursor": 3,
  "checked_now": [
-  "한국알박",
-  "한국에바라정밀기계",
-  "케이엘에이코리아",
-  "히타치하이테크코리아",
-  "온투이노베이션코리아",
-  "어드반테스트코리아",
-  "테라다인코리아",
-  "한국도쿄정밀",
-  "디스코하이테크코리아",
-  "에드워드코리아",
-  "브룩스오토메이션코리아",
-  "엠케이에스코리아",
-  "세메스",
-  "원익IPS",
-  "주성엔지니어링"
+  "유진테크",
+  "테스",
+  "피에스케이"
  ],
  "ok": true,
  "open": 1221,
@@ -54,29 +42,29 @@
   {
    "company_id": "eugenetech",
    "name": "유진테크",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "error": "",
-   "at": "2026-12-26T05:09:30+09:00",
-   "fails": 0
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-26T08:11:41+09:00",
+   "fails": 1
   },
   {
    "company_id": "tes",
    "name": "테스",
-   "ok": true,
-   "found": 2,
-   "error": "",
-   "at": "2026-12-26T05:09:30+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-26T08:11:41+09:00",
+   "fails": 1
   },
   {
    "company_id": "psk",
    "name": "피에스케이",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "error": "",
-   "at": "2026-12-26T05:09:30+09:00",
-   "fails": 0
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-26T08:11:41+09:00",
+   "fails": 1
   },
   {
    "company_id": "kctech",
@@ -809,19 +797,11 @@
   },
   {
    "company_id": null,
-   "name": "사람인 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
-   "ok": true,
-   "found": 497,
-   "error": "",
-   "at": "2026-12-26T07:40:56+09:00"
-  },
-  {
-   "company_id": null,
    "name": "잡코리아 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
-   "ok": true,
-   "found": 126,
-   "error": "",
-   "at": "2026-12-26T07:40:56+09:00"
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-26T08:11:41+09:00"
   },
   {
    "company_id": null,
@@ -829,7 +809,7 @@
    "ok": true,
    "found": 25,
    "error": "",
-   "at": "2026-12-26T07:40:56+09:00"
+   "at": "2026-12-26T08:11:41+09:00"
   },
   {
    "company_id": null,
@@ -907,10 +887,10 @@
    "company_id": null,
    "name": "검색에서 사라진 공고 확인",
    "ok": true,
-   "found": 15,
-   "error": "",
-   "at": "2026-12-26T07:40:56+09:00"
+   "found": 14,
+   "error": "jobkorea-50524561 Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-26T08:11:41+09:00"
   }
  ],
- "failures": 0
+ "failures": 4
 }
