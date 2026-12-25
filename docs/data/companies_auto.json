@@ -11775,6 +11775,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-d45a4bcc00",
+  "name": "티지에스소프트",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-a502f6d503",
   "name": "티케이",
   "group": "중소기업",
