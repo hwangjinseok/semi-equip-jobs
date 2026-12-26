@@ -3033,6 +3033,17 @@
   "revenue": "318억 6,854만원",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=ZndWeFRUVUJUSnhXajRGR2xqYVlyZz09"
  },
+ "s-12478d93ff": {
+  "address": "경기도 평택시 고덕중앙로 320 729호",
+  "business": "엔니지어링 서비스,반도체설계,BIM설계",
+  "ceo": "김건희",
+  "checked": "2026-12-26",
+  "csn": "SU5aMllzakdsV0FpQnV2Nko2bUQ2dz09",
+  "employees": "12명",
+  "founded": "2025년 7월 18일",
+  "industry": "연구소·컨설팅·조사",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SU5aMllzakdsV0FpQnV2Nko2bUQ2dz09"
+ },
  "s-13099f9f05": {
   "address": "경기 시흥시 엠티브이북로193번길 2",
   "business": "반도체장비 제조,도매/부동산 임대",
@@ -10791,6 +10802,9 @@
  },
  "w-f8d9ac5e67": {
   "checked": "2026-12-13"
+ },
+ "w-f9394cfb20": {
+  "checked": "2026-12-26"
  },
  "w-f9edc4164d": {
   "checked": "2026-12-09"

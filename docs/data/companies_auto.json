@@ -10230,6 +10230,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-12478d93ff",
+  "name": "케이앤텍",
+  "group": "기타",
+  "type": "",
+  "business": "연구소·컨설팅·조사",
+  "site": "경기도 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=SU5aMllzakdsV0FpQnV2Nko2bUQ2dz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-f219a210db",
   "name": "케이에스맥",
   "group": "",
@@ -12148,6 +12163,21 @@
   "agency": true,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "w-f9394cfb20",
+  "name": "프로매치코리아",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경북",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "w-ff551e87fb",
