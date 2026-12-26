@@ -7785,6 +7785,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-e6ee8b8246",
+  "name": "옵티브",
+  "group": "중소기업",
+  "type": "",
+  "business": "기타 반도체소자 제조업",
+  "site": "대전 유성구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=VGFnQWtKSlBBYS9SRVNFY3V5RkRVUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-bc80cbbd8f",
   "name": "와우텍",
   "group": "기타",
