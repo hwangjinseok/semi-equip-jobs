@@ -9690,6 +9690,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "s-acb8ebaa46",
+  "name": "제일이엔지",
+  "group": "중소기업",
+  "type": "",
+  "business": "반도체 제조용 기계 제조업",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=cDZsd2NNNXR4Q1d4N1ZJcVlqcDBYdz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": false
+ },
+ {
   "id": "s-446abb4a2c",
   "name": "제타",
   "group": "중소기업",
