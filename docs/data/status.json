@@ -1,23 +1,11 @@
 {
- "last_run": "2026-12-26T16:15:51+09:00",
- "ci_run": "2026-12-26T16:15:51+09:00",
+ "last_run": "2026-12-26T16:46:25+09:00",
+ "ci_run": "2026-12-26T16:46:25+09:00",
  "cursor": 54,
  "checked_now": [
-  "네오셈",
-  "미래산업",
-  "제이티",
-  "에스에프에이",
-  "에스티아이",
-  "지에스티",
-  "유니셈",
-  "에프에스티",
-  "엘오티베큠",
-  "신성이엔지",
-  "한양이엔지",
-  "케이씨",
-  "씨앤지하이테크",
-  "싸이맥스",
-  "라온테크"
+  "로체시스템즈",
+  "저스템",
+  "워트"
  ],
  "ok": true,
  "open": 1225,
@@ -513,29 +501,29 @@
   {
    "company_id": "rorze",
    "name": "로체시스템즈",
-   "ok": true,
-   "found": 5,
-   "error": "",
-   "at": "2026-12-26T13:44:38+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-26T16:46:25+09:00",
+   "fails": 1
   },
   {
    "company_id": "justem",
    "name": "저스템",
-   "ok": true,
-   "found": 12,
-   "error": "",
-   "at": "2026-12-26T13:44:38+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-26T16:46:25+09:00",
+   "fails": 1
   },
   {
    "company_id": "wot",
    "name": "워트",
-   "ok": true,
-   "found": 1,
-   "error": "",
-   "at": "2026-12-26T13:44:38+09:00",
-   "fails": 0
+   "ok": false,
+   "found": 0,
+   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%9B%8C%ED%8A%",
+   "at": "2026-12-26T16:46:25+09:00",
+   "fails": 1
   },
   {
    "company_id": "npp",
@@ -809,34 +797,19 @@
   },
   {
    "company_id": null,
-   "name": "사람인 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
-   "ok": true,
-   "found": 477,
-   "error": "",
-   "at": "2026-12-26T16:15:51+09:00"
-  },
-  {
-   "company_id": null,
    "name": "잡코리아 검색(반도체 장비, 반도체장비 엔지니어, 반도체 설비, 반도체 장비 CS, 반도체 장비 설계, 반도체 장비 제어)",
    "ok": true,
    "found": 126,
    "error": "",
-   "at": "2026-12-26T16:15:51+09:00"
+   "at": "2026-12-26T16:46:25+09:00"
   },
   {
    "company_id": null,
    "name": "고용24 검색(반도체 장비, 반도체 설비)",
    "ok": true,
-   "found": 26,
+   "found": 27,
    "error": "",
-   "at": "2026-12-26T16:15:51+09:00"
-  },
-  {
-   "company_id": null,
-   "name": "새 회사 정보 확인",
-   "ok": true,
-   "found": 1,
-   "error": ""
+   "at": "2026-12-26T16:46:25+09:00"
   },
   {
    "company_id": null,
@@ -916,8 +889,8 @@
    "ok": true,
    "found": 15,
    "error": "",
-   "at": "2026-12-26T16:15:51+09:00"
+   "at": "2026-12-26T16:46:25+09:00"
   }
  ],
- "failures": 0
+ "failures": 3
 }
