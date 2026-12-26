@@ -270,6 +270,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-647d4bf4bc",
+  "name": "국성",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 군포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-5f191dbc9a",
   "name": "글로벌JMT",
   "group": "기타",
