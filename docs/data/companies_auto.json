@@ -10005,6 +10005,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-7feec62e39",
+  "name": "지코어테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-4544e3576a",
   "name": "지티",
   "group": "중소기업",
