@@ -685,9 +685,9 @@
   "home_checked": "2026-12-10",
   "homepage": "http://www.wooleeeng.co.kr",
   "industry": "공기 조화장치 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TEN1cmNvNExMbnlpd0ZSYlBic2djUT09",
   "pay": null,
-  "pay_checked": "2026-12-27"
+  "pay_checked": "2026-12-27",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=TEN1cmNvNExMbnlpd0ZSYlBic2djUT09"
  },
  "j-0512666ab9": {
   "address": "경기 안성시 원곡면 지문로 51-12",
@@ -702,15 +702,15 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.techest.com",
   "industry": "반도체 제조용 기계 제조업",
-  "revenue": "1,353억 8,817만원",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=em5vZXlFanRUMHZvWDUrQ2NBZlZSQT09",
   "pay": {
-   "year": 2025,
    "avg": "5,863",
+   "max": "7,552",
    "min": "3,482",
-   "max": "7,552"
+   "year": 2025
   },
-  "pay_checked": "2026-12-27"
+  "pay_checked": "2026-12-27",
+  "revenue": "1,353억 8,817만원",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=em5vZXlFanRUMHZvWDUrQ2NBZlZSQT09"
  },
  "j-053a1543f5": {
   "checked": "2026-12-08"
@@ -728,14 +728,14 @@
   "home_checked": "2026-12-08",
   "homepage": "http://www.iqmc.co.kr",
   "industry": "반도체 제조용 기계 제조업",
-  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K3pRQlM4ci96NE1sTnBXcXZleHRJUT09",
   "pay": {
-   "year": 2025,
    "avg": "5,230",
+   "max": "7,272",
    "min": "3,216",
-   "max": "7,272"
+   "year": 2025
   },
-  "pay_checked": "2026-12-27"
+  "pay_checked": "2026-12-27",
+  "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=K3pRQlM4ci96NE1sTnBXcXZleHRJUT09"
  },
  "j-094376a3fc": {
   "address": "경기 성남시 분당구 대왕판교로 670, B동 409호 (삼평동,유스페이스2)",
