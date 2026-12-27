@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-27T09:55:46+09:00",
- "ci_run": "2026-12-27T09:55:46+09:00",
+ "last_run": "2026-12-27T10:26:09+09:00",
+ "ci_run": "2026-12-27T10:26:09+09:00",
  "cursor": 84,
  "checked_now": [
   "에드워드코리아",
@@ -774,26 +774,26 @@
    "ok": false,
    "found": 0,
    "error": "Page.goto: Timeout 30000ms exceeded.",
-   "at": "2026-12-27T09:55:46+09:00",
-   "fails": 1
+   "at": "2026-12-27T10:26:09+09:00",
+   "fails": 2
   },
   {
    "company_id": "brooks",
    "name": "브룩스오토메이션코리아",
    "ok": false,
    "found": 0,
-   "error": "Page.goto: Timeout 30000ms exceeded.",
-   "at": "2026-12-27T09:55:46+09:00",
-   "fails": 1
+   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%B8%8C%EB%A3%",
+   "at": "2026-12-27T10:26:09+09:00",
+   "fails": 2
   },
   {
    "company_id": "mks",
    "name": "엠케이에스코리아",
    "ok": false,
    "found": 0,
-   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%97%A0%EC%BC%",
-   "at": "2026-12-27T09:55:46+09:00",
-   "fails": 1
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-27T10:26:09+09:00",
+   "fails": 2
   },
   {
    "company_id": null,
@@ -801,7 +801,7 @@
    "ok": true,
    "found": 123,
    "error": "",
-   "at": "2026-12-27T09:55:46+09:00"
+   "at": "2026-12-27T10:26:09+09:00"
   },
   {
    "company_id": null,
@@ -809,7 +809,7 @@
    "ok": true,
    "found": 29,
    "error": "",
-   "at": "2026-12-27T09:55:46+09:00"
+   "at": "2026-12-27T10:26:09+09:00"
   },
   {
    "company_id": null,
@@ -889,7 +889,7 @@
    "ok": true,
    "found": 15,
    "error": "",
-   "at": "2026-12-27T09:55:46+09:00"
+   "at": "2026-12-27T10:26:09+09:00"
   }
  ],
  "failures": 4
