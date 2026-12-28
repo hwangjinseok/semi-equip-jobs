@@ -5985,6 +5985,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-809e15646b",
+  "name": "에이아이엠",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-0cfb0521ec",
   "name": "에이아이엠엔지니어링",
   "group": "중소기업",
