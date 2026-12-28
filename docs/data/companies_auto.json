@@ -8415,6 +8415,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-1ff084f0f5",
+  "name": "유성에스티",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-9b2138fa3a",
   "name": "유앤아이",
   "group": "기타",
@@ -10120,6 +10135,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=WmZUTncxM25OL2UyYzI3bXJWNjZoZz09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-867d6fe15a",
+  "name": "참사람테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충북 청주시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
