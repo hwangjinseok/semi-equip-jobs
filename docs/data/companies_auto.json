@@ -2385,6 +2385,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-04d00dbb2c",
+  "name": "바론",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-36038ff28f",
   "name": "바코솔루션",
   "group": "중소기업",
