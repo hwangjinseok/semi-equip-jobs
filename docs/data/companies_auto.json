@@ -3510,6 +3510,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-f9e95b41c1",
+  "name": "세인글로벌",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 안성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-72679fecb8",
   "name": "셀릭",
   "group": "중소기업",
@@ -8878,6 +8893,21 @@
   "agency": false,
   "auto": true,
   "not_cosmetic": false
+ },
+ {
+  "id": "w-52bd9bae06",
+  "name": "이음이엔지",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 군포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
  },
  {
   "id": "j-0f39aa4e5f",
