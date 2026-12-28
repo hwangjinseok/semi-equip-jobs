@@ -10785,6 +10785,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-dea95748a6",
+  "name": "코셈테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-ae754760fd",
   "name": "코스텍시스템",
   "group": "",
