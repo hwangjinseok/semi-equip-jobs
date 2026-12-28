@@ -6645,6 +6645,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-5a6bea9ada",
+  "name": "에이펙",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 천안시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-f210bef9a4",
   "name": "에이펫",
   "group": "중소기업",
