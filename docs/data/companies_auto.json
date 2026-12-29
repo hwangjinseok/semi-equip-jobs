@@ -5535,6 +5535,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-fa21e6d8c8",
+  "name": "에스에이치티",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경북 구미시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-9e19df137d",
   "name": "에스에프솔루션",
   "group": "",

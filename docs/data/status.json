@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-29T14:03:47+09:00",
- "ci_run": "2026-12-29T14:03:47+09:00",
+ "last_run": "2026-12-29T14:34:32+09:00",
+ "ci_run": "2026-12-29T14:34:32+09:00",
  "cursor": 42,
  "checked_now": [
   "에스에프에이",
@@ -8,9 +8,9 @@
   "지에스티"
  ],
  "ok": true,
- "open": 1181,
+ "open": 1183,
  "closed": 796,
- "new": 1,
+ "new": 2,
  "sources": [
   {
    "company_id": "semes",
@@ -395,18 +395,18 @@
    "name": "에스에프에이",
    "ok": false,
    "found": 0,
-   "error": "Page.goto: net::ERR_CONNECTION_RESET at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%97%90%EC%8A%A4%E",
-   "at": "2026-12-29T14:03:47+09:00",
-   "fails": 66
+   "error": "Page.goto: Timeout 30000ms exceeded.",
+   "at": "2026-12-29T14:34:32+09:00",
+   "fails": 67
   },
   {
    "company_id": "sti",
    "name": "에스티아이",
    "ok": false,
    "found": 0,
-   "error": "Page.goto: Timeout 30000ms exceeded.",
-   "at": "2026-12-29T14:03:47+09:00",
-   "fails": 66
+   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%97%90%EC%8A%",
+   "at": "2026-12-29T14:34:32+09:00",
+   "fails": 67
   },
   {
    "company_id": "gst",
@@ -414,8 +414,8 @@
    "ok": false,
    "found": 0,
    "error": "Page.goto: Timeout 30000ms exceeded.",
-   "at": "2026-12-29T14:03:47+09:00",
-   "fails": 66
+   "at": "2026-12-29T14:34:32+09:00",
+   "fails": 67
   },
   {
    "company_id": "unisem",
@@ -801,15 +801,15 @@
    "ok": true,
    "found": 129,
    "error": "",
-   "at": "2026-12-29T14:03:47+09:00"
+   "at": "2026-12-29T14:34:32+09:00"
   },
   {
    "company_id": null,
    "name": "고용24 검색(반도체 장비, 반도체 설비)",
    "ok": true,
-   "found": 41,
+   "found": 42,
    "error": "",
-   "at": "2026-12-29T14:03:47+09:00"
+   "at": "2026-12-29T14:34:32+09:00"
   },
   {
    "company_id": null,
@@ -889,7 +889,7 @@
    "ok": true,
    "found": 15,
    "error": "",
-   "at": "2026-12-29T14:03:47+09:00"
+   "at": "2026-12-29T14:34:32+09:00"
   }
  ],
  "failures": 3
