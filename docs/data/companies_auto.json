@@ -2610,6 +2610,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-d5eca569f6",
+  "name": "베스트네트워크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "서울 강남구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-7aa0e5d964",
   "name": "벤처피플",
   "group": "중소기업",
