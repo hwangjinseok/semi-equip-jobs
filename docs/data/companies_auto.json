@@ -11010,6 +11010,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-783753844e",
+  "name": "코윈",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-58778328f6",
   "name": "쿠리타한수",
   "group": "중소기업",
