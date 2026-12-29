@@ -3645,6 +3645,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-66fbf01ca2",
+  "name": "소원",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "충남 아산시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-208dcc0b35",
   "name": "솔렉스",
   "group": "중소기업",
