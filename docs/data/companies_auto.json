@@ -8475,6 +8475,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-1927b7a716",
+  "name": "윈테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경남 창원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-b6b470d4da",
   "name": "윈팩",
   "group": "중소기업",
