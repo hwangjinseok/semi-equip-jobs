@@ -11130,6 +11130,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-7760b013d0",
+  "name": "코엠테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "인천 서해구",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-783753844e",
   "name": "코윈",
   "group": "",
