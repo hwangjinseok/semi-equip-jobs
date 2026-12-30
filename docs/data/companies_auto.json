@@ -1860,6 +1860,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-911f78c389",
+  "name": "로보스타",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 수원시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-1ac5910afc",
   "name": "로봇앤드디자인",
   "group": "중소기업",
