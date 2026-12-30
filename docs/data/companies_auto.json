@@ -9000,6 +9000,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-f5f3330142",
+  "name": "이엔티",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 군포시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-46837b7c62",
   "name": "이엘티센서",
   "group": "중소기업",
