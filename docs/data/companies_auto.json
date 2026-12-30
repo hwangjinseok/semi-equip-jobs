@@ -4200,6 +4200,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "w-b968713939",
+  "name": "쓰리에치코퍼레이션",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 성남시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "w-d526389e07",
   "name": "씨씨에스",
   "group": "",
@@ -8290,6 +8305,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=OWlhSGxvVVFQekgvVXFNWHNNVmpHUT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-b16b002b6d",
+  "name": "원세라텍",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
