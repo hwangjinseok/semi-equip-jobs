@@ -3600,6 +3600,21 @@
   "not_cosmetic": true
  },
  {
+  "id": "j-982ce01062",
+  "name": "센세미글로벌",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-72679fecb8",
   "name": "셀릭",
   "group": "중소기업",
