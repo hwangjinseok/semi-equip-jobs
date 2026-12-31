@@ -5910,6 +5910,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-0b20313534",
+  "name": "에스프렌즈",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "j-ac9c3cc574",
   "name": "에스피반도체통신",
   "group": "",
