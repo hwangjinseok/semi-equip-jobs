@@ -9060,6 +9060,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "w-abcb487993",
+  "name": "이에스테크",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 평택시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-bb7d0ebe04",
   "name": "이에스피엔지니어링",
   "group": "중소기업",
@@ -13570,6 +13585,21 @@
   "process": "",
   "career_url": "",
   "saramin_url": "https://www.saramin.co.kr/zf_user/company-info/view?csn=R2ZrS2VRQzdrdlQ2eU9OenNuak1EQT09",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
+  "id": "w-d85969024d",
+  "name": "（주）늘푸른씨앤씨",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
   "agency": false,
   "auto": true,
   "not_cosmetic": true
