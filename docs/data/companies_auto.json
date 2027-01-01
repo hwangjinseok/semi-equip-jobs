@@ -5895,6 +5895,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-b09f1b7761",
+  "name": "에스지엔",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 화성시",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-59bd531d21",
   "name": "에스지유테크",
   "group": "중소기업",
