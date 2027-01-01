@@ -2070,6 +2070,21 @@
   "not_cosmetic": false
  },
  {
+  "id": "j-f62618d6d6",
+  "name": "마스",
+  "group": "",
+  "type": "",
+  "business": "",
+  "site": "경기 외",
+  "hiring": "",
+  "process": "",
+  "career_url": "",
+  "saramin_url": "",
+  "agency": false,
+  "auto": true,
+  "not_cosmetic": true
+ },
+ {
   "id": "s-1879bc4dd3",
   "name": "마이크로닉엑손코리아",
   "group": "중견기업",
